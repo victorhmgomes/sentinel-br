@@ -1,29 +1,70 @@
 {
-  "generated_at": "2026-11-29T02:30:52.317061+00:00",
+  "generated_at": "2026-11-29T10:58:59.860472+00:00",
   "params": {
     "dedup_s": 60,
     "cooldown_s": 300,
     "min_distinct_for_event": 2
   },
   "summary": {
-    "n_total": 146,
+    "n_total": 147,
     "n_correlated": 17,
-    "n_singleton": 129,
+    "n_singleton": 130,
     "max_convergence": 3,
     "by_severity": {
-      "singleton": 129,
+      "singleton": 130,
       "high": 5,
       "critical": 9,
       "medium": 3
     },
     "by_asset": {
+      "SOL-BRL": 16,
       "ETH-BRL": 29,
-      "SOL-BRL": 15,
       "USDT-BRL": 82,
       "BTC-BRL": 20
     }
   },
   "events": [
+    {
+      "event_id": "evt_20261129_1058_solbrl",
+      "asset": "SOL-BRL",
+      "opened_at": "2026-11-29T10:58:59+00:00",
+      "closed_at": "2026-11-29T10:58:59+00:00",
+      "duration_s": 0,
+      "distinct_detectors": [
+        "divergence"
+      ],
+      "distinct_rules": [
+        "binance_vs_br_divergence"
+      ],
+      "n_distinct_detectors": 1,
+      "n_alerts": 1,
+      "max_alert_severity": "medium",
+      "event_severity": "singleton",
+      "is_correlated": false,
+      "narrative": "Sinal isolado em SOL-BRL às 10:58 (divergence). 1 alerta(s) bruto(s). Severidade máxima: medium.",
+      "alerts": [
+        {
+          "rule": "binance_vs_br_divergence",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "SOL-BRL",
+          "value": -0.9297,
+          "threshold": 0.75,
+          "narrative": "Binance SOL-BRL está -0.930% abaixo da média BR (Mercado+Foxbit; n=2). Arb aberta — possível pressão local de fluxo PIX/cash-out.",
+          "context": {
+            "binance_mid": 391.6,
+            "local_mids": {
+              "Mercado Bitcoin": 398.005,
+              "Foxbit": 392.545
+            },
+            "avg_local": 395.275,
+            "gap_pct": -0.9297324647397267,
+            "n_br_venues": 2
+          },
+          "ts": "2026-11-29T10:58:59+00:00"
+        }
+      ]
+    },
     {
       "event_id": "evt_20261129_0230_ethbrl",
       "asset": "ETH-BRL",
