@@ -1,29 +1,76 @@
 {
-  "generated_at": "2026-11-28T21:29:16.195815+00:00",
+  "generated_at": "2026-11-29T02:30:52.317061+00:00",
   "params": {
     "dedup_s": 60,
     "cooldown_s": 300,
     "min_distinct_for_event": 2
   },
   "summary": {
-    "n_total": 145,
+    "n_total": 146,
     "n_correlated": 17,
-    "n_singleton": 128,
+    "n_singleton": 129,
     "max_convergence": 3,
     "by_severity": {
-      "singleton": 128,
+      "singleton": 129,
       "high": 5,
       "critical": 9,
       "medium": 3
     },
     "by_asset": {
+      "ETH-BRL": 29,
       "SOL-BRL": 15,
       "USDT-BRL": 82,
-      "ETH-BRL": 28,
       "BTC-BRL": 20
     }
   },
   "events": [
+    {
+      "event_id": "evt_20261129_0230_ethbrl",
+      "asset": "ETH-BRL",
+      "opened_at": "2026-11-29T02:30:51+00:00",
+      "closed_at": "2026-11-29T02:30:51+00:00",
+      "duration_s": 0,
+      "distinct_detectors": [
+        "pre_spike"
+      ],
+      "distinct_rules": [
+        "br_pre_spike"
+      ],
+      "n_distinct_detectors": 1,
+      "n_alerts": 1,
+      "max_alert_severity": "high",
+      "event_severity": "singleton",
+      "is_correlated": false,
+      "narrative": "Sinal isolado em ETH-BRL às 02:30 (pre_spike). 1 alerta(s) bruto(s). Severidade máxima: high.",
+      "alerts": [
+        {
+          "rule": "br_pre_spike",
+          "severity": "high",
+          "venue": "Mercado Bitcoin",
+          "asset": "ETH-BRL",
+          "value": 1.1702,
+          "threshold": 0.2,
+          "narrative": "1 venue(s) BR movendo em ETH-BRL (ALTA): Mercado Bitcoin; maior Δ=+1.170% (em Mercado Bitcoin) mas Binance +0.046% (quase parada). Pressão local antes do mercado global reagir.",
+          "context": {
+            "n_venues_br": 1,
+            "max_local_chg_pct": 1.1701898188093185,
+            "binance_change_pct": 0.045916101497170694,
+            "hits": [
+              {
+                "venue": "Mercado Bitcoin",
+                "local_chg": 1.1701898188093185,
+                "b_chg": 0.045916101497170694,
+                "m_prev": 9272.0,
+                "m_now": 9380.5,
+                "b_prev": 9299.57,
+                "b_now": 9303.84
+              }
+            ]
+          },
+          "ts": "2026-11-29T02:30:51+00:00"
+        }
+      ]
+    },
     {
       "event_id": "evt_20261128_1349_solbrl",
       "asset": "SOL-BRL",
