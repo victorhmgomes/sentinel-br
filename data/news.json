@@ -19,8 +19,8 @@
         1
       ]
     ],
-    "generated_at": "2026-11-28T11:22:44+00:00",
-    "runtime_sec": 3.83
+    "generated_at": "2026-11-29T11:31:20+00:00",
+    "runtime_sec": 5.43
   },
   "items": [
     {
@@ -174,6 +174,38 @@
           "narrative": "Profundidade Binance USDT-BRL caiu 68% (de 820860.85 → 260207.50 unidades em ±2%)."
         },
         {
+          "ts": "2026-11-28T13:49:21+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "high",
+          "venue": "Binance",
+          "asset": "USDT-BRL",
+          "narrative": "Profundidade Binance USDT-BRL caiu 61% (de 752255.60 → 295976.50 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-11-28T13:49:21+00:00",
+          "rule": "binance_vs_br_divergence",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "SOL-BRL",
+          "narrative": "Binance SOL-BRL está -0.937% abaixo da média BR (Mercado+Foxbit; n=2). Arb aberta — possível pressão local de fluxo PIX/cash-out."
+        },
+        {
+          "ts": "2026-11-29T02:30:51+00:00",
+          "rule": "br_pre_spike",
+          "severity": "high",
+          "venue": "Mercado Bitcoin",
+          "asset": "ETH-BRL",
+          "narrative": "1 venue(s) BR movendo em ETH-BRL (ALTA): Mercado Bitcoin; maior Δ=+1.170% (em Mercado Bitcoin) mas Binance +0.046% (quase parada). Pressão local antes do mercado global reagir."
+        },
+        {
+          "ts": "2026-11-29T10:58:59+00:00",
+          "rule": "binance_vs_br_divergence",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "SOL-BRL",
+          "narrative": "Binance SOL-BRL está -0.930% abaixo da média BR (Mercado+Foxbit; n=2). Arb aberta — possível pressão local de fluxo PIX/cash-out."
+        },
+        {
           "ts": "2026-11-25T12:00:00+00:00",
           "rule": "volume_zscore",
           "severity": "medium",
@@ -188,9 +220,41 @@
           "venue": "cross-venue",
           "asset": "multi",
           "narrative": "hourly_corr"
+        },
+        {
+          "ts": "2026-11-27T12:00:00+00:00",
+          "rule": "volume_zscore",
+          "severity": "high",
+          "venue": "Foxbit",
+          "asset": "ETH",
+          "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-11-27T12:00:00+00:00",
+          "rule": "volume_zscore",
+          "severity": "medium",
+          "venue": "Binance BRL",
+          "asset": "USDT",
+          "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-11-27T12:00:00+00:00",
+          "rule": "volume_zscore",
+          "severity": "medium",
+          "venue": "Foxbit",
+          "asset": "BTC",
+          "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-11-27T12:00:00+00:00",
+          "rule": "ring_of_mules",
+          "severity": "medium",
+          "venue": "BR multi-venue",
+          "asset": "multi",
+          "narrative": "ring_of_mules"
         }
       ],
-      "_n_alerts": 16,
+      "_n_alerts": 24,
       "_corroboration_score": 5
     },
     {
@@ -361,6 +425,38 @@
           "narrative": "Profundidade Binance USDT-BRL caiu 68% (de 820860.85 → 260207.50 unidades em ±2%)."
         },
         {
+          "ts": "2026-11-28T13:49:21+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "high",
+          "venue": "Binance",
+          "asset": "USDT-BRL",
+          "narrative": "Profundidade Binance USDT-BRL caiu 61% (de 752255.60 → 295976.50 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-11-28T13:49:21+00:00",
+          "rule": "binance_vs_br_divergence",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "SOL-BRL",
+          "narrative": "Binance SOL-BRL está -0.937% abaixo da média BR (Mercado+Foxbit; n=2). Arb aberta — possível pressão local de fluxo PIX/cash-out."
+        },
+        {
+          "ts": "2026-11-29T02:30:51+00:00",
+          "rule": "br_pre_spike",
+          "severity": "high",
+          "venue": "Mercado Bitcoin",
+          "asset": "ETH-BRL",
+          "narrative": "1 venue(s) BR movendo em ETH-BRL (ALTA): Mercado Bitcoin; maior Δ=+1.170% (em Mercado Bitcoin) mas Binance +0.046% (quase parada). Pressão local antes do mercado global reagir."
+        },
+        {
+          "ts": "2026-11-29T10:58:59+00:00",
+          "rule": "binance_vs_br_divergence",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "SOL-BRL",
+          "narrative": "Binance SOL-BRL está -0.930% abaixo da média BR (Mercado+Foxbit; n=2). Arb aberta — possível pressão local de fluxo PIX/cash-out."
+        },
+        {
           "ts": "2026-11-24T12:00:00+00:00",
           "rule": "br_premium",
           "severity": "high",
@@ -383,9 +479,41 @@
           "venue": "cross-venue",
           "asset": "multi",
           "narrative": "hourly_corr"
+        },
+        {
+          "ts": "2026-11-27T12:00:00+00:00",
+          "rule": "volume_zscore",
+          "severity": "high",
+          "venue": "Foxbit",
+          "asset": "ETH",
+          "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-11-27T12:00:00+00:00",
+          "rule": "volume_zscore",
+          "severity": "medium",
+          "venue": "Binance BRL",
+          "asset": "USDT",
+          "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-11-27T12:00:00+00:00",
+          "rule": "volume_zscore",
+          "severity": "medium",
+          "venue": "Foxbit",
+          "asset": "BTC",
+          "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-11-27T12:00:00+00:00",
+          "rule": "ring_of_mules",
+          "severity": "medium",
+          "venue": "BR multi-venue",
+          "asset": "multi",
+          "narrative": "ring_of_mules"
         }
       ],
-      "_n_alerts": 18,
+      "_n_alerts": 26,
       "_corroboration_score": 5
     }
   ]
