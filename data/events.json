@@ -1,29 +1,70 @@
 {
-  "generated_at": "2026-11-30T01:18:35.514191+00:00",
+  "generated_at": "2026-11-30T10:10:31.100495+00:00",
   "params": {
     "dedup_s": 60,
     "cooldown_s": 300,
     "min_distinct_for_event": 2
   },
   "summary": {
-    "n_total": 148,
+    "n_total": 149,
     "n_correlated": 17,
-    "n_singleton": 131,
+    "n_singleton": 132,
     "max_convergence": 3,
     "by_severity": {
-      "singleton": 131,
+      "singleton": 132,
       "high": 5,
       "critical": 9,
       "medium": 3
     },
     "by_asset": {
-      "SOL-BRL": 17,
+      "SOL-BRL": 18,
       "ETH-BRL": 29,
       "USDT-BRL": 82,
       "BTC-BRL": 20
     }
   },
   "events": [
+    {
+      "event_id": "evt_20261130_1010_solbrl",
+      "asset": "SOL-BRL",
+      "opened_at": "2026-11-30T10:10:31+00:00",
+      "closed_at": "2026-11-30T10:10:31+00:00",
+      "duration_s": 0,
+      "distinct_detectors": [
+        "divergence"
+      ],
+      "distinct_rules": [
+        "binance_vs_br_divergence"
+      ],
+      "n_distinct_detectors": 1,
+      "n_alerts": 1,
+      "max_alert_severity": "medium",
+      "event_severity": "singleton",
+      "is_correlated": false,
+      "narrative": "Sinal isolado em SOL-BRL às 10:10 (divergence). 1 alerta(s) bruto(s). Severidade máxima: medium.",
+      "alerts": [
+        {
+          "rule": "binance_vs_br_divergence",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "SOL-BRL",
+          "value": -0.8844,
+          "threshold": 0.75,
+          "narrative": "Binance SOL-BRL está -0.884% abaixo da média BR (Mercado+Foxbit; n=2). Arb aberta — possível pressão local de fluxo PIX/cash-out.",
+          "context": {
+            "binance_mid": 399.25,
+            "local_mids": {
+              "Mercado Bitcoin": 406.005,
+              "Foxbit": 399.62
+            },
+            "avg_local": 402.8125,
+            "gap_pct": -0.8844065166795966,
+            "n_br_venues": 2
+          },
+          "ts": "2026-11-30T10:10:31+00:00"
+        }
+      ]
+    },
     {
       "event_id": "evt_20261129_1903_solbrl",
       "asset": "SOL-BRL",
