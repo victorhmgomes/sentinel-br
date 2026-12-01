@@ -1,29 +1,65 @@
 {
-  "generated_at": "2026-11-30T23:22:42.812626+00:00",
+  "generated_at": "2026-12-01T11:58:59.588474+00:00",
   "params": {
     "dedup_s": 60,
     "cooldown_s": 300,
     "min_distinct_for_event": 2
   },
   "summary": {
-    "n_total": 149,
+    "n_total": 150,
     "n_correlated": 17,
-    "n_singleton": 132,
+    "n_singleton": 133,
     "max_convergence": 3,
     "by_severity": {
-      "singleton": 132,
+      "singleton": 133,
       "high": 5,
       "critical": 9,
       "medium": 3
     },
     "by_asset": {
+      "ETH-BRL": 30,
       "SOL-BRL": 18,
-      "ETH-BRL": 29,
       "USDT-BRL": 82,
       "BTC-BRL": 20
     }
   },
   "events": [
+    {
+      "event_id": "evt_20261201_1158_ethbrl",
+      "asset": "ETH-BRL",
+      "opened_at": "2026-12-01T11:58:59+00:00",
+      "closed_at": "2026-12-01T11:58:59+00:00",
+      "duration_s": 0,
+      "distinct_detectors": [
+        "depth_drop"
+      ],
+      "distinct_rules": [
+        "binance_depth_drop"
+      ],
+      "n_distinct_detectors": 1,
+      "n_alerts": 1,
+      "max_alert_severity": "medium",
+      "event_severity": "singleton",
+      "is_correlated": false,
+      "narrative": "Sinal isolado em ETH-BRL às 11:58 (depth_drop). 1 alerta(s) bruto(s). Severidade máxima: medium.",
+      "alerts": [
+        {
+          "rule": "binance_depth_drop",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "ETH-BRL",
+          "value": 14.0551,
+          "threshold": 9.1542,
+          "narrative": "Profundidade Binance ETH-BRL caiu 46% (de 26.15 → 14.06 unidades em ±2%).",
+          "context": {
+            "depth_now": 14.05509999999999,
+            "depth_median": 26.154999999999994,
+            "drop_pct": 0.4626228254635827
+          },
+          "ts": "2026-12-01T11:58:59+00:00"
+        }
+      ]
+    },
     {
       "event_id": "evt_20261130_1010_solbrl",
       "asset": "SOL-BRL",

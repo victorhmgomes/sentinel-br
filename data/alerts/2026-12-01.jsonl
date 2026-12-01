@@ -1,0 +1,1 @@
+{"rule": "binance_depth_drop", "severity": "medium", "venue": "Binance", "asset": "ETH-BRL", "value": 14.0551, "threshold": 9.1542, "narrative": "Profundidade Binance ETH-BRL caiu 46% (de 26.15 → 14.06 unidades em ±2%).", "context": {"depth_now": 14.05509999999999, "depth_median": 26.154999999999994, "drop_pct": 0.4626228254635827}, "ts": "2026-12-01T11:58:59+00:00"}
