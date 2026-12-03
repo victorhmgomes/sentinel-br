@@ -11,213 +11,53 @@
     "with_watcher_corroboration": 1,
     "top_sources": [
       [
-        "G1 Política",
+        "Livecoins",
         1
       ]
     ],
-    "generated_at": "2026-12-01T20:26:49+00:00",
-    "runtime_sec": 4.09
+    "generated_at": "2026-12-03T01:37:49+00:00",
+    "runtime_sec": 3.87
   },
   "items": [
     {
-      "source": "G1 Política",
-      "bucket": "policia",
-      "title": "Advogados relatam demora do BRB para liberar depósitos judiciais; OAB da Paraíba cogita acionar órgãos de controle",
-      "link": "https://g1.globo.com/politica/noticia/2026/11/27/advogados-relatam-demora-do-brb-para-liberar-depositos-judiciais-oab-da-paraiba-cogita-acionar-orgaos-de-controle.ghtml",
-      "summary": "Depósitos judiciais sob responsabilidade do Banco de Brasília (BRB) têm gerado preocupação em advogados, que relatam demora do banco para liberar o dinheiro. O temor é que o BRB não tenha liquidez para honrar os compromissos em decorrência do rombo causado pelas transações fraudulentas com o Banco Master, banco de Daniel Vorcaro liquidado pelo Banco Central. Na Paraíba, onde o Tribunal de Justiça faz os depósitos judiciais no BRB desde março de 2025, a OAB abriu nesta semana um canal de denúncias para os advogados registrarem queixas contra o banco. 🔎 Depósitos judiciais são recursos colocados",
-      "ts_iso": "2026-11-27T03:00:00+00:00",
-      "hash": "bfaa06ede41ff122",
+      "source": "Livecoins",
+      "bucket": "cripto",
+      "title": "Hackers roubam 50 mil credenciais, incluindo chaves de criptomoedas, e Brasil concentra 22,9% dos casos",
+      "link": "https://livecoins.com.br/hackers-roubam-50-mil-credenciais-incluindo-chaves-de-criptomoedas-e-brasil-concentra-229-dos-casos/",
+      "summary": "Empresa não fez uma estimativa de valores perdidos Fonte: Hackers roubam 50 mil credenciais, incluindo chaves de criptomoedas, e Brasil concentra 22,9% dos casos Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube .",
+      "ts_iso": "2026-12-02T17:43:05+00:00",
+      "hash": "c4d74dc1b2cec2db",
       "_score": {
-        "cyber": 0,
-        "attack": 3,
+        "cyber": 10,
+        "attack": 0,
         "launder": 0,
         "cft": 0,
-        "pix": 2,
-        "crypto": 0,
+        "pix": 0,
+        "crypto": 4,
         "value": 0,
-        "named_fi": 14,
-        "political_noise": 3,
+        "named_fi": 0,
+        "political_noise": 0,
         "commentary": 0,
         "incident_verbs": 0
       },
       "_hits": {
-        "attack": [
-          "fraudulentas"
+        "cyber": [
+          "hackers",
+          "hackers"
         ],
-        "pix": [
-          "banco central"
-        ],
-        "named_fi": [
-          "brb",
-          "banco de brasília",
-          "banco master",
-          "master"
-        ],
-        "political_noise": [
-          "vorcaro"
+        "crypto": [
+          "bitcoin",
+          "criptomoedas"
         ]
       },
-      "_total": 22,
+      "_total": 14,
       "_severity": "medium",
       "_br_focus": {
-        "pos": 12,
+        "pos": 2,
         "neg": 0,
-        "score": 12,
-        "named_fi_bump": 4
+        "score": 2
       },
       "_alerts": [
-        {
-          "ts": "2026-11-24T09:59:25+00:00",
-          "rule": "binance_depth_drop",
-          "severity": "medium",
-          "venue": "Binance",
-          "asset": "ETH-BRL",
-          "narrative": "Profundidade Binance ETH-BRL caiu 49% (de 26.13 → 13.29 unidades em ±2%)."
-        },
-        {
-          "ts": "2026-11-25T03:44:36+00:00",
-          "rule": "binance_depth_drop",
-          "severity": "high",
-          "venue": "Binance",
-          "asset": "USDT-BRL",
-          "narrative": "Profundidade Binance USDT-BRL caiu 62% (de 863054.00 → 330000.30 unidades em ±2%)."
-        },
-        {
-          "ts": "2026-11-25T03:44:36+00:00",
-          "rule": "binance_vs_br_divergence",
-          "severity": "critical",
-          "venue": "Binance",
-          "asset": "ETH-BRL",
-          "narrative": "Binance ETH-BRL está +2.722% acima da média BR (Foxbit+BitPreço; n=2). Arb aberta — possível pressão local de fluxo PIX/cash-out."
-        },
-        {
-          "ts": "2026-11-25T03:44:36+00:00",
-          "rule": "stablecoin_flight",
-          "severity": "medium",
-          "venue": "Binance",
-          "asset": "USDT-BRL",
-          "narrative": "Fuga para stablecoin: ativos de risco em queda média -3.55% · USDT-BRL bid-heavy (imbalance +0.46). Padrão de laundering pós-hack — conversão de BTC/ETH/SOL em USDT-BRL para preservar valor durante layering."
-        },
-        {
-          "ts": "2026-11-25T13:32:59+00:00",
-          "rule": "binance_spread_spike",
-          "severity": "high",
-          "venue": "Binance",
-          "asset": "ETH-BRL",
-          "narrative": "Spread Binance ETH-BRL em 0.2003% — 2.1× o p95 recente (0.0943%) e acima do piso de 0.020%."
-        },
-        {
-          "ts": "2026-11-26T04:39:14+00:00",
-          "rule": "binance_vs_br_divergence",
-          "severity": "critical",
-          "venue": "Binance",
-          "asset": "ETH-BRL",
-          "narrative": "Binance ETH-BRL está +2.322% acima da média BR (Foxbit+BitPreço; n=2). Arb aberta — possível pressão local de fluxo PIX/cash-out."
-        },
-        {
-          "ts": "2026-11-26T23:11:51+00:00",
-          "rule": "binance_vs_br_divergence",
-          "severity": "critical",
-          "venue": "Binance",
-          "asset": "USDT-BRL",
-          "narrative": "Binance USDT-BRL está +2.042% acima da média BR (Foxbit+BitPreço+Ripio; n=3). Arb aberta — possível pressão local de fluxo PIX/cash-out."
-        },
-        {
-          "ts": "2026-11-26T23:11:51+00:00",
-          "rule": "stablecoin_flight",
-          "severity": "medium",
-          "venue": "Binance",
-          "asset": "USDT-BRL",
-          "narrative": "Fuga para stablecoin: ativos de risco em queda média -2.96% · USDT-BRL bid-heavy (imbalance +0.71). Padrão de laundering pós-hack — conversão de BTC/ETH/SOL em USDT-BRL para preservar valor durante layering."
-        },
-        {
-          "ts": "2026-11-27T05:02:09+00:00",
-          "rule": "binance_depth_drop",
-          "severity": "critical",
-          "venue": "Binance",
-          "asset": "USDT-BRL",
-          "narrative": "Profundidade Binance USDT-BRL caiu 70% (de 752255.60 → 224152.10 unidades em ±2%)."
-        },
-        {
-          "ts": "2026-11-27T05:02:09+00:00",
-          "rule": "binance_vs_br_divergence",
-          "severity": "medium",
-          "venue": "Binance",
-          "asset": "BTC-BRL",
-          "narrative": "Binance BTC-BRL está -1.200% abaixo da média BR (Foxbit+BitPreço; n=2). Arb aberta — possível pressão local de fluxo PIX/cash-out."
-        },
-        {
-          "ts": "2026-11-27T05:02:09+00:00",
-          "rule": "binance_vs_br_divergence",
-          "severity": "high",
-          "venue": "Binance",
-          "asset": "USDT-BRL",
-          "narrative": "Binance USDT-BRL está +1.705% acima da média BR (Foxbit+BitPreço+Ripio; n=3). Arb aberta — possível pressão local de fluxo PIX/cash-out."
-        },
-        {
-          "ts": "2026-11-27T15:01:29+00:00",
-          "rule": "binance_spread_spike",
-          "severity": "medium",
-          "venue": "Binance",
-          "asset": "BTC-BRL",
-          "narrative": "Spread Binance BTC-BRL em 0.0612% — 1.6× o p95 recente (0.0391%) e acima do piso de 0.020%."
-        },
-        {
-          "ts": "2026-11-27T15:01:29+00:00",
-          "rule": "binance_spread_spike",
-          "severity": "high",
-          "venue": "Binance",
-          "asset": "ETH-BRL",
-          "narrative": "Spread Binance ETH-BRL em 0.2040% — 2.1× o p95 recente (0.0984%) e acima do piso de 0.020%."
-        },
-        {
-          "ts": "2026-11-27T15:01:29+00:00",
-          "rule": "binance_vs_br_divergence",
-          "severity": "high",
-          "venue": "Binance",
-          "asset": "ETH-BRL",
-          "narrative": "Binance ETH-BRL está -1.388% abaixo da média BR (Mercado+Foxbit+BitPreço; n=3). Arb aberta — possível pressão local de fluxo PIX/cash-out."
-        },
-        {
-          "ts": "2026-11-27T23:26:17+00:00",
-          "rule": "binance_depth_drop",
-          "severity": "high",
-          "venue": "Binance",
-          "asset": "USDT-BRL",
-          "narrative": "Profundidade Binance USDT-BRL caiu 68% (de 820860.85 → 260207.50 unidades em ±2%)."
-        },
-        {
-          "ts": "2026-11-28T13:49:21+00:00",
-          "rule": "binance_depth_drop",
-          "severity": "high",
-          "venue": "Binance",
-          "asset": "USDT-BRL",
-          "narrative": "Profundidade Binance USDT-BRL caiu 61% (de 752255.60 → 295976.50 unidades em ±2%)."
-        },
-        {
-          "ts": "2026-11-28T13:49:21+00:00",
-          "rule": "binance_vs_br_divergence",
-          "severity": "medium",
-          "venue": "Binance",
-          "asset": "SOL-BRL",
-          "narrative": "Binance SOL-BRL está -0.937% abaixo da média BR (Mercado+Foxbit; n=2). Arb aberta — possível pressão local de fluxo PIX/cash-out."
-        },
-        {
-          "ts": "2026-11-29T02:30:51+00:00",
-          "rule": "br_pre_spike",
-          "severity": "high",
-          "venue": "Mercado Bitcoin",
-          "asset": "ETH-BRL",
-          "narrative": "1 venue(s) BR movendo em ETH-BRL (ALTA): Mercado Bitcoin; maior Δ=+1.170% (em Mercado Bitcoin) mas Binance +0.046% (quase parada). Pressão local antes do mercado global reagir."
-        },
-        {
-          "ts": "2026-11-29T10:58:59+00:00",
-          "rule": "binance_vs_br_divergence",
-          "severity": "medium",
-          "venue": "Binance",
-          "asset": "SOL-BRL",
-          "narrative": "Binance SOL-BRL está -0.930% abaixo da média BR (Mercado+Foxbit; n=2). Arb aberta — possível pressão local de fluxo PIX/cash-out."
-        },
         {
           "ts": "2026-11-29T19:03:25+00:00",
           "rule": "binance_vs_br_divergence",
@@ -227,63 +67,31 @@
           "narrative": "Binance SOL-BRL está +0.784% acima da média BR (Mercado+Foxbit; n=2). Arb aberta — possível pressão local de fluxo PIX/cash-out."
         },
         {
-          "ts": "2026-11-24T12:00:00+00:00",
-          "rule": "br_premium",
-          "severity": "high",
-          "venue": "Arbitragem BR",
-          "asset": "BTC",
-          "narrative": "br_premium"
-        },
-        {
-          "ts": "2026-11-25T12:00:00+00:00",
-          "rule": "volume_zscore",
+          "ts": "2026-11-30T10:10:31+00:00",
+          "rule": "binance_vs_br_divergence",
           "severity": "medium",
-          "venue": "Foxbit",
-          "asset": "ETH",
-          "narrative": "volume_zscore"
+          "venue": "Binance",
+          "asset": "SOL-BRL",
+          "narrative": "Binance SOL-BRL está -0.884% abaixo da média BR (Mercado+Foxbit; n=2). Arb aberta — possível pressão local de fluxo PIX/cash-out."
         },
         {
-          "ts": "2026-11-26T12:00:00+00:00",
+          "ts": "2026-12-01T11:58:59+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "ETH-BRL",
+          "narrative": "Profundidade Binance ETH-BRL caiu 46% (de 26.15 → 14.06 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-01T12:00:00+00:00",
           "rule": "hourly_corr",
-          "severity": "high",
+          "severity": "critical",
           "venue": "cross-venue",
           "asset": "multi",
           "narrative": "hourly_corr"
-        },
-        {
-          "ts": "2026-11-27T12:00:00+00:00",
-          "rule": "volume_zscore",
-          "severity": "high",
-          "venue": "Foxbit",
-          "asset": "ETH",
-          "narrative": "volume_zscore"
-        },
-        {
-          "ts": "2026-11-27T12:00:00+00:00",
-          "rule": "volume_zscore",
-          "severity": "medium",
-          "venue": "Binance BRL",
-          "asset": "USDT",
-          "narrative": "volume_zscore"
-        },
-        {
-          "ts": "2026-11-27T12:00:00+00:00",
-          "rule": "volume_zscore",
-          "severity": "medium",
-          "venue": "Foxbit",
-          "asset": "BTC",
-          "narrative": "volume_zscore"
-        },
-        {
-          "ts": "2026-11-27T12:00:00+00:00",
-          "rule": "ring_of_mules",
-          "severity": "medium",
-          "venue": "BR multi-venue",
-          "asset": "multi",
-          "narrative": "ring_of_mules"
         }
       ],
-      "_n_alerts": 27,
+      "_n_alerts": 4,
       "_corroboration_score": 5
     }
   ]
