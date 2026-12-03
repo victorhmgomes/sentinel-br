@@ -1,29 +1,85 @@
 {
-  "generated_at": "2026-12-03T01:38:30.757551+00:00",
+  "generated_at": "2026-12-03T12:46:35.698696+00:00",
   "params": {
     "dedup_s": 60,
     "cooldown_s": 300,
     "min_distinct_for_event": 2
   },
   "summary": {
-    "n_total": 150,
-    "n_correlated": 17,
+    "n_total": 151,
+    "n_correlated": 18,
     "n_singleton": 133,
     "max_convergence": 3,
     "by_severity": {
+      "medium": 4,
       "singleton": 133,
       "high": 5,
-      "critical": 9,
-      "medium": 3
+      "critical": 9
     },
     "by_asset": {
+      "BTC-BRL": 21,
       "ETH-BRL": 30,
       "SOL-BRL": 18,
-      "USDT-BRL": 82,
-      "BTC-BRL": 20
+      "USDT-BRL": 82
     }
   },
   "events": [
+    {
+      "event_id": "evt_20261203_1246_btcbrl",
+      "asset": "BTC-BRL",
+      "opened_at": "2026-12-03T12:46:35+00:00",
+      "closed_at": "2026-12-03T12:46:35+00:00",
+      "duration_s": 0,
+      "distinct_detectors": [
+        "spread_spike",
+        "price_burst"
+      ],
+      "distinct_rules": [
+        "binance_spread_spike",
+        "binance_price_burst"
+      ],
+      "n_distinct_detectors": 2,
+      "n_alerts": 2,
+      "max_alert_severity": "medium",
+      "event_severity": "medium",
+      "is_correlated": true,
+      "narrative": "2 sinais convergentes em BTC-BRL entre 12:46-12:46 (~0s): spread_spike, price_burst. 2 alerta(s) bruto(s). Severidade máxima vista: medium.",
+      "alerts": [
+        {
+          "rule": "binance_spread_spike",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "BTC-BRL",
+          "value": 0.0412,
+          "threshold": 0.0374,
+          "narrative": "Spread Binance BTC-BRL em 0.0412% — 1.4× o p95 recente (0.0299%) e acima do piso de 0.020%.",
+          "context": {
+            "spread_pct": 0.0411907947227323,
+            "p95_pct": 0.02991025471630995,
+            "median_pct": 0.00029252106570448006,
+            "baseline_pct": 0.02991025471630995,
+            "ratio": 1.3771462367477303,
+            "floor_pct": 0.02
+          },
+          "ts": "2026-12-03T12:46:35+00:00"
+        },
+        {
+          "rule": "binance_price_burst",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "BTC-BRL",
+          "value": -13.7975,
+          "threshold": 11.3459,
+          "narrative": "Movimento brusco de QUEDA em Binance BTC-BRL: -13.797% (Z=-7.17).",
+          "context": {
+            "pct_change": -13.797496870715417,
+            "z": -7.172623626647498,
+            "n_history": 39
+          },
+          "ts": "2026-12-03T12:46:35+00:00"
+        }
+      ]
+    },
     {
       "event_id": "evt_20261201_1158_ethbrl",
       "asset": "ETH-BRL",
