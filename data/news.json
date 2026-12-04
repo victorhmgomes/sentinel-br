@@ -1,98 +1,17 @@
 {
   "summary": {
-    "n_items": 1,
+    "n_items": 0,
     "by_severity": {
       "critical": 0,
       "high": 0,
-      "medium": 1,
+      "medium": 0,
       "low": 0,
       "noise": 0
     },
-    "with_watcher_corroboration": 1,
-    "top_sources": [
-      [
-        "Livecoins",
-        1
-      ]
-    ],
-    "generated_at": "2026-12-03T01:37:49+00:00",
-    "runtime_sec": 3.87
+    "with_watcher_corroboration": 0,
+    "top_sources": [],
+    "generated_at": "2026-12-04T03:55:27+00:00",
+    "runtime_sec": 4.94
   },
-  "items": [
-    {
-      "source": "Livecoins",
-      "bucket": "cripto",
-      "title": "Hackers roubam 50 mil credenciais, incluindo chaves de criptomoedas, e Brasil concentra 22,9% dos casos",
-      "link": "https://livecoins.com.br/hackers-roubam-50-mil-credenciais-incluindo-chaves-de-criptomoedas-e-brasil-concentra-229-dos-casos/",
-      "summary": "Empresa não fez uma estimativa de valores perdidos Fonte: Hackers roubam 50 mil credenciais, incluindo chaves de criptomoedas, e Brasil concentra 22,9% dos casos Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube .",
-      "ts_iso": "2026-12-02T17:43:05+00:00",
-      "hash": "c4d74dc1b2cec2db",
-      "_score": {
-        "cyber": 10,
-        "attack": 0,
-        "launder": 0,
-        "cft": 0,
-        "pix": 0,
-        "crypto": 4,
-        "value": 0,
-        "named_fi": 0,
-        "political_noise": 0,
-        "commentary": 0,
-        "incident_verbs": 0
-      },
-      "_hits": {
-        "cyber": [
-          "hackers",
-          "hackers"
-        ],
-        "crypto": [
-          "bitcoin",
-          "criptomoedas"
-        ]
-      },
-      "_total": 14,
-      "_severity": "medium",
-      "_br_focus": {
-        "pos": 2,
-        "neg": 0,
-        "score": 2
-      },
-      "_alerts": [
-        {
-          "ts": "2026-11-29T19:03:25+00:00",
-          "rule": "binance_vs_br_divergence",
-          "severity": "medium",
-          "venue": "Binance",
-          "asset": "SOL-BRL",
-          "narrative": "Binance SOL-BRL está +0.784% acima da média BR (Mercado+Foxbit; n=2). Arb aberta — possível pressão local de fluxo PIX/cash-out."
-        },
-        {
-          "ts": "2026-11-30T10:10:31+00:00",
-          "rule": "binance_vs_br_divergence",
-          "severity": "medium",
-          "venue": "Binance",
-          "asset": "SOL-BRL",
-          "narrative": "Binance SOL-BRL está -0.884% abaixo da média BR (Mercado+Foxbit; n=2). Arb aberta — possível pressão local de fluxo PIX/cash-out."
-        },
-        {
-          "ts": "2026-12-01T11:58:59+00:00",
-          "rule": "binance_depth_drop",
-          "severity": "medium",
-          "venue": "Binance",
-          "asset": "ETH-BRL",
-          "narrative": "Profundidade Binance ETH-BRL caiu 46% (de 26.15 → 14.06 unidades em ±2%)."
-        },
-        {
-          "ts": "2026-12-01T12:00:00+00:00",
-          "rule": "hourly_corr",
-          "severity": "critical",
-          "venue": "cross-venue",
-          "asset": "multi",
-          "narrative": "hourly_corr"
-        }
-      ],
-      "_n_alerts": 4,
-      "_corroboration_score": 5
-    }
-  ]
+  "items": []
 }
