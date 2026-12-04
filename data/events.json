@@ -1,29 +1,76 @@
 {
-  "generated_at": "2026-12-04T08:13:34.279978+00:00",
+  "generated_at": "2026-12-04T17:01:04.306277+00:00",
   "params": {
     "dedup_s": 60,
     "cooldown_s": 300,
     "min_distinct_for_event": 2
   },
   "summary": {
-    "n_total": 151,
+    "n_total": 152,
     "n_correlated": 18,
-    "n_singleton": 133,
+    "n_singleton": 134,
     "max_convergence": 3,
     "by_severity": {
+      "singleton": 134,
       "medium": 4,
-      "singleton": 133,
       "high": 5,
       "critical": 9
     },
     "by_asset": {
-      "BTC-BRL": 21,
+      "BTC-BRL": 22,
       "ETH-BRL": 30,
       "SOL-BRL": 18,
       "USDT-BRL": 82
     }
   },
   "events": [
+    {
+      "event_id": "evt_20261204_1701_btcbrl",
+      "asset": "BTC-BRL",
+      "opened_at": "2026-12-04T17:01:04+00:00",
+      "closed_at": "2026-12-04T17:01:04+00:00",
+      "duration_s": 0,
+      "distinct_detectors": [
+        "pre_spike"
+      ],
+      "distinct_rules": [
+        "br_pre_spike"
+      ],
+      "n_distinct_detectors": 1,
+      "n_alerts": 1,
+      "max_alert_severity": "medium",
+      "event_severity": "singleton",
+      "is_correlated": false,
+      "narrative": "Sinal isolado em BTC-BRL às 17:01 (pre_spike). 1 alerta(s) bruto(s). Severidade máxima: medium.",
+      "alerts": [
+        {
+          "rule": "br_pre_spike",
+          "severity": "medium",
+          "venue": "Mercado Bitcoin",
+          "asset": "BTC-BRL",
+          "value": 0.3967,
+          "threshold": 0.2,
+          "narrative": "1 venue(s) BR movendo em BTC-BRL (ALTA): Mercado Bitcoin; maior Δ=+0.397% (em Mercado Bitcoin) mas Binance +0.027% (quase parada). Pressão local antes do mercado global reagir.",
+          "context": {
+            "n_venues_br": 1,
+            "max_local_chg_pct": 0.3966694991961039,
+            "binance_change_pct": 0.027062613519857195,
+            "hits": [
+              {
+                "venue": "Mercado Bitcoin",
+                "local_chg": 0.3966694991961039,
+                "b_chg": 0.027062613519857195,
+                "m_prev": 288905.5,
+                "m_now": 290051.5,
+                "b_prev": 288220.5,
+                "b_now": 288298.5
+              }
+            ]
+          },
+          "ts": "2026-12-04T17:01:04+00:00"
+        }
+      ]
+    },
     {
       "event_id": "evt_20261203_1246_btcbrl",
       "asset": "BTC-BRL",
