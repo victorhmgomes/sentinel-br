@@ -1,29 +1,101 @@
 {
-  "generated_at": "2026-12-05T14:43:36.108734+00:00",
+  "generated_at": "2026-12-05T22:01:04.127120+00:00",
   "params": {
     "dedup_s": 60,
     "cooldown_s": 300,
     "min_distinct_for_event": 2
   },
   "summary": {
-    "n_total": 157,
+    "n_total": 159,
     "n_correlated": 21,
-    "n_singleton": 136,
+    "n_singleton": 138,
     "max_convergence": 3,
     "by_severity": {
+      "singleton": 138,
       "high": 7,
-      "singleton": 136,
       "critical": 10,
       "medium": 4
     },
     "by_asset": {
-      "SOL-BRL": 20,
+      "SOL-BRL": 21,
+      "USDT-BRL": 83,
       "ETH-BRL": 32,
-      "BTC-BRL": 23,
-      "USDT-BRL": 82
+      "BTC-BRL": 23
     }
   },
   "events": [
+    {
+      "event_id": "evt_20261205_2201_solbrl",
+      "asset": "SOL-BRL",
+      "opened_at": "2026-12-05T22:01:03+00:00",
+      "closed_at": "2026-12-05T22:01:03+00:00",
+      "duration_s": 0,
+      "distinct_detectors": [
+        "depth_drop"
+      ],
+      "distinct_rules": [
+        "binance_depth_drop"
+      ],
+      "n_distinct_detectors": 1,
+      "n_alerts": 1,
+      "max_alert_severity": "medium",
+      "event_severity": "singleton",
+      "is_correlated": false,
+      "narrative": "Sinal isolado em SOL-BRL às 22:01 (depth_drop). 1 alerta(s) bruto(s). Severidade máxima: medium.",
+      "alerts": [
+        {
+          "rule": "binance_depth_drop",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "SOL-BRL",
+          "value": 322.2,
+          "threshold": 199.3819,
+          "narrative": "Profundidade Binance SOL-BRL caiu 43% (de 569.66 → 322.20 unidades em ±2%).",
+          "context": {
+            "depth_now": 322.2,
+            "depth_median": 569.6624999999999,
+            "drop_pct": 0.4344019485221512
+          },
+          "ts": "2026-12-05T22:01:03+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_20261205_2201_usdtbrl",
+      "asset": "USDT-BRL",
+      "opened_at": "2026-12-05T22:01:03+00:00",
+      "closed_at": "2026-12-05T22:01:03+00:00",
+      "duration_s": 0,
+      "distinct_detectors": [
+        "depth_drop"
+      ],
+      "distinct_rules": [
+        "binance_depth_drop"
+      ],
+      "n_distinct_detectors": 1,
+      "n_alerts": 1,
+      "max_alert_severity": "critical",
+      "event_severity": "singleton",
+      "is_correlated": false,
+      "narrative": "Sinal isolado em USDT-BRL às 22:01 (depth_drop). 1 alerta(s) bruto(s). Severidade máxima: critical.",
+      "alerts": [
+        {
+          "rule": "binance_depth_drop",
+          "severity": "critical",
+          "venue": "Binance",
+          "asset": "USDT-BRL",
+          "value": 156183.3,
+          "threshold": 388202.535,
+          "narrative": "Profundidade Binance USDT-BRL caiu 86% (de 1109150.10 → 156183.30 unidades em ±2%).",
+          "context": {
+            "depth_now": 156183.3,
+            "depth_median": 1109150.0999999999,
+            "drop_pct": 0.8591865068578184
+          },
+          "ts": "2026-12-05T22:01:03+00:00"
+        }
+      ]
+    },
     {
       "event_id": "evt_20261205_1443_solbrl",
       "asset": "SOL-BRL",
