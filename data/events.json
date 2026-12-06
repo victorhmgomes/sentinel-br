@@ -1,29 +1,242 @@
 {
-  "generated_at": "2026-12-06T11:56:55.727580+00:00",
+  "generated_at": "2026-12-06T19:52:54.632618+00:00",
   "params": {
     "dedup_s": 60,
     "cooldown_s": 300,
     "min_distinct_for_event": 2
   },
   "summary": {
-    "n_total": 165,
-    "n_correlated": 23,
-    "n_singleton": 142,
+    "n_total": 169,
+    "n_correlated": 25,
+    "n_singleton": 144,
     "max_convergence": 3,
     "by_severity": {
-      "singleton": 142,
-      "high": 8,
+      "high": 10,
+      "singleton": 144,
       "medium": 5,
       "critical": 10
     },
     "by_asset": {
-      "SOL-BRL": 23,
-      "ETH-BRL": 34,
-      "BTC-BRL": 25,
-      "USDT-BRL": 83
+      "SOL-BRL": 24,
+      "USDT-BRL": 84,
+      "ETH-BRL": 35,
+      "BTC-BRL": 26
     }
   },
   "events": [
+    {
+      "event_id": "evt_20261206_1952_solbrl",
+      "asset": "SOL-BRL",
+      "opened_at": "2026-12-06T19:52:52+00:00",
+      "closed_at": "2026-12-06T19:52:52+00:00",
+      "duration_s": 0,
+      "distinct_detectors": [
+        "depth_drop",
+        "divergence"
+      ],
+      "distinct_rules": [
+        "binance_depth_drop",
+        "binance_vs_br_divergence"
+      ],
+      "n_distinct_detectors": 2,
+      "n_alerts": 2,
+      "max_alert_severity": "high",
+      "event_severity": "high",
+      "is_correlated": true,
+      "narrative": "2 sinais convergentes em SOL-BRL entre 19:52-19:52 (~0s): depth_drop, divergence. 2 alerta(s) bruto(s). Severidade máxima vista: high.",
+      "alerts": [
+        {
+          "rule": "binance_depth_drop",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "SOL-BRL",
+          "value": 320.683,
+          "threshold": 199.3819,
+          "narrative": "Profundidade Binance SOL-BRL caiu 44% (de 569.66 → 320.68 unidades em ±2%).",
+          "context": {
+            "depth_now": 320.683,
+            "depth_median": 569.6624999999999,
+            "drop_pct": 0.4370649287955587
+          },
+          "ts": "2026-12-06T19:52:52+00:00"
+        },
+        {
+          "rule": "binance_vs_br_divergence",
+          "severity": "high",
+          "venue": "Binance",
+          "asset": "SOL-BRL",
+          "value": -1.2648,
+          "threshold": 0.75,
+          "narrative": "Binance SOL-BRL está -1.265% abaixo da média BR (Mercado+Foxbit; n=2). Arb aberta — possível pressão local de fluxo PIX/cash-out.",
+          "context": {
+            "binance_mid": 364.54999999999995,
+            "local_mids": {
+              "Mercado Bitcoin": 374.99,
+              "Foxbit": 363.45000000000005
+            },
+            "avg_local": 369.22,
+            "gap_pct": -1.2648285574996132,
+            "n_br_venues": 2
+          },
+          "ts": "2026-12-06T19:52:52+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_20261206_1952_usdtbrl",
+      "asset": "USDT-BRL",
+      "opened_at": "2026-12-06T19:52:52+00:00",
+      "closed_at": "2026-12-06T19:52:52+00:00",
+      "duration_s": 0,
+      "distinct_detectors": [
+        "depth_drop"
+      ],
+      "distinct_rules": [
+        "binance_depth_drop"
+      ],
+      "n_distinct_detectors": 1,
+      "n_alerts": 1,
+      "max_alert_severity": "critical",
+      "event_severity": "singleton",
+      "is_correlated": false,
+      "narrative": "Sinal isolado em USDT-BRL às 19:52 (depth_drop). 1 alerta(s) bruto(s). Severidade máxima: critical.",
+      "alerts": [
+        {
+          "rule": "binance_depth_drop",
+          "severity": "critical",
+          "venue": "Binance",
+          "asset": "USDT-BRL",
+          "value": 312063.7,
+          "threshold": 440938.995,
+          "narrative": "Profundidade Binance USDT-BRL caiu 75% (de 1259825.70 → 312063.70 unidades em ±2%).",
+          "context": {
+            "depth_now": 312063.70000000007,
+            "depth_median": 1259825.7,
+            "drop_pct": 0.7522961311235355
+          },
+          "ts": "2026-12-06T19:52:52+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_20261206_1952_ethbrl",
+      "asset": "ETH-BRL",
+      "opened_at": "2026-12-06T19:52:52+00:00",
+      "closed_at": "2026-12-06T19:52:52+00:00",
+      "duration_s": 0,
+      "distinct_detectors": [
+        "spread_spike",
+        "depth_drop",
+        "divergence"
+      ],
+      "distinct_rules": [
+        "binance_spread_spike",
+        "binance_depth_drop",
+        "binance_vs_br_divergence"
+      ],
+      "n_distinct_detectors": 3,
+      "n_alerts": 3,
+      "max_alert_severity": "high",
+      "event_severity": "high",
+      "is_correlated": true,
+      "narrative": "3 sinais convergentes em ETH-BRL entre 19:52-19:52 (~0s): spread_spike, depth_drop, divergence. 3 alerta(s) bruto(s). Severidade máxima vista: high.",
+      "alerts": [
+        {
+          "rule": "binance_spread_spike",
+          "severity": "high",
+          "venue": "Binance",
+          "asset": "ETH-BRL",
+          "value": 0.4122,
+          "threshold": 0.2551,
+          "narrative": "Spread Binance ETH-BRL em 0.4122% — 2.0× o p95 recente (0.2040%) e acima do piso de 0.020%.",
+          "context": {
+            "spread_pct": 0.412227907653932,
+            "p95_pct": 0.204049719896377,
+            "median_pct": 0.04647099386177123,
+            "baseline_pct": 0.204049719896377,
+            "ratio": 2.0202326563509847,
+            "floor_pct": 0.02
+          },
+          "ts": "2026-12-06T19:52:52+00:00"
+        },
+        {
+          "rule": "binance_depth_drop",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "ETH-BRL",
+          "value": 15.7809,
+          "threshold": 8.6971,
+          "narrative": "Profundidade Binance ETH-BRL caiu 36% (de 24.85 → 15.78 unidades em ±2%).",
+          "context": {
+            "depth_now": 15.780899999999995,
+            "depth_median": 24.848949999999995,
+            "drop_pct": 0.3649268882588601
+          },
+          "ts": "2026-12-06T19:52:52+00:00"
+        },
+        {
+          "rule": "binance_vs_br_divergence",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "ETH-BRL",
+          "value": -1.237,
+          "threshold": 0.75,
+          "narrative": "Binance ETH-BRL está -1.237% abaixo da média BR (Mercado+Foxbit; n=2). Arb aberta — possível pressão local de fluxo PIX/cash-out.",
+          "context": {
+            "binance_mid": 8551.095,
+            "local_mids": {
+              "Mercado Bitcoin": 8766.5,
+              "Foxbit": 8549.9
+            },
+            "avg_local": 8658.2,
+            "gap_pct": -1.2370354115174214,
+            "n_br_venues": 2
+          },
+          "ts": "2026-12-06T19:52:52+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_20261206_1952_btcbrl",
+      "asset": "BTC-BRL",
+      "opened_at": "2026-12-06T19:52:52+00:00",
+      "closed_at": "2026-12-06T19:52:52+00:00",
+      "duration_s": 0,
+      "distinct_detectors": [
+        "divergence"
+      ],
+      "distinct_rules": [
+        "binance_vs_br_divergence"
+      ],
+      "n_distinct_detectors": 1,
+      "n_alerts": 1,
+      "max_alert_severity": "high",
+      "event_severity": "singleton",
+      "is_correlated": false,
+      "narrative": "Sinal isolado em BTC-BRL às 19:52 (divergence). 1 alerta(s) bruto(s). Severidade máxima: high.",
+      "alerts": [
+        {
+          "rule": "binance_vs_br_divergence",
+          "severity": "high",
+          "venue": "Binance",
+          "asset": "BTC-BRL",
+          "value": -1.2751,
+          "threshold": 0.75,
+          "narrative": "Binance BTC-BRL está -1.275% abaixo da média BR (Mercado+Foxbit; n=2). Arb aberta — possível pressão local de fluxo PIX/cash-out.",
+          "context": {
+            "binance_mid": 274694.0,
+            "local_mids": {
+              "Mercado Bitcoin": 281883.0,
+              "Foxbit": 274600.5
+            },
+            "avg_local": 278241.75,
+            "gap_pct": -1.2750602668363034,
+            "n_br_venues": 2
+          },
+          "ts": "2026-12-06T19:52:52+00:00"
+        }
+      ]
+    },
     {
       "event_id": "evt_20261206_1156_solbrl",
       "asset": "SOL-BRL",
