@@ -1,24 +1,439 @@
 {
   "summary": {
-    "n_items": 1,
+    "n_items": 2,
     "by_severity": {
       "critical": 0,
       "high": 0,
-      "medium": 1,
+      "medium": 2,
       "low": 0,
       "noise": 0
     },
-    "with_watcher_corroboration": 1,
+    "with_watcher_corroboration": 2,
     "top_sources": [
+      [
+        "Livecoins",
+        1
+      ],
       [
         "Folha Mercado",
         1
       ]
     ],
-    "generated_at": "2026-12-05T11:31:09+00:00",
-    "runtime_sec": 3.06
+    "generated_at": "2026-12-06T11:25:32+00:00",
+    "runtime_sec": 3.79
   },
   "items": [
+    {
+      "source": "Livecoins",
+      "bucket": "cripto",
+      "title": "Hacks na Binance e no Mercado Bitcoin levam deputado a cobrar explicações do Banco Central para avaliar criação de mais regras ao mercado",
+      "link": "https://livecoins.com.br/hacks-na-binance-e-no-mercado-bitcoin-levam-deputado-a-cobrar-explicacoes-do-banco-central-para-avaliar-criacao-de-mais-regras-ao-mercado/",
+      "summary": "Requerimento de Aureo Ribeiro cita roubos de US$ 6,3 bilhões e R$ 266 milhões e cobra revisão nas regras do Banco Central sobre custódia Fonte: Hacks na Binance e no Mercado Bitcoin levam deputado a cobrar explicações do Banco Central para avaliar criação de mais regras ao mercado Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube .",
+      "ts_iso": "2026-12-05T11:47:09+00:00",
+      "hash": "5ad9c48f7119a2bd",
+      "_score": {
+        "cyber": 5,
+        "attack": 0,
+        "launder": 0,
+        "cft": 0,
+        "pix": 2,
+        "crypto": 8,
+        "value": 6,
+        "named_fi": 4,
+        "political_noise": 0,
+        "commentary": 0,
+        "incident_verbs": 2
+      },
+      "_hits": {
+        "cyber": [
+          "hacks"
+        ],
+        "pix": [
+          "banco central"
+        ],
+        "crypto": [
+          "bitcoin",
+          "mercado bitcoin",
+          "binance"
+        ],
+        "value": [
+          "r$ 2",
+          "milhões",
+          "bilhões",
+          "us$ 6"
+        ],
+        "named_fi": [
+          "mercado bitcoin"
+        ],
+        "incident_verbs": [
+          "r$ 266 milh"
+        ]
+      },
+      "_total": 27,
+      "_severity": "medium",
+      "_br_focus": {
+        "pos": 11,
+        "neg": 2,
+        "score": 9,
+        "named_fi_bump": 2
+      },
+      "_alerts": [
+        {
+          "ts": "2026-12-03T12:46:35+00:00",
+          "rule": "binance_spread_spike",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "BTC-BRL",
+          "narrative": "Spread Binance BTC-BRL em 0.0412% — 1.4× o p95 recente (0.0299%) e acima do piso de 0.020%."
+        },
+        {
+          "ts": "2026-12-03T12:46:35+00:00",
+          "rule": "binance_price_burst",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "BTC-BRL",
+          "narrative": "Movimento brusco de QUEDA em Binance BTC-BRL: -13.797% (Z=-7.17)."
+        },
+        {
+          "ts": "2026-12-04T17:01:04+00:00",
+          "rule": "br_pre_spike",
+          "severity": "medium",
+          "venue": "Mercado Bitcoin",
+          "asset": "BTC-BRL",
+          "narrative": "1 venue(s) BR movendo em BTC-BRL (ALTA): Mercado Bitcoin; maior Δ=+0.397% (em Mercado Bitcoin) mas Binance +0.027% (quase parada). Pressão local antes do mercado global reagir."
+        },
+        {
+          "ts": "2026-12-05T05:43:45+00:00",
+          "rule": "binance_spread_spike",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "BTC-BRL",
+          "narrative": "Spread Binance BTC-BRL em 0.0683% — 1.7× o p95 recente (0.0412%) e acima do piso de 0.020%."
+        },
+        {
+          "ts": "2026-12-05T05:43:45+00:00",
+          "rule": "binance_spread_spike",
+          "severity": "high",
+          "venue": "Binance",
+          "asset": "ETH-BRL",
+          "narrative": "Spread Binance ETH-BRL em 0.2126% — 2.3× o p95 recente (0.0943%) e acima do piso de 0.020%."
+        },
+        {
+          "ts": "2026-12-05T05:43:45+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "SOL-BRL",
+          "narrative": "Profundidade Binance SOL-BRL caiu 50% (de 569.66 → 282.29 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-05T05:43:45+00:00",
+          "rule": "binance_vs_br_divergence",
+          "severity": "critical",
+          "venue": "Binance",
+          "asset": "BTC-BRL",
+          "narrative": "Binance BTC-BRL está -2.338% abaixo da média BR (Mercado+Foxbit; n=2). Arb aberta — possível pressão local de fluxo PIX/cash-out."
+        },
+        {
+          "ts": "2026-12-05T05:43:45+00:00",
+          "rule": "binance_vs_br_divergence",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "ETH-BRL",
+          "narrative": "Binance ETH-BRL está -1.069% abaixo da média BR (Mercado+Foxbit; n=2). Arb aberta — possível pressão local de fluxo PIX/cash-out."
+        },
+        {
+          "ts": "2026-12-05T14:43:35+00:00",
+          "rule": "binance_spread_spike",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "SOL-BRL",
+          "narrative": "Spread Binance SOL-BRL em 0.1818% — 1.6× o p95 recente (0.1170%) e acima do piso de 0.020%."
+        },
+        {
+          "ts": "2026-12-05T14:43:35+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "high",
+          "venue": "Binance",
+          "asset": "SOL-BRL",
+          "narrative": "Profundidade Binance SOL-BRL caiu 60% (de 569.66 → 225.67 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-05T14:43:35+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "ETH-BRL",
+          "narrative": "Profundidade Binance ETH-BRL caiu 46% (de 25.64 → 13.95 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-05T22:01:03+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "critical",
+          "venue": "Binance",
+          "asset": "USDT-BRL",
+          "narrative": "Profundidade Binance USDT-BRL caiu 86% (de 1109150.10 → 156183.30 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-05T22:01:03+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "SOL-BRL",
+          "narrative": "Profundidade Binance SOL-BRL caiu 43% (de 569.66 → 322.20 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-06T03:13:24+00:00",
+          "rule": "binance_spread_spike",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "BTC-BRL",
+          "narrative": "Spread Binance BTC-BRL em 0.0742% — 1.4× o p95 recente (0.0522%) e acima do piso de 0.020%."
+        },
+        {
+          "ts": "2026-12-06T03:13:24+00:00",
+          "rule": "binance_spread_spike",
+          "severity": "high",
+          "venue": "Binance",
+          "asset": "SOL-BRL",
+          "narrative": "Spread Binance SOL-BRL em 0.2575% — 2.2× o p95 recente (0.1195%) e acima do piso de 0.020%."
+        },
+        {
+          "ts": "2026-12-06T03:13:24+00:00",
+          "rule": "binance_spread_spike",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "ETH-BRL",
+          "narrative": "Spread Binance ETH-BRL em 0.2876% — 1.4× o p95 recente (0.2003%) e acima do piso de 0.020%."
+        },
+        {
+          "ts": "2026-12-06T03:13:24+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "high",
+          "venue": "Binance",
+          "asset": "SOL-BRL",
+          "narrative": "Profundidade Binance SOL-BRL caiu 59% (de 569.66 → 232.47 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-06T03:13:24+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "ETH-BRL",
+          "narrative": "Profundidade Binance ETH-BRL caiu 45% (de 25.64 → 14.09 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-03T12:00:00+00:00",
+          "rule": "volume_zscore",
+          "severity": "critical",
+          "venue": "Binance",
+          "asset": "BTC",
+          "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-12-03T12:00:00+00:00",
+          "rule": "volume_zscore",
+          "severity": "critical",
+          "venue": "Binance",
+          "asset": "ETH",
+          "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-12-03T12:00:00+00:00",
+          "rule": "volume_zscore",
+          "severity": "critical",
+          "venue": "Binance",
+          "asset": "BNB",
+          "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-12-03T12:00:00+00:00",
+          "rule": "volume_zscore",
+          "severity": "critical",
+          "venue": "Binance",
+          "asset": "SOL",
+          "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-12-03T12:00:00+00:00",
+          "rule": "volume_zscore",
+          "severity": "critical",
+          "venue": "Binance",
+          "asset": "XRP",
+          "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-12-03T12:00:00+00:00",
+          "rule": "volume_zscore",
+          "severity": "critical",
+          "venue": "Binance BRL",
+          "asset": "BTC",
+          "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-12-03T12:00:00+00:00",
+          "rule": "volume_zscore",
+          "severity": "critical",
+          "venue": "Foxbit",
+          "asset": "BTC",
+          "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-12-03T12:00:00+00:00",
+          "rule": "volume_zscore",
+          "severity": "critical",
+          "venue": "Foxbit",
+          "asset": "ETH",
+          "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-12-03T12:00:00+00:00",
+          "rule": "ring_of_mules",
+          "severity": "critical",
+          "venue": "BR multi-venue",
+          "asset": "multi",
+          "narrative": "ring_of_mules"
+        },
+        {
+          "ts": "2026-12-03T12:00:00+00:00",
+          "rule": "hourly_corr",
+          "severity": "critical",
+          "venue": "cross-venue",
+          "asset": "multi",
+          "narrative": "hourly_corr"
+        },
+        {
+          "ts": "2026-12-03T12:00:00+00:00",
+          "rule": "volume_zscore",
+          "severity": "high",
+          "venue": "Binance BRL",
+          "asset": "ETH",
+          "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-12-03T12:00:00+00:00",
+          "rule": "volume_zscore",
+          "severity": "high",
+          "venue": "Mercado Bitcoin",
+          "asset": "SOL",
+          "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-12-03T12:00:00+00:00",
+          "rule": "volume_zscore",
+          "severity": "medium",
+          "venue": "Binance BRL",
+          "asset": "SOL",
+          "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-12-04T12:00:00+00:00",
+          "rule": "volume_zscore",
+          "severity": "critical",
+          "venue": "Binance",
+          "asset": "BTC",
+          "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-12-04T12:00:00+00:00",
+          "rule": "volume_zscore",
+          "severity": "critical",
+          "venue": "Binance",
+          "asset": "ETH",
+          "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-12-04T12:00:00+00:00",
+          "rule": "volume_zscore",
+          "severity": "critical",
+          "venue": "Binance",
+          "asset": "BNB",
+          "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-12-04T12:00:00+00:00",
+          "rule": "volume_zscore",
+          "severity": "critical",
+          "venue": "Binance",
+          "asset": "SOL",
+          "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-12-04T12:00:00+00:00",
+          "rule": "volume_zscore",
+          "severity": "critical",
+          "venue": "Foxbit",
+          "asset": "ETH",
+          "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-12-04T12:00:00+00:00",
+          "rule": "hourly_corr",
+          "severity": "critical",
+          "venue": "cross-venue",
+          "asset": "multi",
+          "narrative": "hourly_corr"
+        },
+        {
+          "ts": "2026-12-04T12:00:00+00:00",
+          "rule": "volume_zscore",
+          "severity": "high",
+          "venue": "Binance",
+          "asset": "XRP",
+          "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-12-04T12:00:00+00:00",
+          "rule": "volume_zscore",
+          "severity": "high",
+          "venue": "Foxbit",
+          "asset": "BTC",
+          "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-12-04T12:00:00+00:00",
+          "rule": "ring_of_mules",
+          "severity": "high",
+          "venue": "BR multi-venue",
+          "asset": "multi",
+          "narrative": "ring_of_mules"
+        },
+        {
+          "ts": "2026-12-04T12:00:00+00:00",
+          "rule": "volume_zscore",
+          "severity": "medium",
+          "venue": "Binance BRL",
+          "asset": "BTC",
+          "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-12-04T12:00:00+00:00",
+          "rule": "volume_zscore",
+          "severity": "medium",
+          "venue": "Binance BRL",
+          "asset": "SOL",
+          "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-12-05T12:00:00+00:00",
+          "rule": "br_premium",
+          "severity": "critical",
+          "venue": "Arbitragem BR",
+          "asset": "BTC",
+          "narrative": "br_premium"
+        },
+        {
+          "ts": "2026-12-05T12:00:00+00:00",
+          "rule": "hourly_corr",
+          "severity": "critical",
+          "venue": "cross-venue",
+          "asset": "multi",
+          "narrative": "hourly_corr"
+        }
+      ],
+      "_n_alerts": 44,
+      "_corroboration_score": 5
+    },
     {
       "source": "Folha Mercado",
       "bucket": "economia",
@@ -136,6 +551,86 @@
           "narrative": "Binance ETH-BRL está -1.069% abaixo da média BR (Mercado+Foxbit; n=2). Arb aberta — possível pressão local de fluxo PIX/cash-out."
         },
         {
+          "ts": "2026-12-05T14:43:35+00:00",
+          "rule": "binance_spread_spike",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "SOL-BRL",
+          "narrative": "Spread Binance SOL-BRL em 0.1818% — 1.6× o p95 recente (0.1170%) e acima do piso de 0.020%."
+        },
+        {
+          "ts": "2026-12-05T14:43:35+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "high",
+          "venue": "Binance",
+          "asset": "SOL-BRL",
+          "narrative": "Profundidade Binance SOL-BRL caiu 60% (de 569.66 → 225.67 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-05T14:43:35+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "ETH-BRL",
+          "narrative": "Profundidade Binance ETH-BRL caiu 46% (de 25.64 → 13.95 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-05T22:01:03+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "critical",
+          "venue": "Binance",
+          "asset": "USDT-BRL",
+          "narrative": "Profundidade Binance USDT-BRL caiu 86% (de 1109150.10 → 156183.30 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-05T22:01:03+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "SOL-BRL",
+          "narrative": "Profundidade Binance SOL-BRL caiu 43% (de 569.66 → 322.20 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-06T03:13:24+00:00",
+          "rule": "binance_spread_spike",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "BTC-BRL",
+          "narrative": "Spread Binance BTC-BRL em 0.0742% — 1.4× o p95 recente (0.0522%) e acima do piso de 0.020%."
+        },
+        {
+          "ts": "2026-12-06T03:13:24+00:00",
+          "rule": "binance_spread_spike",
+          "severity": "high",
+          "venue": "Binance",
+          "asset": "SOL-BRL",
+          "narrative": "Spread Binance SOL-BRL em 0.2575% — 2.2× o p95 recente (0.1195%) e acima do piso de 0.020%."
+        },
+        {
+          "ts": "2026-12-06T03:13:24+00:00",
+          "rule": "binance_spread_spike",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "ETH-BRL",
+          "narrative": "Spread Binance ETH-BRL em 0.2876% — 1.4× o p95 recente (0.2003%) e acima do piso de 0.020%."
+        },
+        {
+          "ts": "2026-12-06T03:13:24+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "high",
+          "venue": "Binance",
+          "asset": "SOL-BRL",
+          "narrative": "Profundidade Binance SOL-BRL caiu 59% (de 569.66 → 232.47 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-06T03:13:24+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "ETH-BRL",
+          "narrative": "Profundidade Binance ETH-BRL caiu 45% (de 25.64 → 14.09 unidades em ±2%)."
+        },
+        {
           "ts": "2026-12-01T12:00:00+00:00",
           "rule": "hourly_corr",
           "severity": "critical",
@@ -246,9 +741,113 @@
           "venue": "Binance BRL",
           "asset": "SOL",
           "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-12-04T12:00:00+00:00",
+          "rule": "volume_zscore",
+          "severity": "critical",
+          "venue": "Binance",
+          "asset": "BTC",
+          "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-12-04T12:00:00+00:00",
+          "rule": "volume_zscore",
+          "severity": "critical",
+          "venue": "Binance",
+          "asset": "ETH",
+          "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-12-04T12:00:00+00:00",
+          "rule": "volume_zscore",
+          "severity": "critical",
+          "venue": "Binance",
+          "asset": "BNB",
+          "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-12-04T12:00:00+00:00",
+          "rule": "volume_zscore",
+          "severity": "critical",
+          "venue": "Binance",
+          "asset": "SOL",
+          "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-12-04T12:00:00+00:00",
+          "rule": "volume_zscore",
+          "severity": "critical",
+          "venue": "Foxbit",
+          "asset": "ETH",
+          "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-12-04T12:00:00+00:00",
+          "rule": "hourly_corr",
+          "severity": "critical",
+          "venue": "cross-venue",
+          "asset": "multi",
+          "narrative": "hourly_corr"
+        },
+        {
+          "ts": "2026-12-04T12:00:00+00:00",
+          "rule": "volume_zscore",
+          "severity": "high",
+          "venue": "Binance",
+          "asset": "XRP",
+          "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-12-04T12:00:00+00:00",
+          "rule": "volume_zscore",
+          "severity": "high",
+          "venue": "Foxbit",
+          "asset": "BTC",
+          "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-12-04T12:00:00+00:00",
+          "rule": "ring_of_mules",
+          "severity": "high",
+          "venue": "BR multi-venue",
+          "asset": "multi",
+          "narrative": "ring_of_mules"
+        },
+        {
+          "ts": "2026-12-04T12:00:00+00:00",
+          "rule": "volume_zscore",
+          "severity": "medium",
+          "venue": "Binance BRL",
+          "asset": "BTC",
+          "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-12-04T12:00:00+00:00",
+          "rule": "volume_zscore",
+          "severity": "medium",
+          "venue": "Binance BRL",
+          "asset": "SOL",
+          "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-12-05T12:00:00+00:00",
+          "rule": "br_premium",
+          "severity": "critical",
+          "venue": "Arbitragem BR",
+          "asset": "BTC",
+          "narrative": "br_premium"
+        },
+        {
+          "ts": "2026-12-05T12:00:00+00:00",
+          "rule": "hourly_corr",
+          "severity": "critical",
+          "venue": "cross-venue",
+          "asset": "multi",
+          "narrative": "hourly_corr"
         }
       ],
-      "_n_alerts": 23,
+      "_n_alerts": 46,
       "_corroboration_score": 5
     }
   ]
