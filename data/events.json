@@ -1,29 +1,147 @@
 {
-  "generated_at": "2026-12-06T19:52:54.632618+00:00",
+  "generated_at": "2026-12-07T01:41:14.965064+00:00",
   "params": {
     "dedup_s": 60,
     "cooldown_s": 300,
     "min_distinct_for_event": 2
   },
   "summary": {
-    "n_total": 169,
+    "n_total": 172,
     "n_correlated": 25,
-    "n_singleton": 144,
+    "n_singleton": 147,
     "max_convergence": 3,
     "by_severity": {
+      "singleton": 147,
       "high": 10,
-      "singleton": 144,
       "medium": 5,
       "critical": 10
     },
     "by_asset": {
-      "SOL-BRL": 24,
-      "USDT-BRL": 84,
-      "ETH-BRL": 35,
-      "BTC-BRL": 26
+      "SOL-BRL": 25,
+      "ETH-BRL": 36,
+      "BTC-BRL": 27,
+      "USDT-BRL": 84
     }
   },
   "events": [
+    {
+      "event_id": "evt_20261207_0141_solbrl",
+      "asset": "SOL-BRL",
+      "opened_at": "2026-12-07T01:41:13+00:00",
+      "closed_at": "2026-12-07T01:41:13+00:00",
+      "duration_s": 0,
+      "distinct_detectors": [
+        "divergence"
+      ],
+      "distinct_rules": [
+        "binance_vs_br_divergence"
+      ],
+      "n_distinct_detectors": 1,
+      "n_alerts": 1,
+      "max_alert_severity": "medium",
+      "event_severity": "singleton",
+      "is_correlated": false,
+      "narrative": "Sinal isolado em SOL-BRL às 01:41 (divergence). 1 alerta(s) bruto(s). Severidade máxima: medium.",
+      "alerts": [
+        {
+          "rule": "binance_vs_br_divergence",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "SOL-BRL",
+          "value": -1.1214,
+          "threshold": 0.75,
+          "narrative": "Binance SOL-BRL está -1.121% abaixo da média BR (Mercado+Foxbit; n=2). Arb aberta — possível pressão local de fluxo PIX/cash-out.",
+          "context": {
+            "binance_mid": 357.54999999999995,
+            "local_mids": {
+              "Mercado Bitcoin": 367.66499999999996,
+              "Foxbit": 355.545
+            },
+            "avg_local": 361.605,
+            "gap_pct": -1.1213893613196895,
+            "n_br_venues": 2
+          },
+          "ts": "2026-12-07T01:41:13+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_20261207_0141_ethbrl",
+      "asset": "ETH-BRL",
+      "opened_at": "2026-12-07T01:41:13+00:00",
+      "closed_at": "2026-12-07T01:41:13+00:00",
+      "duration_s": 0,
+      "distinct_detectors": [
+        "depth_drop"
+      ],
+      "distinct_rules": [
+        "binance_depth_drop"
+      ],
+      "n_distinct_detectors": 1,
+      "n_alerts": 1,
+      "max_alert_severity": "medium",
+      "event_severity": "singleton",
+      "is_correlated": false,
+      "narrative": "Sinal isolado em ETH-BRL às 01:41 (depth_drop). 1 alerta(s) bruto(s). Severidade máxima: medium.",
+      "alerts": [
+        {
+          "rule": "binance_depth_drop",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "ETH-BRL",
+          "value": 13.3146,
+          "threshold": 8.5692,
+          "narrative": "Profundidade Binance ETH-BRL caiu 46% (de 24.48 → 13.31 unidades em ±2%).",
+          "context": {
+            "depth_now": 13.314600000000002,
+            "depth_median": 24.483349999999998,
+            "drop_pct": 0.4561773613496518
+          },
+          "ts": "2026-12-07T01:41:13+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_20261207_0141_btcbrl",
+      "asset": "BTC-BRL",
+      "opened_at": "2026-12-07T01:41:13+00:00",
+      "closed_at": "2026-12-07T01:41:13+00:00",
+      "duration_s": 0,
+      "distinct_detectors": [
+        "divergence"
+      ],
+      "distinct_rules": [
+        "binance_vs_br_divergence"
+      ],
+      "n_distinct_detectors": 1,
+      "n_alerts": 1,
+      "max_alert_severity": "critical",
+      "event_severity": "singleton",
+      "is_correlated": false,
+      "narrative": "Sinal isolado em BTC-BRL às 01:41 (divergence). 1 alerta(s) bruto(s). Severidade máxima: critical.",
+      "alerts": [
+        {
+          "rule": "binance_vs_br_divergence",
+          "severity": "critical",
+          "venue": "Binance",
+          "asset": "BTC-BRL",
+          "value": -2.8765,
+          "threshold": 0.75,
+          "narrative": "Binance BTC-BRL está -2.877% abaixo da média BR (Mercado+Foxbit; n=2). Arb aberta — possível pressão local de fluxo PIX/cash-out.",
+          "context": {
+            "binance_mid": 272189.0,
+            "local_mids": {
+              "Mercado Bitcoin": 288257.5,
+              "Foxbit": 272243.5
+            },
+            "avg_local": 280250.5,
+            "gap_pct": -2.876533672553662,
+            "n_br_venues": 2
+          },
+          "ts": "2026-12-07T01:41:13+00:00"
+        }
+      ]
+    },
     {
       "event_id": "evt_20261206_1952_solbrl",
       "asset": "SOL-BRL",
@@ -7021,11 +7139,11 @@
       ]
     },
     {
-      "event_id": "evt_20260419_1326_solbrl",
+      "event_id": "evt_20260419_1328_solbrl",
       "asset": "SOL-BRL",
-      "opened_at": "2026-04-19T13:26:26+00:00",
+      "opened_at": "2026-04-19T13:28:05+00:00",
       "closed_at": "2026-04-19T13:29:46+00:00",
-      "duration_s": 200,
+      "duration_s": 101,
       "distinct_detectors": [
         "divergence"
       ],
@@ -7033,31 +7151,12 @@
         "binance_vs_br_divergence"
       ],
       "n_distinct_detectors": 1,
-      "n_alerts": 3,
+      "n_alerts": 2,
       "max_alert_severity": "high",
       "event_severity": "singleton",
       "is_correlated": false,
-      "narrative": "Sinal isolado em SOL-BRL às 13:26 (divergence). 3 alerta(s) bruto(s). Severidade máxima: high.",
+      "narrative": "Sinal isolado em SOL-BRL às 13:28 (divergence). 2 alerta(s) bruto(s). Severidade máxima: high.",
       "alerts": [
-        {
-          "rule": "binance_vs_br_divergence",
-          "severity": "high",
-          "venue": "Binance",
-          "asset": "SOL-BRL",
-          "value": 0.6099,
-          "threshold": 0.3,
-          "narrative": "Binance SOL-BRL está +0.610% acima da média MB+Foxbit. Arb aberta — possível pressão local de fluxo PIX/cash-out.",
-          "context": {
-            "binance_mid": 433.05,
-            "local_mids": {
-              "Mercado Bitcoin": 427.895,
-              "Foxbit": 432.955
-            },
-            "avg_local": 430.42499999999995,
-            "gap_pct": 0.6098623453563472
-          },
-          "ts": "2026-04-19T13:26:26+00:00"
-        },
         {
           "rule": "binance_vs_br_divergence",
           "severity": "high",
