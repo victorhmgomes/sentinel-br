@@ -1,29 +1,106 @@
 {
-  "generated_at": "2026-12-08T22:11:03.003827+00:00",
+  "generated_at": "2026-12-09T06:43:30.923868+00:00",
   "params": {
     "dedup_s": 60,
     "cooldown_s": 300,
     "min_distinct_for_event": 2
   },
   "summary": {
-    "n_total": 178,
+    "n_total": 180,
     "n_correlated": 26,
-    "n_singleton": 152,
+    "n_singleton": 154,
     "max_convergence": 3,
     "by_severity": {
+      "singleton": 154,
       "critical": 11,
-      "singleton": 152,
       "high": 10,
       "medium": 5
     },
     "by_asset": {
-      "USDT-BRL": 85,
+      "USDT-BRL": 86,
+      "ETH-BRL": 38,
       "SOL-BRL": 27,
-      "BTC-BRL": 29,
-      "ETH-BRL": 37
+      "BTC-BRL": 29
     }
   },
   "events": [
+    {
+      "event_id": "evt_20261209_0643_usdtbrl",
+      "asset": "USDT-BRL",
+      "opened_at": "2026-12-09T06:43:30+00:00",
+      "closed_at": "2026-12-09T06:43:30+00:00",
+      "duration_s": 0,
+      "distinct_detectors": [
+        "depth_drop"
+      ],
+      "distinct_rules": [
+        "binance_depth_drop"
+      ],
+      "n_distinct_detectors": 1,
+      "n_alerts": 1,
+      "max_alert_severity": "medium",
+      "event_severity": "singleton",
+      "is_correlated": false,
+      "narrative": "Sinal isolado em USDT-BRL às 06:43 (depth_drop). 1 alerta(s) bruto(s). Severidade máxima: medium.",
+      "alerts": [
+        {
+          "rule": "binance_depth_drop",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "USDT-BRL",
+          "value": 653081.3,
+          "threshold": 384539.9075,
+          "narrative": "Profundidade Binance USDT-BRL caiu 41% (de 1098685.45 → 653081.30 unidades em ±2%).",
+          "context": {
+            "depth_now": 653081.3,
+            "depth_median": 1098685.45,
+            "drop_pct": 0.40557936759788704
+          },
+          "ts": "2026-12-09T06:43:30+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_20261209_0643_ethbrl",
+      "asset": "ETH-BRL",
+      "opened_at": "2026-12-09T06:43:30+00:00",
+      "closed_at": "2026-12-09T06:43:30+00:00",
+      "duration_s": 0,
+      "distinct_detectors": [
+        "divergence"
+      ],
+      "distinct_rules": [
+        "binance_vs_br_divergence"
+      ],
+      "n_distinct_detectors": 1,
+      "n_alerts": 1,
+      "max_alert_severity": "high",
+      "event_severity": "singleton",
+      "is_correlated": false,
+      "narrative": "Sinal isolado em ETH-BRL às 06:43 (divergence). 1 alerta(s) bruto(s). Severidade máxima: high.",
+      "alerts": [
+        {
+          "rule": "binance_vs_br_divergence",
+          "severity": "high",
+          "venue": "Binance",
+          "asset": "ETH-BRL",
+          "value": -1.6243,
+          "threshold": 0.75,
+          "narrative": "Binance ETH-BRL está -1.624% abaixo da média BR (Mercado+Foxbit; n=2). Arb aberta — possível pressão local de fluxo PIX/cash-out.",
+          "context": {
+            "binance_mid": 8103.305,
+            "local_mids": {
+              "Mercado Bitcoin": 8370.0,
+              "Foxbit": 8104.2
+            },
+            "avg_local": 8237.1,
+            "gap_pct": -1.6242973862160233,
+            "n_br_venues": 2
+          },
+          "ts": "2026-12-09T06:43:30+00:00"
+        }
+      ]
+    },
     {
       "event_id": "evt_20261208_1053_usdtbrl",
       "asset": "USDT-BRL",
