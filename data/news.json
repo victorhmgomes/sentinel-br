@@ -15,8 +15,8 @@
         1
       ]
     ],
-    "generated_at": "2026-12-08T13:57:34+00:00",
-    "runtime_sec": 3.76
+    "generated_at": "2026-12-09T15:57:40+00:00",
+    "runtime_sec": 4.14
   },
   "items": [
     {
@@ -362,6 +362,22 @@
           "narrative": "Fuga para stablecoin: ativos de risco em queda média -2.27% · USDT-BRL bid-heavy (imbalance +0.45). Padrão de laundering pós-hack — conversão de BTC/ETH/SOL em USDT-BRL para preservar valor durante layering."
         },
         {
+          "ts": "2026-12-09T06:43:30+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "USDT-BRL",
+          "narrative": "Profundidade Binance USDT-BRL caiu 41% (de 1098685.45 → 653081.30 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-09T06:43:30+00:00",
+          "rule": "binance_vs_br_divergence",
+          "severity": "high",
+          "venue": "Binance",
+          "asset": "ETH-BRL",
+          "narrative": "Binance ETH-BRL está -1.624% abaixo da média BR (Mercado+Foxbit; n=2). Arb aberta — possível pressão local de fluxo PIX/cash-out."
+        },
+        {
           "ts": "2026-12-05T12:00:00+00:00",
           "rule": "volume_zscore",
           "severity": "critical",
@@ -432,9 +448,17 @@
           "venue": "Binance BRL",
           "asset": "BTC",
           "narrative": "volume_zscore"
+        },
+        {
+          "ts": "2026-12-07T12:00:00+00:00",
+          "rule": "volume_zscore",
+          "severity": "medium",
+          "venue": "Foxbit",
+          "asset": "USDT",
+          "narrative": "volume_zscore"
         }
       ],
-      "_n_alerts": 46,
+      "_n_alerts": 49,
       "_corroboration_score": 5
     }
   ]
