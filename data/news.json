@@ -1,24 +1,129 @@
 {
   "summary": {
-    "n_items": 1,
+    "n_items": 2,
     "by_severity": {
       "critical": 0,
       "high": 0,
-      "medium": 1,
+      "medium": 2,
       "low": 0,
       "noise": 0
     },
-    "with_watcher_corroboration": 1,
+    "with_watcher_corroboration": 2,
     "top_sources": [
+      [
+        "G1 Economia",
+        1
+      ],
       [
         "Valor Investe",
         1
       ]
     ],
-    "generated_at": "2026-12-10T17:44:23+00:00",
-    "runtime_sec": 3.7
+    "generated_at": "2026-12-11T19:01:31+00:00",
+    "runtime_sec": 3.91
   },
   "items": [
+    {
+      "source": "G1 Economia",
+      "bucket": "economia",
+      "title": "Em meio a ataques hackers, Nova Zelândia recomenda ter conta em mais de um banco",
+      "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/11/em-meio-a-ataques-hackers-nova-zelandia-recomenda-ter-conta-em-mais-de-um-banco.ghtml",
+      "summary": "Homem segura cartão de crédito na mão enquanto digita em um notebook Rupixen.com/Unsplash/Reprodução O banco central da Nova Zelândia (RBNZ) recomendou que clientes de bancos no país abram contas em uma segunda instituição financeira. A medida busca reduzir transtornos causados por eventuais ataques cibernéticos ou outras falhas nos serviços bancários. A orientação, divulgada na quinta-feira (10), surge em meio a uma série de incidentes cibernéticos que atingiram empresas na Nova Zelândia e na vizinha Austrália. Ataques também levaram à paralisação de fábricas e à exposição de dados pessoais e",
+      "ts_iso": "2026-12-11T06:00:00+00:00",
+      "hash": "0fbcff3378f62362",
+      "_score": {
+        "cyber": 10,
+        "attack": 2,
+        "launder": 0,
+        "cft": 0,
+        "pix": 2,
+        "crypto": 0,
+        "value": 0,
+        "named_fi": 0,
+        "political_noise": 0,
+        "commentary": 0,
+        "incident_verbs": 0
+      },
+      "_hits": {
+        "cyber": [
+          "hackers",
+          "hackers"
+        ],
+        "attack": [
+          "ataques"
+        ],
+        "pix": [
+          "banco central"
+        ]
+      },
+      "_total": 14,
+      "_severity": "medium",
+      "_br_focus": {
+        "pos": 2,
+        "neg": 0,
+        "score": 2
+      },
+      "_alerts": [
+        {
+          "ts": "2026-12-08T10:53:59+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "SOL-BRL",
+          "narrative": "Profundidade Binance SOL-BRL caiu 44% (de 569.66 → 320.91 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-08T10:53:59+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "critical",
+          "venue": "Binance",
+          "asset": "USDT-BRL",
+          "narrative": "Profundidade Binance USDT-BRL caiu 79% (de 1295822.55 → 278507.50 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-08T10:53:59+00:00",
+          "rule": "br_pre_spike",
+          "severity": "medium",
+          "venue": "Mercado Bitcoin",
+          "asset": "BTC-BRL",
+          "narrative": "1 venue(s) BR movendo em BTC-BRL (QUEDA): Mercado Bitcoin; maior Δ=-0.282% (em Mercado Bitcoin) mas Binance +0.085% (quase parada). Pressão local antes do mercado global reagir."
+        },
+        {
+          "ts": "2026-12-08T10:53:59+00:00",
+          "rule": "br_pre_spike",
+          "severity": "medium",
+          "venue": "Ripio Trade",
+          "asset": "USDT-BRL",
+          "narrative": "1 venue(s) BR movendo em USDT-BRL (ALTA): Ripio Trade; maior Δ=+0.202% (em Ripio Trade) mas Binance +0.029% (quase parada). Pressão local antes do mercado global reagir."
+        },
+        {
+          "ts": "2026-12-08T10:53:59+00:00",
+          "rule": "stablecoin_flight",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "USDT-BRL",
+          "narrative": "Fuga para stablecoin: ativos de risco em queda média -2.27% · USDT-BRL bid-heavy (imbalance +0.45). Padrão de laundering pós-hack — conversão de BTC/ETH/SOL em USDT-BRL para preservar valor durante layering."
+        },
+        {
+          "ts": "2026-12-09T06:43:30+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "USDT-BRL",
+          "narrative": "Profundidade Binance USDT-BRL caiu 41% (de 1098685.45 → 653081.30 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-09T06:43:30+00:00",
+          "rule": "binance_vs_br_divergence",
+          "severity": "high",
+          "venue": "Binance",
+          "asset": "ETH-BRL",
+          "narrative": "Binance ETH-BRL está -1.624% abaixo da média BR (Mercado+Foxbit; n=2). Arb aberta — possível pressão local de fluxo PIX/cash-out."
+        }
+      ],
+      "_n_alerts": 7,
+      "_corroboration_score": 5
+    },
     {
       "source": "Valor Investe",
       "bucket": "economia",
