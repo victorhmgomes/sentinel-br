@@ -1,14 +1,14 @@
 {
   "summary": {
-    "n_items": 2,
+    "n_items": 4,
     "by_severity": {
       "critical": 0,
       "high": 0,
-      "medium": 2,
+      "medium": 4,
       "low": 0,
       "noise": 0
     },
-    "with_watcher_corroboration": 2,
+    "with_watcher_corroboration": 3,
     "top_sources": [
       [
         "G1 Economia",
@@ -17,10 +17,18 @@
       [
         "Valor Investe",
         1
+      ],
+      [
+        "Tecmundo",
+        1
+      ],
+      [
+        "Folha Mercado",
+        1
       ]
     ],
-    "generated_at": "2026-12-11T19:01:31+00:00",
-    "runtime_sec": 3.91
+    "generated_at": "2026-12-12T17:44:54+00:00",
+    "runtime_sec": 3.48
   },
   "items": [
     {
@@ -565,6 +573,120 @@
       ],
       "_n_alerts": 49,
       "_corroboration_score": 5
+    },
+    {
+      "source": "Tecmundo",
+      "bucket": "seguranca",
+      "title": "CAIXA sofre ataque cibernético com desvio financeiro e aciona Polícia Federal",
+      "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/caixa-sofre-ataque-cibernetico-com-desvio-financeiro-e-aciona-policia-federal/",
+      "summary": "",
+      "ts_iso": "2026-12-11T21:48:00+00:00",
+      "hash": "f132e03ba60bcb9c",
+      "_score": {
+        "cyber": 6,
+        "attack": 5,
+        "launder": 3,
+        "cft": 0,
+        "pix": 0,
+        "crypto": 0,
+        "value": 0,
+        "named_fi": 3,
+        "political_noise": 0,
+        "commentary": 0,
+        "incident_verbs": 4
+      },
+      "_hits": {
+        "cyber": [
+          "ataque cibernético"
+        ],
+        "attack": [
+          "ataque",
+          "desvio"
+        ],
+        "launder": [
+          "polícia federal"
+        ],
+        "named_fi": [
+          "caixa"
+        ],
+        "incident_verbs": [
+          "sofre ataque"
+        ]
+      },
+      "_total": 21,
+      "_severity": "medium",
+      "_br_focus": {
+        "pos": 3,
+        "neg": 0,
+        "score": 3
+      },
+      "_alerts": [
+        {
+          "ts": "2026-12-09T06:43:30+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "USDT-BRL",
+          "narrative": "Profundidade Binance USDT-BRL caiu 41% (de 1098685.45 → 653081.30 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-09T06:43:30+00:00",
+          "rule": "binance_vs_br_divergence",
+          "severity": "high",
+          "venue": "Binance",
+          "asset": "ETH-BRL",
+          "narrative": "Binance ETH-BRL está -1.624% abaixo da média BR (Mercado+Foxbit; n=2). Arb aberta — possível pressão local de fluxo PIX/cash-out."
+        }
+      ],
+      "_n_alerts": 2,
+      "_corroboration_score": 3
+    },
+    {
+      "source": "Folha Mercado",
+      "bucket": "economia",
+      "title": "Empresas calculam perdas superiores a R$ 100 milhões com ataque cibernético no porto de Santos",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2026/12/empresas-calculam-perdas-superiores-a-r-100-milhoes-com-ataque-cibernetico-no-porto-de-santos.shtml",
+      "summary": "Terminais e pessoas ligadas à operação do porto de Santos ouvidos pela Folha calculam em mais de R$ 100 milhões os prejuízos causados na operação portuária pelo ataque cibernético ocorrido no início do mês passado. Leia mais (12/12/2026 - 11h00)",
+      "ts_iso": "2026-12-12T14:00:00+00:00",
+      "hash": "e0f83551eba35818",
+      "_score": {
+        "cyber": 6,
+        "attack": 2,
+        "launder": 0,
+        "cft": 0,
+        "pix": 0,
+        "crypto": 0,
+        "value": 3,
+        "named_fi": 0,
+        "political_noise": 0,
+        "commentary": 0,
+        "incident_verbs": 2
+      },
+      "_hits": {
+        "cyber": [
+          "ataque cibernético"
+        ],
+        "attack": [
+          "ataque"
+        ],
+        "value": [
+          "r$ 1",
+          "milhões"
+        ],
+        "incident_verbs": [
+          "r$ 100 milh"
+        ]
+      },
+      "_total": 13,
+      "_severity": "medium",
+      "_br_focus": {
+        "pos": 3,
+        "neg": 0,
+        "score": 3
+      },
+      "_alerts": [],
+      "_n_alerts": 0,
+      "_corroboration_score": 1
     }
   ]
 }
