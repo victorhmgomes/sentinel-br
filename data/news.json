@@ -1,10 +1,10 @@
 {
   "summary": {
-    "n_items": 4,
+    "n_items": 5,
     "by_severity": {
       "critical": 0,
       "high": 0,
-      "medium": 4,
+      "medium": 5,
       "low": 0,
       "noise": 0
     },
@@ -23,12 +23,16 @@
         1
       ],
       [
+        "Portal do Bitcoin",
+        1
+      ],
+      [
         "Folha Mercado",
         1
       ]
     ],
-    "generated_at": "2026-12-13T17:02:00+00:00",
-    "runtime_sec": 3.83
+    "generated_at": "2026-12-14T18:33:34+00:00",
+    "runtime_sec": 2.94
   },
   "items": [
     {
@@ -640,6 +644,50 @@
       ],
       "_n_alerts": 2,
       "_corroboration_score": 3
+    },
+    {
+      "source": "Portal do Bitcoin",
+      "bucket": "cripto",
+      "title": "Banco Central anuncia novas exigências de informações financeiras para empresas de criptomoedas",
+      "link": "https://portaldobitcoin.uol.com.br/banco-central-anuncia-novas-exigencias-de-informacoes-financeiras-para-empresas-de-criptomoedas/",
+      "summary": "Prestadoras de serviços de ativos virtuais terão de enviar informações sobre capital, limites operacionais e exposição a riscos a partir de janeiro O post Banco Central anuncia novas exigências de informações financeiras para empresas de criptomoedas apareceu primeiro em Portal do Bitcoin .",
+      "ts_iso": "2026-12-14T12:58:00+00:00",
+      "hash": "a773c0e50df5fb23",
+      "_score": {
+        "cyber": 0,
+        "attack": 0,
+        "launder": 0,
+        "cft": 4,
+        "pix": 2,
+        "crypto": 4,
+        "value": 0,
+        "named_fi": 0,
+        "political_noise": 0,
+        "commentary": 0,
+        "incident_verbs": 0
+      },
+      "_hits": {
+        "cft": [
+          "prestadoras de serviços de ativos virtuais"
+        ],
+        "pix": [
+          "banco central"
+        ],
+        "crypto": [
+          "bitcoin",
+          "criptomoedas"
+        ]
+      },
+      "_total": 10,
+      "_severity": "medium",
+      "_br_focus": {
+        "pos": 2,
+        "neg": 0,
+        "score": 2
+      },
+      "_alerts": [],
+      "_n_alerts": 0,
+      "_corroboration_score": 1
     },
     {
       "source": "Folha Mercado",
