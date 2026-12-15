@@ -1,38 +1,42 @@
 {
   "summary": {
-    "n_items": 5,
+    "n_items": 8,
     "by_severity": {
-      "critical": 0,
+      "critical": 1,
       "high": 0,
-      "medium": 5,
+      "medium": 7,
       "low": 0,
       "noise": 0
     },
-    "with_watcher_corroboration": 3,
+    "with_watcher_corroboration": 8,
     "top_sources": [
       [
         "G1 Economia",
-        1
+        2
+      ],
+      [
+        "Folha Mercado",
+        2
       ],
       [
         "Valor Investe",
         1
       ],
       [
-        "Tecmundo",
+        "G1 Política",
+        1
+      ],
+      [
+        "MoneyTimes Cripto",
         1
       ],
       [
         "Portal do Bitcoin",
         1
-      ],
-      [
-        "Folha Mercado",
-        1
       ]
     ],
-    "generated_at": "2026-12-14T18:33:34+00:00",
-    "runtime_sec": 2.94
+    "generated_at": "2026-12-15T22:39:38+00:00",
+    "runtime_sec": 2.99
   },
   "items": [
     {
@@ -579,17 +583,17 @@
       "_corroboration_score": 5
     },
     {
-      "source": "Tecmundo",
-      "bucket": "seguranca",
-      "title": "CAIXA sofre ataque cibernético com desvio financeiro e aciona Polícia Federal",
-      "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/caixa-sofre-ataque-cibernetico-com-desvio-financeiro-e-aciona-policia-federal/",
-      "summary": "",
-      "ts_iso": "2026-12-11T21:48:00+00:00",
-      "hash": "f132e03ba60bcb9c",
+      "source": "Folha Mercado",
+      "bucket": "economia",
+      "title": "PF faz operação contra grupo suspeito de fraudes eletrônicas na Caixa",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/pf-faz-operacao-contra-grupo-suspeito-de-fraudes-eletronicas-na-caixa.shtml",
+      "summary": "A Polícia Federal deflagrou nesta terça-feira (15) uma operação contra um grupo suspeito de promover invasões de sistemas informatizados e fraudes eletrônicas contra correntistas da Caixa Econômica Federal , informou a PF em nota. Leia mais (12/15/2026 - 11h51)",
+      "ts_iso": "2026-12-15T14:51:00+00:00",
+      "hash": "20f8613ebb095043",
       "_score": {
-        "cyber": 6,
-        "attack": 5,
-        "launder": 3,
+        "cyber": 5,
+        "attack": 3,
+        "launder": 8,
         "cft": 0,
         "pix": 0,
         "crypto": 0,
@@ -597,53 +601,265 @@
         "named_fi": 3,
         "political_noise": 0,
         "commentary": 0,
-        "incident_verbs": 4
+        "incident_verbs": 0
       },
       "_hits": {
         "cyber": [
-          "ataque cibernético"
+          "invasões"
         ],
         "attack": [
-          "ataque",
-          "desvio"
+          "fraudes"
         ],
         "launder": [
-          "polícia federal"
+          "pf",
+          "polícia federal",
+          "deflagrou"
         ],
         "named_fi": [
           "caixa"
-        ],
-        "incident_verbs": [
-          "sofre ataque"
         ]
       },
-      "_total": 21,
-      "_severity": "medium",
+      "_total": 19,
+      "_severity": "critical",
       "_br_focus": {
-        "pos": 3,
+        "pos": 5,
         "neg": 0,
-        "score": 3
+        "score": 5
       },
       "_alerts": [
         {
-          "ts": "2026-12-09T06:43:30+00:00",
-          "rule": "binance_depth_drop",
-          "severity": "medium",
-          "venue": "Binance",
-          "asset": "USDT-BRL",
-          "narrative": "Profundidade Binance USDT-BRL caiu 41% (de 1098685.45 → 653081.30 unidades em ±2%)."
-        },
-        {
-          "ts": "2026-12-09T06:43:30+00:00",
-          "rule": "binance_vs_br_divergence",
+          "ts": "2026-12-15T20:53:36+00:00",
+          "rule": "br_pre_spike",
           "severity": "high",
-          "venue": "Binance",
-          "asset": "ETH-BRL",
-          "narrative": "Binance ETH-BRL está -1.624% abaixo da média BR (Mercado+Foxbit; n=2). Arb aberta — possível pressão local de fluxo PIX/cash-out."
+          "venue": "Mercado Bitcoin",
+          "asset": "USDT-BRL",
+          "narrative": "1 venue(s) BR movendo em USDT-BRL (QUEDA): Mercado Bitcoin; maior Δ=-0.839% (em Mercado Bitcoin) mas Binance -0.090% (quase parada). Pressão local antes do mercado global reagir."
         }
       ],
-      "_n_alerts": 2,
-      "_corroboration_score": 3
+      "_n_alerts": 1,
+      "_corroboration_score": 4
+    },
+    {
+      "source": "Folha Mercado",
+      "bucket": "economia",
+      "title": "CECyber treina grandes bancos contra ataques cibernéticos",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/cecyber-treina-grandes-bancos-contra-ataques-ciberneticos.shtml",
+      "summary": "A onda de invasões cibernéticas ao redor do mundo , que cresceu ainda mais nos últimos meses, tem impulsionado a demanda no setor financeiro pelos serviços da empresa brasileira CECyber (Centro de Excelência em Cibersegurança), que tem na carteira de clientes bancos como Itaú , Bradesco e Banco do Brasil , três dos maiores players do setor. Leia mais (12/15/2026 - 17h00)",
+      "ts_iso": "2026-12-15T20:00:00+00:00",
+      "hash": "8f2bd5888de6477d",
+      "_score": {
+        "cyber": 8,
+        "attack": 2,
+        "launder": 0,
+        "cft": 0,
+        "pix": 0,
+        "crypto": 1,
+        "value": 0,
+        "named_fi": 9,
+        "political_noise": 0,
+        "commentary": 0,
+        "incident_verbs": 0
+      },
+      "_hits": {
+        "cyber": [
+          "invasões",
+          "cibersegurança"
+        ],
+        "attack": [
+          "ataques"
+        ],
+        "crypto": [
+          "carteira"
+        ],
+        "named_fi": [
+          "itaú",
+          "bradesco",
+          "banco do brasil"
+        ]
+      },
+      "_total": 20,
+      "_severity": "medium",
+      "_br_focus": {
+        "pos": 13,
+        "neg": 0,
+        "score": 13,
+        "named_fi_bump": 3
+      },
+      "_alerts": [
+        {
+          "ts": "2026-12-15T20:53:36+00:00",
+          "rule": "br_pre_spike",
+          "severity": "high",
+          "venue": "Mercado Bitcoin",
+          "asset": "USDT-BRL",
+          "narrative": "1 venue(s) BR movendo em USDT-BRL (QUEDA): Mercado Bitcoin; maior Δ=-0.839% (em Mercado Bitcoin) mas Binance -0.090% (quase parada). Pressão local antes do mercado global reagir."
+        }
+      ],
+      "_n_alerts": 1,
+      "_corroboration_score": 2
+    },
+    {
+      "source": "G1 Política",
+      "bucket": "policia",
+      "title": "Delator do Master simulou ganhar na loteria 920 vezes, diz PF; montante foi usado em propina a Ibaneis, diz PGR",
+      "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/15/delator-do-master-e-dark-horse-simulou-ganhar-na-loteria-920-vezes-diz-pf.ghtml",
+      "summary": "Delator do Master simulou 920 prêmios na loteria Antônio Carlos Freixo Júnior, delator com papel central na investigação sobre as fraudes do Banco Master, simulou ter ganhado na loteria 920 vezes em um intervalo de três meses, segundo representação da Polícia Federal (PF). De acordo com a Procuradoria-Geral da República (PGR), o esquema de lavagem de dinheiro envolvendo casas lotéricas foi usado para pagar propina a Ibaneis Rocha, ex-governador do Distrito Federal. Os valores, segundo a PGR, eram recolhidos em São Paulo, transportados em aviões e entregues a um motorista de confiança de Daniel",
+      "ts_iso": "2026-12-15T18:19:54+00:00",
+      "hash": "319ac77c3f3f5c04",
+      "_score": {
+        "cyber": 0,
+        "attack": 3,
+        "launder": 9,
+        "cft": 0,
+        "pix": 0,
+        "crypto": 0,
+        "value": 0,
+        "named_fi": 6,
+        "political_noise": 0,
+        "commentary": 0,
+        "incident_verbs": 0
+      },
+      "_hits": {
+        "attack": [
+          "fraudes"
+        ],
+        "launder": [
+          "lavagem",
+          "pf",
+          "polícia federal"
+        ],
+        "named_fi": [
+          "banco master",
+          "master"
+        ]
+      },
+      "_total": 18,
+      "_severity": "medium",
+      "_br_focus": {
+        "pos": 10,
+        "neg": 0,
+        "score": 10,
+        "named_fi_bump": 2
+      },
+      "_alerts": [
+        {
+          "ts": "2026-12-15T20:53:36+00:00",
+          "rule": "br_pre_spike",
+          "severity": "high",
+          "venue": "Mercado Bitcoin",
+          "asset": "USDT-BRL",
+          "narrative": "1 venue(s) BR movendo em USDT-BRL (QUEDA): Mercado Bitcoin; maior Δ=-0.839% (em Mercado Bitcoin) mas Binance -0.090% (quase parada). Pressão local antes do mercado global reagir."
+        }
+      ],
+      "_n_alerts": 1,
+      "_corroboration_score": 2
+    },
+    {
+      "source": "G1 Economia",
+      "bucket": "economia",
+      "title": "Circle, dona da criptomoeda USDC, pede licença ao Banco Central para atuar no Brasil",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/14/dona-de-uma-das-maiores-stablecoins-do-mundo-circle-pede-licenca-ao-bc-e-prepara-escritorio-no-brasil.ghtml",
+      "summary": "Brasília, 10/07/2024 - Prédio do Banco Central do Brasil. Raphael Ribeiro/BCB A fintech norte-americana Circle Internet Group solicitou ao Banco Central uma licença para atuar como prestadora de serviços de ativos virtuais no Brasil. A empresa também planeja abrir um escritório no Brasil no início de 2027, que funcionará como centro regional e terá cerca de 10 funcionários. As informações foram divulgadas nesta segunda-feira (14) pelo presidente-executivo da companhia, Jeremy Allaire. 🗒️ Tem alguma sugestão de reportagem? Envie para o g1 A Circle é responsável pela emissão da USDC, uma das mai",
+      "ts_iso": "2026-12-14T19:05:32+00:00",
+      "hash": "54f18fbd0f252d35",
+      "_score": {
+        "cyber": 0,
+        "attack": 0,
+        "launder": 0,
+        "cft": 4,
+        "pix": 5,
+        "crypto": 2,
+        "value": 0,
+        "named_fi": 0,
+        "political_noise": 0,
+        "commentary": 0,
+        "incident_verbs": 0
+      },
+      "_hits": {
+        "cft": [
+          "prestadora de serviços de ativos virtuais"
+        ],
+        "pix": [
+          "banco central",
+          "bcb",
+          "fintech"
+        ],
+        "crypto": [
+          "criptomoeda"
+        ]
+      },
+      "_total": 11,
+      "_severity": "medium",
+      "_br_focus": {
+        "pos": 7,
+        "neg": 0,
+        "score": 7
+      },
+      "_alerts": [
+        {
+          "ts": "2026-12-15T20:53:36+00:00",
+          "rule": "br_pre_spike",
+          "severity": "high",
+          "venue": "Mercado Bitcoin",
+          "asset": "USDT-BRL",
+          "narrative": "1 venue(s) BR movendo em USDT-BRL (QUEDA): Mercado Bitcoin; maior Δ=-0.839% (em Mercado Bitcoin) mas Binance -0.090% (quase parada). Pressão local antes do mercado global reagir."
+        }
+      ],
+      "_n_alerts": 1,
+      "_corroboration_score": 2
+    },
+    {
+      "source": "MoneyTimes Cripto",
+      "bucket": "cripto",
+      "title": "Circle busca licença no Brasil e prepara escritório local para 2027",
+      "link": "https://www.moneytimes.com.br/circle-busca-licenca-no-brasil-e-prepara-escritorio-local-para-2027-mlem/",
+      "summary": "A Circle Internet Group, fintech norte-americana de atuação global, pediu ao Banco Central do Brasil uma licença de prestadora de serviços de ativos virtuais e está pronta para abrir um novo escritório no país, que servirá como seu centro regional, afirmou o presidente-executivo, Jeremy Allaire, nesta segunda-feira (14). A plataforma da Circle inclui uma das [&#8230;]",
+      "ts_iso": "2026-12-14T18:55:45+00:00",
+      "hash": "f04f051031dc447f",
+      "_score": {
+        "cyber": 0,
+        "attack": 0,
+        "launder": 0,
+        "cft": 4,
+        "pix": 3,
+        "crypto": 0,
+        "value": 0,
+        "named_fi": 0,
+        "political_noise": 2,
+        "commentary": 0,
+        "incident_verbs": 0
+      },
+      "_hits": {
+        "cft": [
+          "prestadora de serviços de ativos virtuais"
+        ],
+        "pix": [
+          "banco central",
+          "fintech"
+        ],
+        "political_noise": [
+          "novo"
+        ]
+      },
+      "_total": 9,
+      "_severity": "medium",
+      "_br_focus": {
+        "pos": 4,
+        "neg": 0,
+        "score": 4
+      },
+      "_alerts": [
+        {
+          "ts": "2026-12-15T20:53:36+00:00",
+          "rule": "br_pre_spike",
+          "severity": "high",
+          "venue": "Mercado Bitcoin",
+          "asset": "USDT-BRL",
+          "narrative": "1 venue(s) BR movendo em USDT-BRL (QUEDA): Mercado Bitcoin; maior Δ=-0.839% (em Mercado Bitcoin) mas Binance -0.090% (quase parada). Pressão local antes do mercado global reagir."
+        }
+      ],
+      "_n_alerts": 1,
+      "_corroboration_score": 2
     },
     {
       "source": "Portal do Bitcoin",
@@ -685,56 +901,18 @@
         "neg": 0,
         "score": 2
       },
-      "_alerts": [],
-      "_n_alerts": 0,
-      "_corroboration_score": 1
-    },
-    {
-      "source": "Folha Mercado",
-      "bucket": "economia",
-      "title": "Empresas calculam perdas superiores a R$ 100 milhões com ataque cibernético no porto de Santos",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2026/12/empresas-calculam-perdas-superiores-a-r-100-milhoes-com-ataque-cibernetico-no-porto-de-santos.shtml",
-      "summary": "Terminais e pessoas ligadas à operação do porto de Santos ouvidos pela Folha calculam em mais de R$ 100 milhões os prejuízos causados na operação portuária pelo ataque cibernético ocorrido no início do mês passado. Leia mais (12/12/2026 - 11h00)",
-      "ts_iso": "2026-12-12T14:00:00+00:00",
-      "hash": "e0f83551eba35818",
-      "_score": {
-        "cyber": 6,
-        "attack": 2,
-        "launder": 0,
-        "cft": 0,
-        "pix": 0,
-        "crypto": 0,
-        "value": 3,
-        "named_fi": 0,
-        "political_noise": 0,
-        "commentary": 0,
-        "incident_verbs": 2
-      },
-      "_hits": {
-        "cyber": [
-          "ataque cibernético"
-        ],
-        "attack": [
-          "ataque"
-        ],
-        "value": [
-          "r$ 1",
-          "milhões"
-        ],
-        "incident_verbs": [
-          "r$ 100 milh"
-        ]
-      },
-      "_total": 13,
-      "_severity": "medium",
-      "_br_focus": {
-        "pos": 3,
-        "neg": 0,
-        "score": 3
-      },
-      "_alerts": [],
-      "_n_alerts": 0,
-      "_corroboration_score": 1
+      "_alerts": [
+        {
+          "ts": "2026-12-15T20:53:36+00:00",
+          "rule": "br_pre_spike",
+          "severity": "high",
+          "venue": "Mercado Bitcoin",
+          "asset": "USDT-BRL",
+          "narrative": "1 venue(s) BR movendo em USDT-BRL (QUEDA): Mercado Bitcoin; maior Δ=-0.839% (em Mercado Bitcoin) mas Binance -0.090% (quase parada). Pressão local antes do mercado global reagir."
+        }
+      ],
+      "_n_alerts": 1,
+      "_corroboration_score": 2
     }
   ]
 }
