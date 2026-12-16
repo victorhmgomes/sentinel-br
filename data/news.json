@@ -1,25 +1,29 @@
 {
   "summary": {
-    "n_items": 8,
+    "n_items": 9,
     "by_severity": {
-      "critical": 1,
+      "critical": 2,
       "high": 0,
       "medium": 7,
       "low": 0,
       "noise": 0
     },
-    "with_watcher_corroboration": 8,
+    "with_watcher_corroboration": 9,
     "top_sources": [
-      [
-        "G1 Economia",
-        2
-      ],
       [
         "Folha Mercado",
         2
       ],
       [
+        "Agência Brasil Justiça",
+        1
+      ],
+      [
         "Valor Investe",
+        1
+      ],
+      [
+        "Tecmundo",
         1
       ],
       [
@@ -27,117 +31,144 @@
         1
       ],
       [
-        "MoneyTimes Cripto",
-        1
-      ],
-      [
-        "Portal do Bitcoin",
+        "G1 Economia",
         1
       ]
     ],
-    "generated_at": "2026-12-15T22:39:38+00:00",
-    "runtime_sec": 2.99
+    "generated_at": "2026-12-16T13:58:45+00:00",
+    "runtime_sec": 2.92
   },
   "items": [
     {
-      "source": "G1 Economia",
-      "bucket": "economia",
-      "title": "Em meio a ataques hackers, Nova Zelândia recomenda ter conta em mais de um banco",
-      "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/11/em-meio-a-ataques-hackers-nova-zelandia-recomenda-ter-conta-em-mais-de-um-banco.ghtml",
-      "summary": "Homem segura cartão de crédito na mão enquanto digita em um notebook Rupixen.com/Unsplash/Reprodução O banco central da Nova Zelândia (RBNZ) recomendou que clientes de bancos no país abram contas em uma segunda instituição financeira. A medida busca reduzir transtornos causados por eventuais ataques cibernéticos ou outras falhas nos serviços bancários. A orientação, divulgada na quinta-feira (10), surge em meio a uma série de incidentes cibernéticos que atingiram empresas na Nova Zelândia e na vizinha Austrália. Ataques também levaram à paralisação de fábricas e à exposição de dados pessoais e",
-      "ts_iso": "2026-12-11T06:00:00+00:00",
-      "hash": "0fbcff3378f62362",
+      "source": "Agência Brasil Justiça",
+      "bucket": "policia",
+      "title": "PF desarticula quadrilha que agia contra correntistas da Caixa",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-desarticula-quadrilha-que-agia-contra-correntistas-da-caixa",
+      "summary": "A Polícia Federal realizou nesta terça-feira (15), a Operação Serviço Especializado para desarticular um grupo criminoso investigado por promover invasões de sistemas informatizados e fraudes eletrônicas contra correntistas da Caixa Econômica Federal. Os agentes federais da Delegacia de Repressão a Crimes Cibernéticos cumpriram um mandado de prisão preventiva, três mandados de busca e apreensão e três medidas cautelares diversas da prisão, com recolhimento de passaporte do investigado. As ordens judiciais foram cumpridas nos municípios de São Paulo (SP), Rio de Janeiro (RJ) e e Armação dos Búz",
+      "ts_iso": "2026-12-16T00:44:00+00:00",
+      "hash": "1a53809e7a449633",
       "_score": {
-        "cyber": 10,
-        "attack": 2,
-        "launder": 0,
+        "cyber": 5,
+        "attack": 3,
+        "launder": 5,
         "cft": 0,
-        "pix": 2,
+        "pix": 0,
         "crypto": 0,
         "value": 0,
-        "named_fi": 0,
+        "named_fi": 3,
+        "political_noise": 2,
+        "commentary": 0,
+        "incident_verbs": 0
+      },
+      "_hits": {
+        "cyber": [
+          "invasões"
+        ],
+        "attack": [
+          "fraudes"
+        ],
+        "launder": [
+          "pf",
+          "polícia federal"
+        ],
+        "named_fi": [
+          "caixa"
+        ],
+        "political_noise": [
+          "prisão preventiva"
+        ]
+      },
+      "_total": 18,
+      "_severity": "critical",
+      "_br_focus": {
+        "pos": 7,
+        "neg": 0,
+        "score": 7
+      },
+      "_alerts": [
+        {
+          "ts": "2026-12-15T20:53:36+00:00",
+          "rule": "br_pre_spike",
+          "severity": "high",
+          "venue": "Mercado Bitcoin",
+          "asset": "USDT-BRL",
+          "narrative": "1 venue(s) BR movendo em USDT-BRL (QUEDA): Mercado Bitcoin; maior Δ=-0.839% (em Mercado Bitcoin) mas Binance -0.090% (quase parada). Pressão local antes do mercado global reagir."
+        },
+        {
+          "ts": "2026-12-15T12:00:00+00:00",
+          "rule": "hourly_corr",
+          "severity": "critical",
+          "venue": "cross-venue",
+          "asset": "multi",
+          "narrative": "hourly_corr"
+        }
+      ],
+      "_n_alerts": 2,
+      "_corroboration_score": 5
+    },
+    {
+      "source": "Folha Mercado",
+      "bucket": "economia",
+      "title": "PF faz operação contra grupo suspeito de fraudes eletrônicas na Caixa",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/pf-faz-operacao-contra-grupo-suspeito-de-fraudes-eletronicas-na-caixa.shtml",
+      "summary": "A Polícia Federal deflagrou nesta terça-feira (15) uma operação contra um grupo suspeito de promover invasões de sistemas informatizados e fraudes eletrônicas contra correntistas da Caixa Econômica Federal , informou a PF em nota. Leia mais (12/15/2026 - 11h51)",
+      "ts_iso": "2026-12-15T14:51:00+00:00",
+      "hash": "20f8613ebb095043",
+      "_score": {
+        "cyber": 5,
+        "attack": 3,
+        "launder": 8,
+        "cft": 0,
+        "pix": 0,
+        "crypto": 0,
+        "value": 0,
+        "named_fi": 3,
         "political_noise": 0,
         "commentary": 0,
         "incident_verbs": 0
       },
       "_hits": {
         "cyber": [
-          "hackers",
-          "hackers"
+          "invasões"
         ],
         "attack": [
-          "ataques"
+          "fraudes"
         ],
-        "pix": [
-          "banco central"
+        "launder": [
+          "pf",
+          "polícia federal",
+          "deflagrou"
+        ],
+        "named_fi": [
+          "caixa"
         ]
       },
-      "_total": 14,
-      "_severity": "medium",
+      "_total": 19,
+      "_severity": "critical",
       "_br_focus": {
-        "pos": 2,
+        "pos": 5,
         "neg": 0,
-        "score": 2
+        "score": 5
       },
       "_alerts": [
         {
-          "ts": "2026-12-08T10:53:59+00:00",
-          "rule": "binance_depth_drop",
-          "severity": "medium",
-          "venue": "Binance",
-          "asset": "SOL-BRL",
-          "narrative": "Profundidade Binance SOL-BRL caiu 44% (de 569.66 → 320.91 unidades em ±2%)."
-        },
-        {
-          "ts": "2026-12-08T10:53:59+00:00",
-          "rule": "binance_depth_drop",
-          "severity": "critical",
-          "venue": "Binance",
-          "asset": "USDT-BRL",
-          "narrative": "Profundidade Binance USDT-BRL caiu 79% (de 1295822.55 → 278507.50 unidades em ±2%)."
-        },
-        {
-          "ts": "2026-12-08T10:53:59+00:00",
+          "ts": "2026-12-15T20:53:36+00:00",
           "rule": "br_pre_spike",
-          "severity": "medium",
-          "venue": "Mercado Bitcoin",
-          "asset": "BTC-BRL",
-          "narrative": "1 venue(s) BR movendo em BTC-BRL (QUEDA): Mercado Bitcoin; maior Δ=-0.282% (em Mercado Bitcoin) mas Binance +0.085% (quase parada). Pressão local antes do mercado global reagir."
-        },
-        {
-          "ts": "2026-12-08T10:53:59+00:00",
-          "rule": "br_pre_spike",
-          "severity": "medium",
-          "venue": "Ripio Trade",
-          "asset": "USDT-BRL",
-          "narrative": "1 venue(s) BR movendo em USDT-BRL (ALTA): Ripio Trade; maior Δ=+0.202% (em Ripio Trade) mas Binance +0.029% (quase parada). Pressão local antes do mercado global reagir."
-        },
-        {
-          "ts": "2026-12-08T10:53:59+00:00",
-          "rule": "stablecoin_flight",
-          "severity": "medium",
-          "venue": "Binance",
-          "asset": "USDT-BRL",
-          "narrative": "Fuga para stablecoin: ativos de risco em queda média -2.27% · USDT-BRL bid-heavy (imbalance +0.45). Padrão de laundering pós-hack — conversão de BTC/ETH/SOL em USDT-BRL para preservar valor durante layering."
-        },
-        {
-          "ts": "2026-12-09T06:43:30+00:00",
-          "rule": "binance_depth_drop",
-          "severity": "medium",
-          "venue": "Binance",
-          "asset": "USDT-BRL",
-          "narrative": "Profundidade Binance USDT-BRL caiu 41% (de 1098685.45 → 653081.30 unidades em ±2%)."
-        },
-        {
-          "ts": "2026-12-09T06:43:30+00:00",
-          "rule": "binance_vs_br_divergence",
           "severity": "high",
-          "venue": "Binance",
-          "asset": "ETH-BRL",
-          "narrative": "Binance ETH-BRL está -1.624% abaixo da média BR (Mercado+Foxbit; n=2). Arb aberta — possível pressão local de fluxo PIX/cash-out."
+          "venue": "Mercado Bitcoin",
+          "asset": "USDT-BRL",
+          "narrative": "1 venue(s) BR movendo em USDT-BRL (QUEDA): Mercado Bitcoin; maior Δ=-0.839% (em Mercado Bitcoin) mas Binance -0.090% (quase parada). Pressão local antes do mercado global reagir."
+        },
+        {
+          "ts": "2026-12-15T12:00:00+00:00",
+          "rule": "hourly_corr",
+          "severity": "critical",
+          "venue": "cross-venue",
+          "asset": "multi",
+          "narrative": "hourly_corr"
         }
       ],
-      "_n_alerts": 7,
+      "_n_alerts": 2,
       "_corroboration_score": 5
     },
     {
@@ -583,48 +614,37 @@
       "_corroboration_score": 5
     },
     {
-      "source": "Folha Mercado",
-      "bucket": "economia",
-      "title": "PF faz operação contra grupo suspeito de fraudes eletrônicas na Caixa",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/pf-faz-operacao-contra-grupo-suspeito-de-fraudes-eletronicas-na-caixa.shtml",
-      "summary": "A Polícia Federal deflagrou nesta terça-feira (15) uma operação contra um grupo suspeito de promover invasões de sistemas informatizados e fraudes eletrônicas contra correntistas da Caixa Econômica Federal , informou a PF em nota. Leia mais (12/15/2026 - 11h51)",
-      "ts_iso": "2026-12-15T14:51:00+00:00",
-      "hash": "20f8613ebb095043",
+      "source": "Tecmundo",
+      "bucket": "seguranca",
+      "title": "Governo brasileiro testa IA de fronteira contra ciberataques",
+      "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/governo-brasileiro-testa-ia-de-fronteira-contra-ciberataques/",
+      "summary": "",
+      "ts_iso": "2026-12-16T01:00:00+00:00",
+      "hash": "891b83be1ab77d0b",
       "_score": {
-        "cyber": 5,
-        "attack": 3,
-        "launder": 8,
+        "cyber": 6,
+        "attack": 0,
+        "launder": 0,
         "cft": 0,
         "pix": 0,
         "crypto": 0,
         "value": 0,
-        "named_fi": 3,
+        "named_fi": 0,
         "political_noise": 0,
         "commentary": 0,
         "incident_verbs": 0
       },
       "_hits": {
         "cyber": [
-          "invasões"
-        ],
-        "attack": [
-          "fraudes"
-        ],
-        "launder": [
-          "pf",
-          "polícia federal",
-          "deflagrou"
-        ],
-        "named_fi": [
-          "caixa"
+          "ciberataques"
         ]
       },
-      "_total": 19,
-      "_severity": "critical",
+      "_total": 6,
+      "_severity": "medium",
       "_br_focus": {
-        "pos": 5,
+        "pos": 2,
         "neg": 0,
-        "score": 5
+        "score": 2
       },
       "_alerts": [
         {
@@ -634,10 +654,18 @@
           "venue": "Mercado Bitcoin",
           "asset": "USDT-BRL",
           "narrative": "1 venue(s) BR movendo em USDT-BRL (QUEDA): Mercado Bitcoin; maior Δ=-0.839% (em Mercado Bitcoin) mas Binance -0.090% (quase parada). Pressão local antes do mercado global reagir."
+        },
+        {
+          "ts": "2026-12-15T12:00:00+00:00",
+          "rule": "hourly_corr",
+          "severity": "critical",
+          "venue": "cross-venue",
+          "asset": "multi",
+          "narrative": "hourly_corr"
         }
       ],
-      "_n_alerts": 1,
-      "_corroboration_score": 4
+      "_n_alerts": 2,
+      "_corroboration_score": 3
     },
     {
       "source": "Folha Mercado",
@@ -693,10 +721,18 @@
           "venue": "Mercado Bitcoin",
           "asset": "USDT-BRL",
           "narrative": "1 venue(s) BR movendo em USDT-BRL (QUEDA): Mercado Bitcoin; maior Δ=-0.839% (em Mercado Bitcoin) mas Binance -0.090% (quase parada). Pressão local antes do mercado global reagir."
+        },
+        {
+          "ts": "2026-12-15T12:00:00+00:00",
+          "rule": "hourly_corr",
+          "severity": "critical",
+          "venue": "cross-venue",
+          "asset": "multi",
+          "narrative": "hourly_corr"
         }
       ],
-      "_n_alerts": 1,
-      "_corroboration_score": 2
+      "_n_alerts": 2,
+      "_corroboration_score": 3
     },
     {
       "source": "G1 Política",
@@ -749,10 +785,18 @@
           "venue": "Mercado Bitcoin",
           "asset": "USDT-BRL",
           "narrative": "1 venue(s) BR movendo em USDT-BRL (QUEDA): Mercado Bitcoin; maior Δ=-0.839% (em Mercado Bitcoin) mas Binance -0.090% (quase parada). Pressão local antes do mercado global reagir."
+        },
+        {
+          "ts": "2026-12-15T12:00:00+00:00",
+          "rule": "hourly_corr",
+          "severity": "critical",
+          "venue": "cross-venue",
+          "asset": "multi",
+          "narrative": "hourly_corr"
         }
       ],
-      "_n_alerts": 1,
-      "_corroboration_score": 2
+      "_n_alerts": 2,
+      "_corroboration_score": 3
     },
     {
       "source": "G1 Economia",
@@ -803,10 +847,18 @@
           "venue": "Mercado Bitcoin",
           "asset": "USDT-BRL",
           "narrative": "1 venue(s) BR movendo em USDT-BRL (QUEDA): Mercado Bitcoin; maior Δ=-0.839% (em Mercado Bitcoin) mas Binance -0.090% (quase parada). Pressão local antes do mercado global reagir."
+        },
+        {
+          "ts": "2026-12-15T12:00:00+00:00",
+          "rule": "hourly_corr",
+          "severity": "critical",
+          "venue": "cross-venue",
+          "asset": "multi",
+          "narrative": "hourly_corr"
         }
       ],
-      "_n_alerts": 1,
-      "_corroboration_score": 2
+      "_n_alerts": 2,
+      "_corroboration_score": 3
     },
     {
       "source": "MoneyTimes Cripto",
@@ -856,10 +908,18 @@
           "venue": "Mercado Bitcoin",
           "asset": "USDT-BRL",
           "narrative": "1 venue(s) BR movendo em USDT-BRL (QUEDA): Mercado Bitcoin; maior Δ=-0.839% (em Mercado Bitcoin) mas Binance -0.090% (quase parada). Pressão local antes do mercado global reagir."
+        },
+        {
+          "ts": "2026-12-15T12:00:00+00:00",
+          "rule": "hourly_corr",
+          "severity": "critical",
+          "venue": "cross-venue",
+          "asset": "multi",
+          "narrative": "hourly_corr"
         }
       ],
-      "_n_alerts": 1,
-      "_corroboration_score": 2
+      "_n_alerts": 2,
+      "_corroboration_score": 3
     },
     {
       "source": "Portal do Bitcoin",
@@ -909,10 +969,18 @@
           "venue": "Mercado Bitcoin",
           "asset": "USDT-BRL",
           "narrative": "1 venue(s) BR movendo em USDT-BRL (QUEDA): Mercado Bitcoin; maior Δ=-0.839% (em Mercado Bitcoin) mas Binance -0.090% (quase parada). Pressão local antes do mercado global reagir."
+        },
+        {
+          "ts": "2026-12-15T12:00:00+00:00",
+          "rule": "hourly_corr",
+          "severity": "critical",
+          "venue": "cross-venue",
+          "asset": "multi",
+          "narrative": "hourly_corr"
         }
       ],
-      "_n_alerts": 1,
-      "_corroboration_score": 2
+      "_n_alerts": 2,
+      "_corroboration_score": 3
     }
   ]
 }
