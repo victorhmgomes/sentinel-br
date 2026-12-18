@@ -1,25 +1,21 @@
 {
   "summary": {
-    "n_items": 5,
+    "n_items": 4,
     "by_severity": {
-      "critical": 1,
+      "critical": 0,
       "high": 0,
       "medium": 4,
       "low": 0,
       "noise": 0
     },
-    "with_watcher_corroboration": 5,
+    "with_watcher_corroboration": 4,
     "top_sources": [
       [
-        "Agência Brasil Justiça",
+        "Folha Mercado",
         1
       ],
       [
         "Valor Investe",
-        1
-      ],
-      [
-        "G1 Política",
         1
       ],
       [
@@ -31,55 +27,55 @@
         1
       ]
     ],
-    "generated_at": "2026-12-17T09:17:30+00:00",
-    "runtime_sec": 4.05
+    "generated_at": "2026-12-18T09:10:39+00:00",
+    "runtime_sec": 3.49
   },
   "items": [
     {
-      "source": "Agência Brasil Justiça",
-      "bucket": "policia",
-      "title": "PF desarticula quadrilha que agia contra correntistas da Caixa",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-desarticula-quadrilha-que-agia-contra-correntistas-da-caixa",
-      "summary": "A Polícia Federal realizou nesta terça-feira (15), a Operação Serviço Especializado para desarticular um grupo criminoso investigado por promover invasões de sistemas informatizados e fraudes eletrônicas contra correntistas da Caixa Econômica Federal. Os agentes federais da Delegacia de Repressão a Crimes Cibernéticos cumpriram um mandado de prisão preventiva, três mandados de busca e apreensão e três medidas cautelares diversas da prisão, com recolhimento de passaporte do investigado. As ordens judiciais foram cumpridas nos municípios de São Paulo (SP), Rio de Janeiro (RJ) e e Armação dos Búz",
-      "ts_iso": "2026-12-16T00:44:00+00:00",
-      "hash": "1a53809e7a449633",
+      "source": "Folha Mercado",
+      "bucket": "economia",
+      "title": "Operação da Polícia Civil de SP investiga invasão a instituição financeira e desvio de R$ 8 milhões",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/operacao-da-policia-civil-de-sp-investiga-invasao-a-instituicao-financeira-e-desvio-de-r-8-milhoes.shtml",
+      "summary": "A Polícia Civil de São Paulo faz nesta quinta-feira (17) uma operação contra um grupo suspeito de desviar cerca de R$ 8 milhões de um fundo de investimentos e de lavar a quantia por meio de criptomoedas. Leia mais (12/17/2026 - 09h03)",
+      "ts_iso": "2026-12-17T12:03:00+00:00",
+      "hash": "c700398499903b06",
       "_score": {
         "cyber": 5,
         "attack": 3,
-        "launder": 5,
+        "launder": 0,
         "cft": 0,
         "pix": 0,
-        "crypto": 0,
-        "value": 0,
-        "named_fi": 3,
-        "political_noise": 2,
+        "crypto": 2,
+        "value": 3,
+        "named_fi": 0,
+        "political_noise": 0,
         "commentary": 0,
-        "incident_verbs": 0
+        "incident_verbs": 2
       },
       "_hits": {
         "cyber": [
-          "invasões"
+          "invasão"
         ],
         "attack": [
-          "fraudes"
+          "desvio"
         ],
-        "launder": [
-          "pf",
-          "polícia federal"
+        "crypto": [
+          "criptomoedas"
         ],
-        "named_fi": [
-          "caixa"
+        "value": [
+          "r$ 8",
+          "milhões"
         ],
-        "political_noise": [
-          "prisão preventiva"
+        "incident_verbs": [
+          "r$ 8 milh"
         ]
       },
-      "_total": 18,
-      "_severity": "critical",
+      "_total": 15,
+      "_severity": "medium",
       "_br_focus": {
-        "pos": 7,
+        "pos": 4,
         "neg": 0,
-        "score": 7
+        "score": 4
       },
       "_alerts": [
         {
@@ -99,6 +95,54 @@
           "narrative": "Profundidade Binance SOL-BRL caiu 35% (de 608.79 → 392.81 unidades em ±2%)."
         },
         {
+          "ts": "2026-12-17T19:10:57+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "SOL-BRL",
+          "narrative": "Profundidade Binance SOL-BRL caiu 36% (de 571.72 → 365.73 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-17T22:47:49+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "critical",
+          "venue": "Binance",
+          "asset": "USDT-BRL",
+          "narrative": "Profundidade Binance USDT-BRL caiu 82% (de 1701453.25 → 311720.40 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-17T22:47:49+00:00",
+          "rule": "br_pre_spike",
+          "severity": "high",
+          "venue": "Mercado Bitcoin",
+          "asset": "USDT-BRL",
+          "narrative": "1 venue(s) BR movendo em USDT-BRL (ALTA): Mercado Bitcoin; maior Δ=+0.718% (em Mercado Bitcoin) mas Binance -0.028% (quase parada). Pressão local antes do mercado global reagir."
+        },
+        {
+          "ts": "2026-12-18T01:54:24+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "USDT-BRL",
+          "narrative": "Profundidade Binance USDT-BRL caiu 53% (de 1701453.25 → 804305.70 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-18T07:40:51+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "high",
+          "venue": "Binance",
+          "asset": "USDT-BRL",
+          "narrative": "Profundidade Binance USDT-BRL caiu 58% (de 1640722.15 → 695048.80 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-18T07:40:51+00:00",
+          "rule": "br_pre_spike",
+          "severity": "medium",
+          "venue": "Mercado Bitcoin",
+          "asset": "USDT-BRL",
+          "narrative": "1 venue(s) BR movendo em USDT-BRL (QUEDA): Mercado Bitcoin; maior Δ=-0.299% (em Mercado Bitcoin) mas Binance +0.025% (quase parada). Pressão local antes do mercado global reagir."
+        },
+        {
           "ts": "2026-12-15T12:00:00+00:00",
           "rule": "hourly_corr",
           "severity": "critical",
@@ -107,7 +151,7 @@
           "narrative": "hourly_corr"
         }
       ],
-      "_n_alerts": 3,
+      "_n_alerts": 9,
       "_corroboration_score": 5
     },
     {
@@ -551,78 +595,6 @@
       ],
       "_n_alerts": 49,
       "_corroboration_score": 5
-    },
-    {
-      "source": "G1 Política",
-      "bucket": "policia",
-      "title": "Delator do Master simulou ganhar na loteria 920 vezes, diz PF; montante foi usado em propina a Ibaneis, diz PGR",
-      "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/15/delator-do-master-e-dark-horse-simulou-ganhar-na-loteria-920-vezes-diz-pf.ghtml",
-      "summary": "Delator do Master simulou 920 prêmios na loteria Antônio Carlos Freixo Júnior, delator com papel central na investigação sobre as fraudes do Banco Master, simulou ter ganhado na loteria 920 vezes em um intervalo de três meses, segundo representação da Polícia Federal (PF). De acordo com a Procuradoria-Geral da República (PGR), o esquema de lavagem de dinheiro envolvendo casas lotéricas foi usado para pagar propina a Ibaneis Rocha, ex-governador do Distrito Federal. Os valores, segundo a PGR, eram recolhidos em São Paulo, transportados em aviões e entregues a um motorista de confiança de Daniel",
-      "ts_iso": "2026-12-15T18:19:54+00:00",
-      "hash": "319ac77c3f3f5c04",
-      "_score": {
-        "cyber": 0,
-        "attack": 3,
-        "launder": 9,
-        "cft": 0,
-        "pix": 0,
-        "crypto": 0,
-        "value": 0,
-        "named_fi": 6,
-        "political_noise": 0,
-        "commentary": 0,
-        "incident_verbs": 0
-      },
-      "_hits": {
-        "attack": [
-          "fraudes"
-        ],
-        "launder": [
-          "lavagem",
-          "pf",
-          "polícia federal"
-        ],
-        "named_fi": [
-          "banco master",
-          "master"
-        ]
-      },
-      "_total": 18,
-      "_severity": "medium",
-      "_br_focus": {
-        "pos": 10,
-        "neg": 0,
-        "score": 10,
-        "named_fi_bump": 2
-      },
-      "_alerts": [
-        {
-          "ts": "2026-12-15T20:53:36+00:00",
-          "rule": "br_pre_spike",
-          "severity": "high",
-          "venue": "Mercado Bitcoin",
-          "asset": "USDT-BRL",
-          "narrative": "1 venue(s) BR movendo em USDT-BRL (QUEDA): Mercado Bitcoin; maior Δ=-0.839% (em Mercado Bitcoin) mas Binance -0.090% (quase parada). Pressão local antes do mercado global reagir."
-        },
-        {
-          "ts": "2026-12-17T07:15:02+00:00",
-          "rule": "binance_depth_drop",
-          "severity": "medium",
-          "venue": "Binance",
-          "asset": "SOL-BRL",
-          "narrative": "Profundidade Binance SOL-BRL caiu 35% (de 608.79 → 392.81 unidades em ±2%)."
-        },
-        {
-          "ts": "2026-12-15T12:00:00+00:00",
-          "rule": "hourly_corr",
-          "severity": "critical",
-          "venue": "cross-venue",
-          "asset": "multi",
-          "narrative": "hourly_corr"
-        }
-      ],
-      "_n_alerts": 3,
-      "_corroboration_score": 4
     },
     {
       "source": "G1 Economia",
