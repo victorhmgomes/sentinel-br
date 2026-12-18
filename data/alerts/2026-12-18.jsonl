@@ -1,0 +1,1 @@
+{"rule": "binance_depth_drop", "severity": "medium", "venue": "Binance", "asset": "USDT-BRL", "value": 804305.7, "threshold": 595508.6375, "narrative": "Profundidade Binance USDT-BRL caiu 53% (de 1701453.25 → 804305.70 unidades em ±2%).", "context": {"depth_now": 804305.7000000001, "depth_median": 1701453.25, "drop_pct": 0.5272831034293772}, "ts": "2026-12-18T01:54:24+00:00"}
