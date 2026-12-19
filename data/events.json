@@ -1,29 +1,76 @@
 {
-  "generated_at": "2026-12-18T22:45:23.359523+00:00",
+  "generated_at": "2026-12-19T01:43:26.502140+00:00",
   "params": {
     "dedup_s": 60,
     "cooldown_s": 300,
     "min_distinct_for_event": 2
   },
   "summary": {
-    "n_total": 186,
+    "n_total": 187,
     "n_correlated": 28,
-    "n_singleton": 158,
+    "n_singleton": 159,
     "max_convergence": 3,
     "by_severity": {
+      "singleton": 159,
       "high": 11,
-      "singleton": 158,
       "critical": 12,
       "medium": 5
     },
     "by_asset": {
-      "USDT-BRL": 90,
+      "USDT-BRL": 91,
       "SOL-BRL": 29,
       "ETH-BRL": 38,
       "BTC-BRL": 29
     }
   },
   "events": [
+    {
+      "event_id": "evt_20261219_0143_usdtbrl",
+      "asset": "USDT-BRL",
+      "opened_at": "2026-12-19T01:43:26+00:00",
+      "closed_at": "2026-12-19T01:43:26+00:00",
+      "duration_s": 0,
+      "distinct_detectors": [
+        "pre_spike"
+      ],
+      "distinct_rules": [
+        "br_pre_spike"
+      ],
+      "n_distinct_detectors": 1,
+      "n_alerts": 1,
+      "max_alert_severity": "medium",
+      "event_severity": "singleton",
+      "is_correlated": false,
+      "narrative": "Sinal isolado em USDT-BRL às 01:43 (pre_spike). 1 alerta(s) bruto(s). Severidade máxima: medium.",
+      "alerts": [
+        {
+          "rule": "br_pre_spike",
+          "severity": "medium",
+          "venue": "Mercado Bitcoin",
+          "asset": "USDT-BRL",
+          "value": -0.3135,
+          "threshold": 0.2,
+          "narrative": "1 venue(s) BR movendo em USDT-BRL (QUEDA): Mercado Bitcoin; maior Δ=-0.313% (em Mercado Bitcoin) mas Binance -0.067% (quase parada). Pressão local antes do mercado global reagir.",
+          "context": {
+            "n_venues_br": 1,
+            "max_local_chg_pct": -0.31348785891295067,
+            "binance_change_pct": -0.06657964590141001,
+            "hits": [
+              {
+                "venue": "Mercado Bitcoin",
+                "local_chg": -0.31348785891295067,
+                "b_chg": -0.06657964590141001,
+                "m_prev": 5.70995,
+                "m_now": 5.69205,
+                "b_prev": 5.70745,
+                "b_now": 5.70365
+              }
+            ]
+          },
+          "ts": "2026-12-19T01:43:26+00:00"
+        }
+      ]
+    },
     {
       "event_id": "evt_20261218_0740_usdtbrl",
       "asset": "USDT-BRL",
