@@ -1,14 +1,14 @@
 {
   "summary": {
-    "n_items": 4,
+    "n_items": 3,
     "by_severity": {
       "critical": 0,
       "high": 0,
-      "medium": 4,
+      "medium": 3,
       "low": 0,
       "noise": 0
     },
-    "with_watcher_corroboration": 4,
+    "with_watcher_corroboration": 3,
     "top_sources": [
       [
         "Folha Mercado",
@@ -19,63 +19,56 @@
         1
       ],
       [
-        "G1 Economia",
-        1
-      ],
-      [
         "MoneyTimes Cripto",
         1
       ]
     ],
-    "generated_at": "2026-12-18T09:10:39+00:00",
-    "runtime_sec": 3.49
+    "generated_at": "2026-12-19T08:54:45+00:00",
+    "runtime_sec": 3.67
   },
   "items": [
     {
       "source": "Folha Mercado",
       "bucket": "economia",
-      "title": "Operação da Polícia Civil de SP investiga invasão a instituição financeira e desvio de R$ 8 milhões",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/operacao-da-policia-civil-de-sp-investiga-invasao-a-instituicao-financeira-e-desvio-de-r-8-milhoes.shtml",
-      "summary": "A Polícia Civil de São Paulo faz nesta quinta-feira (17) uma operação contra um grupo suspeito de desviar cerca de R$ 8 milhões de um fundo de investimentos e de lavar a quantia por meio de criptomoedas. Leia mais (12/17/2026 - 09h03)",
-      "ts_iso": "2026-12-17T12:03:00+00:00",
-      "hash": "c700398499903b06",
+      "title": "O que fazer se seus dados vazaram em ataque hacker a empresas online",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/tec/2026/12/o-que-fazer-se-seus-dados-vazaram-em-ataque-hacker-a-empresas-online.shtml",
+      "summary": "Nos últimos meses, empresas de diferentes setores em vários países comunicaram ataques hackers que podem ter exposto dados pessoais de milhares de pessoas. No Brasil, uma série de casos também chamou a atenção. Leia mais (12/18/2026 - 14h23)",
+      "ts_iso": "2026-12-18T17:23:00+00:00",
+      "hash": "badb6ffaacebc1ef",
       "_score": {
-        "cyber": 5,
-        "attack": 3,
+        "cyber": 16,
+        "attack": 6,
         "launder": 0,
         "cft": 0,
         "pix": 0,
-        "crypto": 2,
-        "value": 3,
+        "crypto": 0,
+        "value": 1,
         "named_fi": 0,
         "political_noise": 0,
         "commentary": 0,
-        "incident_verbs": 2
+        "incident_verbs": 0
       },
       "_hits": {
         "cyber": [
-          "invasão"
+          "hacker",
+          "hacker",
+          "ataque hacker"
         ],
         "attack": [
-          "desvio"
-        ],
-        "crypto": [
-          "criptomoedas"
+          "ataque",
+          "ataques",
+          "vazaram"
         ],
         "value": [
-          "r$ 8",
-          "milhões"
-        ],
-        "incident_verbs": [
-          "r$ 8 milh"
+          "milhares"
         ]
       },
-      "_total": 15,
+      "_total": 23,
       "_severity": "medium",
       "_br_focus": {
-        "pos": 4,
+        "pos": 2,
         "neg": 0,
-        "score": 4
+        "score": 2
       },
       "_alerts": [
         {
@@ -143,12 +136,12 @@
           "narrative": "1 venue(s) BR movendo em USDT-BRL (QUEDA): Mercado Bitcoin; maior Δ=-0.299% (em Mercado Bitcoin) mas Binance +0.025% (quase parada). Pressão local antes do mercado global reagir."
         },
         {
-          "ts": "2026-12-15T12:00:00+00:00",
-          "rule": "hourly_corr",
-          "severity": "critical",
-          "venue": "cross-venue",
-          "asset": "multi",
-          "narrative": "hourly_corr"
+          "ts": "2026-12-19T01:43:26+00:00",
+          "rule": "br_pre_spike",
+          "severity": "medium",
+          "venue": "Mercado Bitcoin",
+          "asset": "USDT-BRL",
+          "narrative": "1 venue(s) BR movendo em USDT-BRL (QUEDA): Mercado Bitcoin; maior Δ=-0.313% (em Mercado Bitcoin) mas Binance -0.067% (quase parada). Pressão local antes do mercado global reagir."
         }
       ],
       "_n_alerts": 9,
@@ -595,76 +588,6 @@
       ],
       "_n_alerts": 49,
       "_corroboration_score": 5
-    },
-    {
-      "source": "G1 Economia",
-      "bucket": "economia",
-      "title": "Circle, dona da criptomoeda USDC, pede licença ao Banco Central para atuar no Brasil",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/14/dona-de-uma-das-maiores-stablecoins-do-mundo-circle-pede-licenca-ao-bc-e-prepara-escritorio-no-brasil.ghtml",
-      "summary": "Brasília, 10/07/2024 - Prédio do Banco Central do Brasil. Raphael Ribeiro/BCB A fintech norte-americana Circle Internet Group solicitou ao Banco Central uma licença para atuar como prestadora de serviços de ativos virtuais no Brasil. A empresa também planeja abrir um escritório no Brasil no início de 2027, que funcionará como centro regional e terá cerca de 10 funcionários. As informações foram divulgadas nesta segunda-feira (14) pelo presidente-executivo da companhia, Jeremy Allaire. 🗒️ Tem alguma sugestão de reportagem? Envie para o g1 A Circle é responsável pela emissão da USDC, uma das mai",
-      "ts_iso": "2026-12-14T19:05:32+00:00",
-      "hash": "54f18fbd0f252d35",
-      "_score": {
-        "cyber": 0,
-        "attack": 0,
-        "launder": 0,
-        "cft": 4,
-        "pix": 5,
-        "crypto": 2,
-        "value": 0,
-        "named_fi": 0,
-        "political_noise": 0,
-        "commentary": 0,
-        "incident_verbs": 0
-      },
-      "_hits": {
-        "cft": [
-          "prestadora de serviços de ativos virtuais"
-        ],
-        "pix": [
-          "banco central",
-          "bcb",
-          "fintech"
-        ],
-        "crypto": [
-          "criptomoeda"
-        ]
-      },
-      "_total": 11,
-      "_severity": "medium",
-      "_br_focus": {
-        "pos": 7,
-        "neg": 0,
-        "score": 7
-      },
-      "_alerts": [
-        {
-          "ts": "2026-12-15T20:53:36+00:00",
-          "rule": "br_pre_spike",
-          "severity": "high",
-          "venue": "Mercado Bitcoin",
-          "asset": "USDT-BRL",
-          "narrative": "1 venue(s) BR movendo em USDT-BRL (QUEDA): Mercado Bitcoin; maior Δ=-0.839% (em Mercado Bitcoin) mas Binance -0.090% (quase parada). Pressão local antes do mercado global reagir."
-        },
-        {
-          "ts": "2026-12-17T07:15:02+00:00",
-          "rule": "binance_depth_drop",
-          "severity": "medium",
-          "venue": "Binance",
-          "asset": "SOL-BRL",
-          "narrative": "Profundidade Binance SOL-BRL caiu 35% (de 608.79 → 392.81 unidades em ±2%)."
-        },
-        {
-          "ts": "2026-12-15T12:00:00+00:00",
-          "rule": "hourly_corr",
-          "severity": "critical",
-          "venue": "cross-venue",
-          "asset": "multi",
-          "narrative": "hourly_corr"
-        }
-      ],
-      "_n_alerts": 3,
-      "_corroboration_score": 4
     },
     {
       "source": "MoneyTimes Cripto",
