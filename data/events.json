@@ -1,29 +1,70 @@
 {
-  "generated_at": "2026-12-19T08:55:27.885426+00:00",
+  "generated_at": "2026-12-19T13:01:09.232315+00:00",
   "params": {
     "dedup_s": 60,
     "cooldown_s": 300,
     "min_distinct_for_event": 2
   },
   "summary": {
-    "n_total": 187,
+    "n_total": 188,
     "n_correlated": 28,
-    "n_singleton": 159,
+    "n_singleton": 160,
     "max_convergence": 3,
     "by_severity": {
-      "singleton": 159,
+      "singleton": 160,
       "high": 11,
       "critical": 12,
       "medium": 5
     },
     "by_asset": {
+      "SOL-BRL": 30,
       "USDT-BRL": 91,
-      "SOL-BRL": 29,
       "ETH-BRL": 38,
       "BTC-BRL": 29
     }
   },
   "events": [
+    {
+      "event_id": "evt_20261219_1301_solbrl",
+      "asset": "SOL-BRL",
+      "opened_at": "2026-12-19T13:01:09+00:00",
+      "closed_at": "2026-12-19T13:01:09+00:00",
+      "duration_s": 0,
+      "distinct_detectors": [
+        "divergence"
+      ],
+      "distinct_rules": [
+        "binance_vs_br_divergence"
+      ],
+      "n_distinct_detectors": 1,
+      "n_alerts": 1,
+      "max_alert_severity": "medium",
+      "event_severity": "singleton",
+      "is_correlated": false,
+      "narrative": "Sinal isolado em SOL-BRL às 13:01 (divergence). 1 alerta(s) bruto(s). Severidade máxima: medium.",
+      "alerts": [
+        {
+          "rule": "binance_vs_br_divergence",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "SOL-BRL",
+          "value": -0.765,
+          "threshold": 0.75,
+          "narrative": "Binance SOL-BRL está -0.765% abaixo da média BR (Mercado+Foxbit; n=2). Arb aberta — possível pressão local de fluxo PIX/cash-out.",
+          "context": {
+            "binance_mid": 344.1,
+            "local_mids": {
+              "Mercado Bitcoin": 349.57,
+              "Foxbit": 343.935
+            },
+            "avg_local": 346.7525,
+            "gap_pct": -0.7649548308952279,
+            "n_br_venues": 2
+          },
+          "ts": "2026-12-19T13:01:09+00:00"
+        }
+      ]
+    },
     {
       "event_id": "evt_20261219_0143_usdtbrl",
       "asset": "USDT-BRL",
