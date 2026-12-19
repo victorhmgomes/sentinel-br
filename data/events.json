@@ -1,29 +1,68 @@
 {
-  "generated_at": "2026-12-19T13:01:09.232315+00:00",
+  "generated_at": "2026-12-19T17:36:32.436922+00:00",
   "params": {
     "dedup_s": 60,
     "cooldown_s": 300,
     "min_distinct_for_event": 2
   },
   "summary": {
-    "n_total": 188,
+    "n_total": 189,
     "n_correlated": 28,
-    "n_singleton": 160,
+    "n_singleton": 161,
     "max_convergence": 3,
     "by_severity": {
-      "singleton": 160,
+      "singleton": 161,
       "high": 11,
       "critical": 12,
       "medium": 5
     },
     "by_asset": {
+      "ETH-BRL": 39,
       "SOL-BRL": 30,
       "USDT-BRL": 91,
-      "ETH-BRL": 38,
       "BTC-BRL": 29
     }
   },
   "events": [
+    {
+      "event_id": "evt_20261219_1736_ethbrl",
+      "asset": "ETH-BRL",
+      "opened_at": "2026-12-19T17:36:32+00:00",
+      "closed_at": "2026-12-19T17:36:32+00:00",
+      "duration_s": 0,
+      "distinct_detectors": [
+        "spread_spike"
+      ],
+      "distinct_rules": [
+        "binance_spread_spike"
+      ],
+      "n_distinct_detectors": 1,
+      "n_alerts": 1,
+      "max_alert_severity": "medium",
+      "event_severity": "singleton",
+      "is_correlated": false,
+      "narrative": "Sinal isolado em ETH-BRL às 17:36 (spread_spike). 1 alerta(s) bruto(s). Severidade máxima: medium.",
+      "alerts": [
+        {
+          "rule": "binance_spread_spike",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "ETH-BRL",
+          "value": 0.2854,
+          "threshold": 0.2657,
+          "narrative": "Spread Binance ETH-BRL em 0.2854% — 1.3× o p95 recente (0.2126%) e acima do piso de 0.020%.",
+          "context": {
+            "spread_pct": 0.2854000228274499,
+            "p95_pct": 0.21257839211094579,
+            "median_pct": 0.0733564289960862,
+            "baseline_pct": 0.21257839211094579,
+            "ratio": 1.342563653781416,
+            "floor_pct": 0.02
+          },
+          "ts": "2026-12-19T17:36:32+00:00"
+        }
+      ]
+    },
     {
       "event_id": "evt_20261219_1301_solbrl",
       "asset": "SOL-BRL",
