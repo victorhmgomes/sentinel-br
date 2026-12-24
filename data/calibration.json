@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T09:36:17Z",
-  "runtime_sec": 39.24,
+  "generated_at": "2026-12-24T09:53:02Z",
+  "runtime_sec": 39.98,
   "n_baselines": 20,
   "max_fp_target": 0.02,
   "thresholds_current": {
@@ -47,8 +47,8 @@
     },
     "binance_price_burst": {
       "total": 20,
-      "fires": 6,
-      "fp_rate": 0.3
+      "fires": 2,
+      "fp_rate": 0.1
     },
     "binance_vs_br_divergence": {
       "total": 20,
@@ -102,7 +102,7 @@
         "intensity": 0.1,
         "n_alerts": 1,
         "severities": [
-          "medium"
+          "high"
         ],
         "top_value": 0.1
       },
@@ -150,15 +150,15 @@
         "severities": [
           "medium"
         ],
-        "top_value": 0.6791
+        "top_value": 0.5813
       },
       {
         "intensity": 0.5,
         "n_alerts": 1,
         "severities": [
-          "medium"
+          "high"
         ],
-        "top_value": 0.5224
+        "top_value": 0.4471
       },
       {
         "intensity": 0.6,
@@ -166,7 +166,7 @@
         "severities": [
           "high"
         ],
-        "top_value": 0.4179
+        "top_value": 0.3577
       },
       {
         "intensity": 0.7,
@@ -174,7 +174,7 @@
         "severities": [
           "critical"
         ],
-        "top_value": 0.3134
+        "top_value": 0.2683
       },
       {
         "intensity": 0.8,
@@ -182,7 +182,7 @@
         "severities": [
           "critical"
         ],
-        "top_value": 0.2089
+        "top_value": 0.1789
       },
       {
         "intensity": 0.9,
@@ -190,7 +190,7 @@
         "severities": [
           "critical"
         ],
-        "top_value": 0.1045
+        "top_value": 0.0894
       }
     ],
     "price_burst": [
@@ -208,9 +208,11 @@
       },
       {
         "intensity": 0.1,
-        "n_alerts": 0,
-        "severities": [],
-        "top_value": null
+        "n_alerts": 1,
+        "severities": [
+          "medium"
+        ],
+        "top_value": 0.0896
       },
       {
         "intensity": 0.2,
@@ -218,7 +220,7 @@
         "severities": [
           "critical"
         ],
-        "top_value": 0.1963
+        "top_value": 0.1896
       },
       {
         "intensity": 0.4,
@@ -226,7 +228,7 @@
         "severities": [
           "critical"
         ],
-        "top_value": 0.3962
+        "top_value": 0.3896
       },
       {
         "intensity": 0.7,
@@ -234,7 +236,7 @@
         "severities": [
           "critical"
         ],
-        "top_value": 0.6962
+        "top_value": 0.6896
       },
       {
         "intensity": 1.0,
@@ -242,7 +244,7 @@
         "severities": [
           "critical"
         ],
-        "top_value": 0.9962
+        "top_value": 0.9895
       },
       {
         "intensity": 1.5,
@@ -250,7 +252,7 @@
         "severities": [
           "critical"
         ],
-        "top_value": 1.4962
+        "top_value": 1.4895
       },
       {
         "intensity": 2.0,
@@ -258,7 +260,7 @@
         "severities": [
           "critical"
         ],
-        "top_value": 1.9962
+        "top_value": 1.9894
       },
       {
         "intensity": 3.0,
@@ -266,7 +268,7 @@
         "severities": [
           "critical"
         ],
-        "top_value": 2.9961
+        "top_value": 2.9893
       }
     ],
     "divergence": [
@@ -302,9 +304,11 @@
       },
       {
         "intensity": 0.7,
-        "n_alerts": 0,
-        "severities": [],
-        "top_value": null
+        "n_alerts": 1,
+        "severities": [
+          "medium"
+        ],
+        "top_value": 0.7981
       },
       {
         "intensity": 1.0,
@@ -312,7 +316,7 @@
         "severities": [
           "medium"
         ],
-        "top_value": 0.977
+        "top_value": 1.0984
       },
       {
         "intensity": 1.5,
@@ -320,15 +324,15 @@
         "severities": [
           "high"
         ],
-        "top_value": 1.4769
+        "top_value": 1.5989
       },
       {
         "intensity": 2.0,
         "n_alerts": 1,
         "severities": [
-          "high"
+          "critical"
         ],
-        "top_value": 1.9767
+        "top_value": 2.0993
       }
     ],
     "pre_spike": [
@@ -346,9 +350,11 @@
       },
       {
         "intensity": 0.2,
-        "n_alerts": 0,
-        "severities": [],
-        "top_value": null
+        "n_alerts": 1,
+        "severities": [
+          "medium"
+        ],
+        "top_value": 0.2047
       },
       {
         "intensity": 0.4,
@@ -356,7 +362,7 @@
         "severities": [
           "medium"
         ],
-        "top_value": 0.3994
+        "top_value": 0.4048
       },
       {
         "intensity": 0.6,
@@ -364,7 +370,7 @@
         "severities": [
           "high"
         ],
-        "top_value": 0.5994
+        "top_value": 0.6048
       },
       {
         "intensity": 0.8,
@@ -372,7 +378,7 @@
         "severities": [
           "high"
         ],
-        "top_value": 0.7994
+        "top_value": 0.8048
       },
       {
         "intensity": 1.2,
@@ -380,7 +386,7 @@
         "severities": [
           "high"
         ],
-        "top_value": 1.1994
+        "top_value": 1.2048
       },
       {
         "intensity": 1.8,
@@ -388,7 +394,7 @@
         "severities": [
           "high"
         ],
-        "top_value": 1.7994
+        "top_value": 1.8048
       }
     ],
     "decouple": [
@@ -410,7 +416,7 @@
         "severities": [
           "medium"
         ],
-        "top_value": 0.3936
+        "top_value": 0.3942
       },
       {
         "intensity": 0.6,
@@ -418,7 +424,7 @@
         "severities": [
           "medium"
         ],
-        "top_value": 0.5935
+        "top_value": 0.5942
       },
       {
         "intensity": 0.8,
@@ -426,7 +432,7 @@
         "severities": [
           "high"
         ],
-        "top_value": 0.7935
+        "top_value": 0.7942
       },
       {
         "intensity": 1.1,
@@ -434,7 +440,7 @@
         "severities": [
           "critical"
         ],
-        "top_value": 1.0935
+        "top_value": 1.0942
       },
       {
         "intensity": 1.5,
@@ -442,7 +448,7 @@
         "severities": [
           "critical"
         ],
-        "top_value": 1.4935
+        "top_value": 1.4942
       },
       {
         "intensity": 2.0,
@@ -450,7 +456,7 @@
         "severities": [
           "critical"
         ],
-        "top_value": 1.9935
+        "top_value": 1.9942
       }
     ]
   },
@@ -459,16 +465,16 @@
       "spread_spike_ratio_p95_med": [
         {
           "threshold": 1.0,
-          "fp_rate": 0.25,
-          "fp_fires": 5,
+          "fp_rate": 0.2,
+          "fp_fires": 4,
           "fp_total": 20,
-          "tp_rate": 0.5,
-          "tp_fires": 4,
+          "tp_rate": 0.625,
+          "tp_fires": 5,
           "tp_total": 8,
-          "min_intensity_fired": 0.1,
-          "precision": 0.4444444444444444,
-          "recall": 0.5,
-          "f1": 0.47058823529411764
+          "min_intensity_fired": 0.05,
+          "precision": 0.5555555555555556,
+          "recall": 0.625,
+          "f1": 0.5882352941176471
         },
         {
           "threshold": 1.25,
@@ -501,13 +507,13 @@
           "fp_rate": 0.0,
           "fp_fires": 0,
           "fp_total": 20,
-          "tp_rate": 0.375,
-          "tp_fires": 3,
+          "tp_rate": 0.5,
+          "tp_fires": 4,
           "tp_total": 8,
-          "min_intensity_fired": 0.2,
+          "min_intensity_fired": 0.1,
           "precision": 1.0,
-          "recall": 0.375,
-          "f1": 0.5454545454545454
+          "recall": 0.5,
+          "f1": 0.6666666666666666
         },
         {
           "threshold": 2.5,
@@ -540,13 +546,13 @@
           "fp_rate": 0.0,
           "fp_fires": 0,
           "fp_total": 20,
-          "tp_rate": 0.25,
-          "tp_fires": 2,
+          "tp_rate": 0.375,
+          "tp_fires": 3,
           "tp_total": 8,
-          "min_intensity_fired": 0.5,
+          "min_intensity_fired": 0.2,
           "precision": 1.0,
-          "recall": 0.25,
-          "f1": 0.4
+          "recall": 0.375,
+          "f1": 0.5454545454545454
         },
         {
           "threshold": 5.0,
@@ -596,13 +602,13 @@
           "fp_rate": 0.0,
           "fp_fires": 0,
           "fp_total": 20,
-          "tp_rate": 0.7142857142857143,
-          "tp_fires": 5,
+          "tp_rate": 0.8571428571428571,
+          "tp_fires": 6,
           "tp_total": 7,
-          "min_intensity_fired": 0.5,
+          "min_intensity_fired": 0.35,
           "precision": 1.0,
-          "recall": 0.7142857142857143,
-          "f1": 0.8333333333333333
+          "recall": 0.8571428571428571,
+          "f1": 0.923076923076923
         },
         {
           "threshold": 0.45,
@@ -635,13 +641,13 @@
           "fp_rate": 0.0,
           "fp_fires": 0,
           "fp_total": 20,
-          "tp_rate": 0.5714285714285714,
-          "tp_fires": 4,
+          "tp_rate": 0.7142857142857143,
+          "tp_fires": 5,
           "tp_total": 7,
-          "min_intensity_fired": 0.6,
+          "min_intensity_fired": 0.5,
           "precision": 1.0,
-          "recall": 0.5714285714285714,
-          "f1": 0.7272727272727273
+          "recall": 0.7142857142857143,
+          "f1": 0.8333333333333333
         },
         {
           "threshold": 0.6,
@@ -701,94 +707,94 @@
       "price_burst_z_med": [
         {
           "threshold": 2.0,
-          "fp_rate": 0.6,
-          "fp_fires": 12,
+          "fp_rate": 0.9,
+          "fp_fires": 18,
           "fp_total": 20,
           "tp_rate": 1.0,
           "tp_fires": 9,
           "tp_total": 9,
           "min_intensity_fired": 0.05,
-          "precision": 0.42857142857142855,
+          "precision": 0.3333333333333333,
           "recall": 1.0,
-          "f1": 0.6
+          "f1": 0.5
         },
         {
           "threshold": 3.0,
-          "fp_rate": 0.4,
-          "fp_fires": 8,
+          "fp_rate": 0.9,
+          "fp_fires": 18,
           "fp_total": 20,
           "tp_rate": 0.8888888888888888,
           "tp_fires": 8,
           "tp_total": 9,
           "min_intensity_fired": 0.1,
-          "precision": 0.5,
+          "precision": 0.3076923076923077,
           "recall": 0.8888888888888888,
-          "f1": 0.64
+          "f1": 0.4571428571428572
         },
         {
           "threshold": 4.0,
-          "fp_rate": 0.4,
-          "fp_fires": 8,
+          "fp_rate": 0.9,
+          "fp_fires": 18,
           "fp_total": 20,
           "tp_rate": 0.8888888888888888,
           "tp_fires": 8,
           "tp_total": 9,
           "min_intensity_fired": 0.1,
-          "precision": 0.5,
+          "precision": 0.3076923076923077,
           "recall": 0.8888888888888888,
-          "f1": 0.64
+          "f1": 0.4571428571428572
         },
         {
           "threshold": 5.0,
-          "fp_rate": 0.35,
-          "fp_fires": 7,
+          "fp_rate": 0.1,
+          "fp_fires": 2,
           "fp_total": 20,
           "tp_rate": 0.8888888888888888,
           "tp_fires": 8,
           "tp_total": 9,
           "min_intensity_fired": 0.1,
-          "precision": 0.5333333333333333,
+          "precision": 0.8,
           "recall": 0.8888888888888888,
-          "f1": 0.6666666666666667
+          "f1": 0.8421052631578948
         },
         {
           "threshold": 6.0,
-          "fp_rate": 0.3,
-          "fp_fires": 6,
+          "fp_rate": 0.1,
+          "fp_fires": 2,
           "fp_total": 20,
-          "tp_rate": 0.7777777777777778,
-          "tp_fires": 7,
+          "tp_rate": 0.8888888888888888,
+          "tp_fires": 8,
           "tp_total": 9,
-          "min_intensity_fired": 0.2,
-          "precision": 0.5384615384615384,
-          "recall": 0.7777777777777778,
-          "f1": 0.6363636363636364
+          "min_intensity_fired": 0.1,
+          "precision": 0.8,
+          "recall": 0.8888888888888888,
+          "f1": 0.8421052631578948
         },
         {
           "threshold": 7.0,
-          "fp_rate": 0.3,
-          "fp_fires": 6,
+          "fp_rate": 0.0,
+          "fp_fires": 0,
           "fp_total": 20,
           "tp_rate": 0.7777777777777778,
           "tp_fires": 7,
           "tp_total": 9,
           "min_intensity_fired": 0.2,
-          "precision": 0.5384615384615384,
+          "precision": 1.0,
           "recall": 0.7777777777777778,
-          "f1": 0.6363636363636364
+          "f1": 0.8750000000000001
         },
         {
           "threshold": 8.0,
-          "fp_rate": 0.3,
-          "fp_fires": 6,
+          "fp_rate": 0.0,
+          "fp_fires": 0,
           "fp_total": 20,
           "tp_rate": 0.7777777777777778,
           "tp_fires": 7,
           "tp_total": 9,
           "min_intensity_fired": 0.2,
-          "precision": 0.5384615384615384,
+          "precision": 1.0,
           "recall": 0.7777777777777778,
-          "f1": 0.6363636363636364
+          "f1": 0.8750000000000001
         },
         {
           "threshold": 10.0,
@@ -822,45 +828,58 @@
       "divergence_gap_pct_med": [
         {
           "threshold": 0.2,
-          "fp_rate": 1.0,
-          "fp_fires": 20,
+          "fp_rate": 0.0,
+          "fp_fires": 0,
           "fp_total": 20,
-          "tp_rate": 1.0,
-          "tp_fires": 8,
+          "tp_rate": 0.875,
+          "tp_fires": 7,
           "tp_total": 8,
-          "min_intensity_fired": 0.1,
-          "precision": 0.2857142857142857,
-          "recall": 1.0,
-          "f1": 0.4444444444444445
+          "min_intensity_fired": 0.2,
+          "precision": 1.0,
+          "recall": 0.875,
+          "f1": 0.9333333333333333
         },
         {
           "threshold": 0.3,
-          "fp_rate": 1.0,
-          "fp_fires": 20,
+          "fp_rate": 0.0,
+          "fp_fires": 0,
           "fp_total": 20,
-          "tp_rate": 1.0,
-          "tp_fires": 8,
+          "tp_rate": 0.75,
+          "tp_fires": 6,
           "tp_total": 8,
-          "min_intensity_fired": 0.1,
-          "precision": 0.2857142857142857,
-          "recall": 1.0,
-          "f1": 0.4444444444444445
+          "min_intensity_fired": 0.35,
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571428571428571
         },
         {
           "threshold": 0.4,
-          "fp_rate": 0.8,
-          "fp_fires": 16,
+          "fp_rate": 0.0,
+          "fp_fires": 0,
           "fp_total": 20,
-          "tp_rate": 1.0,
-          "tp_fires": 8,
+          "tp_rate": 0.75,
+          "tp_fires": 6,
           "tp_total": 8,
-          "min_intensity_fired": 0.1,
-          "precision": 0.3333333333333333,
-          "recall": 1.0,
-          "f1": 0.5
+          "min_intensity_fired": 0.35,
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571428571428571
         },
         {
           "threshold": 0.5,
+          "fp_rate": 0.0,
+          "fp_fires": 0,
+          "fp_total": 20,
+          "tp_rate": 0.625,
+          "tp_fires": 5,
+          "tp_total": 8,
+          "min_intensity_fired": 0.5,
+          "precision": 1.0,
+          "recall": 0.625,
+          "f1": 0.7692307692307693
+        },
+        {
+          "threshold": 0.75,
           "fp_rate": 0.0,
           "fp_fires": 0,
           "fp_total": 20,
@@ -873,7 +892,7 @@
           "f1": 0.6666666666666666
         },
         {
-          "threshold": 0.75,
+          "threshold": 1.0,
           "fp_rate": 0.0,
           "fp_fires": 0,
           "fp_total": 20,
@@ -884,19 +903,6 @@
           "precision": 1.0,
           "recall": 0.375,
           "f1": 0.5454545454545454
-        },
-        {
-          "threshold": 1.0,
-          "fp_rate": 0.0,
-          "fp_fires": 0,
-          "fp_total": 20,
-          "tp_rate": 0.25,
-          "tp_fires": 2,
-          "tp_total": 8,
-          "min_intensity_fired": 1.5,
-          "precision": 1.0,
-          "recall": 0.25,
-          "f1": 0.4
         },
         {
           "threshold": 1.25,
@@ -916,6 +922,19 @@
           "fp_rate": 0.0,
           "fp_fires": 0,
           "fp_total": 20,
+          "tp_rate": 0.25,
+          "tp_fires": 2,
+          "tp_total": 8,
+          "min_intensity_fired": 1.5,
+          "precision": 1.0,
+          "recall": 0.25,
+          "f1": 0.4
+        },
+        {
+          "threshold": 2.0,
+          "fp_rate": 0.0,
+          "fp_fires": 0,
+          "fp_total": 20,
           "tp_rate": 0.125,
           "tp_fires": 1,
           "tp_total": 8,
@@ -923,19 +942,6 @@
           "precision": 1.0,
           "recall": 0.125,
           "f1": 0.2222222222222222
-        },
-        {
-          "threshold": 2.0,
-          "fp_rate": 0.0,
-          "fp_fires": 0,
-          "fp_total": 20,
-          "tp_rate": 0.0,
-          "tp_fires": 0,
-          "tp_total": 8,
-          "min_intensity_fired": null,
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0
         },
         {
           "threshold": 2.5,
@@ -959,13 +965,13 @@
           "fp_rate": 0.0,
           "fp_fires": 0,
           "fp_total": 20,
-          "tp_rate": 0.7142857142857143,
-          "tp_fires": 5,
+          "tp_rate": 0.8571428571428571,
+          "tp_fires": 6,
           "tp_total": 7,
-          "min_intensity_fired": 0.4,
+          "min_intensity_fired": 0.2,
           "precision": 1.0,
-          "recall": 0.7142857142857143,
-          "f1": 0.8333333333333333
+          "recall": 0.8571428571428571,
+          "f1": 0.923076923076923
         },
         {
           "threshold": 0.3,
@@ -985,13 +991,13 @@
           "fp_rate": 0.0,
           "fp_fires": 0,
           "fp_total": 20,
-          "tp_rate": 0.5714285714285714,
-          "tp_fires": 4,
+          "tp_rate": 0.7142857142857143,
+          "tp_fires": 5,
           "tp_total": 7,
-          "min_intensity_fired": 0.6,
+          "min_intensity_fired": 0.4,
           "precision": 1.0,
-          "recall": 0.5714285714285714,
-          "f1": 0.7272727272727273
+          "recall": 0.7142857142857143,
+          "f1": 0.8333333333333333
         },
         {
           "threshold": 0.5,
@@ -1011,13 +1017,13 @@
           "fp_rate": 0.0,
           "fp_fires": 0,
           "fp_total": 20,
-          "tp_rate": 0.42857142857142855,
-          "tp_fires": 3,
+          "tp_rate": 0.5714285714285714,
+          "tp_fires": 4,
           "tp_total": 7,
-          "min_intensity_fired": 0.8,
+          "min_intensity_fired": 0.6,
           "precision": 1.0,
-          "recall": 0.42857142857142855,
-          "f1": 0.6
+          "recall": 0.5714285714285714,
+          "f1": 0.7272727272727273
         },
         {
           "threshold": 0.75,
@@ -1187,7 +1193,7 @@
       "current": 0.35
     },
     "price_burst_z_med": {
-      "threshold": 10.0,
+      "threshold": 7.0,
       "reason": "menor threshold com fp_rate <= 2.00%",
       "fp_rate": 0.0,
       "tp_rate": 0.7777777777777778,
@@ -1195,19 +1201,19 @@
       "current": 6.0
     },
     "divergence_gap_pct_med": {
-      "threshold": 0.5,
+      "threshold": 0.2,
       "reason": "menor threshold com fp_rate <= 2.00%",
       "fp_rate": 0.0,
-      "tp_rate": 0.5,
-      "f1": 0.6666666666666666,
+      "tp_rate": 0.875,
+      "f1": 0.9333333333333333,
       "current": 0.75
     },
     "pre_spike_local_pct_med": {
       "threshold": 0.2,
       "reason": "menor threshold com fp_rate <= 2.00%",
       "fp_rate": 0.0,
-      "tp_rate": 0.7142857142857143,
-      "f1": 0.8333333333333333,
+      "tp_rate": 0.8571428571428571,
+      "f1": 0.923076923076923,
       "current": 0.2
     },
     "decouple_gap_pct_med": {
@@ -1248,12 +1254,12 @@
     },
     {
       "detector": "binance_price_burst",
-      "fp_current": 0.3,
-      "fp_fires": 6,
+      "fp_current": 0.1,
+      "fp_fires": 2,
       "fp_total": 20,
       "threshold_key": "price_burst_z_med",
       "threshold_current": 6.0,
-      "threshold_recommended": 10.0,
+      "threshold_recommended": 7.0,
       "fp_recommended": 0.0,
       "tp_recommended": 0.7777777777777778,
       "f1_recommended": 0.8750000000000001,
@@ -1266,10 +1272,10 @@
       "fp_total": 20,
       "threshold_key": "divergence_gap_pct_med",
       "threshold_current": 0.75,
-      "threshold_recommended": 0.5,
+      "threshold_recommended": 0.2,
       "fp_recommended": 0.0,
-      "tp_recommended": 0.5,
-      "f1_recommended": 0.6666666666666666,
+      "tp_recommended": 0.875,
+      "f1_recommended": 0.9333333333333333,
       "reason": "menor threshold com fp_rate <= 2.00%"
     },
     {
@@ -1281,8 +1287,8 @@
       "threshold_current": 0.2,
       "threshold_recommended": 0.2,
       "fp_recommended": 0.0,
-      "tp_recommended": 0.7142857142857143,
-      "f1_recommended": 0.8333333333333333,
+      "tp_recommended": 0.8571428571428571,
+      "f1_recommended": 0.923076923076923,
       "reason": "menor threshold com fp_rate <= 2.00%"
     },
     {
