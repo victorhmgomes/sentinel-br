@@ -1,29 +1,65 @@
 {
-  "generated_at": "2026-12-25T09:55:38.981517+00:00",
+  "generated_at": "2026-12-25T15:55:10.604246+00:00",
   "params": {
     "dedup_s": 60,
     "cooldown_s": 300,
     "min_distinct_for_event": 2
   },
   "summary": {
-    "n_total": 209,
+    "n_total": 210,
     "n_correlated": 29,
-    "n_singleton": 180,
+    "n_singleton": 181,
     "max_convergence": 3,
     "by_severity": {
-      "singleton": 180,
+      "singleton": 181,
       "medium": 6,
       "high": 11,
       "critical": 12
     },
     "by_asset": {
+      "BTC-BRL": 36,
       "USDT-BRL": 103,
-      "BTC-BRL": 35,
       "SOL-BRL": 32,
       "ETH-BRL": 39
     }
   },
   "events": [
+    {
+      "event_id": "evt_20261225_1555_btcbrl",
+      "asset": "BTC-BRL",
+      "opened_at": "2026-12-25T15:55:10+00:00",
+      "closed_at": "2026-12-25T15:55:10+00:00",
+      "duration_s": 0,
+      "distinct_detectors": [
+        "depth_drop"
+      ],
+      "distinct_rules": [
+        "binance_depth_drop"
+      ],
+      "n_distinct_detectors": 1,
+      "n_alerts": 1,
+      "max_alert_severity": "medium",
+      "event_severity": "singleton",
+      "is_correlated": false,
+      "narrative": "Sinal isolado em BTC-BRL às 15:55 (depth_drop). 1 alerta(s) bruto(s). Severidade máxima: medium.",
+      "alerts": [
+        {
+          "rule": "binance_depth_drop",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "BTC-BRL",
+          "value": 0.6168,
+          "threshold": 0.3428,
+          "narrative": "Profundidade Binance BTC-BRL caiu 37% (de 0.98 → 0.62 unidades em ±2%).",
+          "context": {
+            "depth_now": 0.6168099999999999,
+            "depth_median": 0.9793049999999999,
+            "drop_pct": 0.37015536528456416
+          },
+          "ts": "2026-12-25T15:55:10+00:00"
+        }
+      ]
+    },
     {
       "event_id": "evt_20261225_0828_usdtbrl",
       "asset": "USDT-BRL",
