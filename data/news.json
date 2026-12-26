@@ -19,8 +19,8 @@
         1
       ]
     ],
-    "generated_at": "2026-12-25T09:54:56+00:00",
-    "runtime_sec": 3.75
+    "generated_at": "2026-12-26T09:27:29+00:00",
+    "runtime_sec": 3.4
   },
   "items": [
     {
@@ -239,6 +239,22 @@
           "narrative": "Profundidade Binance USDT-BRL caiu 66% (de 2270718.35 → 762789.90 unidades em ±2%)."
         },
         {
+          "ts": "2026-12-25T15:55:10+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "BTC-BRL",
+          "narrative": "Profundidade Binance BTC-BRL caiu 37% (de 0.98 → 0.62 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-25T21:02:59+00:00",
+          "rule": "br_pre_spike",
+          "severity": "medium",
+          "venue": "Mercado Bitcoin",
+          "asset": "USDT-BRL",
+          "narrative": "1 venue(s) BR movendo em USDT-BRL (ALTA): Mercado Bitcoin; maior Δ=+0.222% (em Mercado Bitcoin) mas Binance +0.000% (quase parada). Pressão local antes do mercado global reagir."
+        },
+        {
           "ts": "2026-12-20T12:00:00+00:00",
           "rule": "volume_zscore",
           "severity": "medium",
@@ -277,9 +293,17 @@
           "venue": "Mercado Bitcoin",
           "asset": "USDT/BTC",
           "narrative": "stablecoin_flight"
+        },
+        {
+          "ts": "2026-12-25T12:00:00+00:00",
+          "rule": "hourly_corr",
+          "severity": "high",
+          "venue": "cross-venue",
+          "asset": "multi",
+          "narrative": "hourly_corr"
         }
       ],
-      "_n_alerts": 26,
+      "_n_alerts": 29,
       "_corroboration_score": 5
     },
     {
