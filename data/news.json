@@ -1,26 +1,30 @@
 {
   "summary": {
-    "n_items": 3,
+    "n_items": 4,
     "by_severity": {
       "critical": 0,
       "high": 1,
-      "medium": 2,
+      "medium": 3,
       "low": 0,
       "noise": 0
     },
-    "with_watcher_corroboration": 3,
+    "with_watcher_corroboration": 4,
     "top_sources": [
       [
         "G1 Economia",
         2
       ],
       [
+        "MoneyTimes",
+        1
+      ],
+      [
         "MoneyTimes Cripto",
         1
       ]
     ],
-    "generated_at": "2026-12-26T09:27:29+00:00",
-    "runtime_sec": 3.4
+    "generated_at": "2026-12-27T09:50:23+00:00",
+    "runtime_sec": 3.0
   },
   "items": [
     {
@@ -304,6 +308,185 @@
         }
       ],
       "_n_alerts": 29,
+      "_corroboration_score": 5
+    },
+    {
+      "source": "MoneyTimes",
+      "bucket": "economia",
+      "title": "Governadora do DF cria estatal para administrar reestruturação do BRB",
+      "link": "https://www.moneytimes.com.br/governadora-do-df-cria-estatal-para-administrar-reestruturacao-do-brb/",
+      "summary": "A governadora do Distrito Federal, Celina Leão, sancionou lei que cria empresa responsável por reestruturar o Banco de Brasília (BRB). O banco estatal vive uma grave crise causada por operações fraudulentas do Banco Master, descobertas durante a Operação Compliance Zero, da Polícia Federal. Sancionada nesta quarta-feira (24), a lei prevê que a empresa será responsável [&#8230;]",
+      "ts_iso": "2026-12-26T13:34:07+00:00",
+      "hash": "c97fcbd50f8ba4a7",
+      "_score": {
+        "cyber": 0,
+        "attack": 3,
+        "launder": 3,
+        "cft": 2,
+        "pix": 0,
+        "crypto": 0,
+        "value": 0,
+        "named_fi": 14,
+        "political_noise": 0,
+        "commentary": 0,
+        "incident_verbs": 0
+      },
+      "_hits": {
+        "attack": [
+          "fraudulentas"
+        ],
+        "launder": [
+          "polícia federal"
+        ],
+        "cft": [
+          "compliance"
+        ],
+        "named_fi": [
+          "brb",
+          "banco de brasília",
+          "banco master",
+          "master"
+        ]
+      },
+      "_total": 22,
+      "_severity": "medium",
+      "_br_focus": {
+        "pos": 13,
+        "neg": 0,
+        "score": 13,
+        "named_fi_bump": 4
+      },
+      "_alerts": [
+        {
+          "ts": "2026-12-23T17:35:18+00:00",
+          "rule": "binance_spread_spike",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "BTC-BRL",
+          "narrative": "Spread Binance BTC-BRL em 0.0299% — 1.5× o p95 recente (0.0183%) e acima do piso de 0.020%."
+        },
+        {
+          "ts": "2026-12-23T17:35:18+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "USDT-BRL",
+          "narrative": "Profundidade Binance USDT-BRL caiu 37% (de 2270718.35 → 1426442.80 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-23T17:35:18+00:00",
+          "rule": "stablecoin_flight",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "USDT-BRL",
+          "narrative": "Fuga para stablecoin: ativos de risco em queda média -3.53% · USDT-BRL bid-heavy (imbalance +0.57). Padrão de laundering pós-hack — conversão de BTC/ETH/SOL em USDT-BRL para preservar valor durante layering."
+        },
+        {
+          "ts": "2026-12-23T22:12:45+00:00",
+          "rule": "binance_spread_spike",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "BTC-BRL",
+          "narrative": "Spread Binance BTC-BRL em 0.0400% — 1.8× o p95 recente (0.0219%) e acima do piso de 0.020%."
+        },
+        {
+          "ts": "2026-12-23T22:12:45+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "critical",
+          "venue": "Binance",
+          "asset": "USDT-BRL",
+          "narrative": "Profundidade Binance USDT-BRL caiu 87% (de 2270718.35 → 287967.80 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-24T02:39:01+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "USDT-BRL",
+          "narrative": "Profundidade Binance USDT-BRL caiu 40% (de 2244842.80 → 1346119.50 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-24T09:22:23+00:00",
+          "rule": "binance_spread_spike",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "BTC-BRL",
+          "narrative": "Spread Binance BTC-BRL em 0.0507% — 1.7× o p95 recente (0.0299%) e acima do piso de 0.020%."
+        },
+        {
+          "ts": "2026-12-24T09:22:23+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "high",
+          "venue": "Binance",
+          "asset": "USDT-BRL",
+          "narrative": "Profundidade Binance USDT-BRL caiu 62% (de 2196390.20 → 837224.00 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-25T01:49:42+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "BTC-BRL",
+          "narrative": "Profundidade Binance BTC-BRL caiu 43% (de 0.99 → 0.57 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-25T08:28:49+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "high",
+          "venue": "Binance",
+          "asset": "USDT-BRL",
+          "narrative": "Profundidade Binance USDT-BRL caiu 66% (de 2270718.35 → 762789.90 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-25T15:55:10+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "BTC-BRL",
+          "narrative": "Profundidade Binance BTC-BRL caiu 37% (de 0.98 → 0.62 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-25T21:02:59+00:00",
+          "rule": "br_pre_spike",
+          "severity": "medium",
+          "venue": "Mercado Bitcoin",
+          "asset": "USDT-BRL",
+          "narrative": "1 venue(s) BR movendo em USDT-BRL (ALTA): Mercado Bitcoin; maior Δ=+0.222% (em Mercado Bitcoin) mas Binance +0.000% (quase parada). Pressão local antes do mercado global reagir."
+        },
+        {
+          "ts": "2026-12-26T18:52:50+00:00",
+          "rule": "br_pre_spike",
+          "severity": "medium",
+          "venue": "Mercado Bitcoin",
+          "asset": "USDT-BRL",
+          "narrative": "1 venue(s) BR movendo em USDT-BRL (ALTA): Mercado Bitcoin; maior Δ=+0.333% (em Mercado Bitcoin) mas Binance +0.084% (quase parada). Pressão local antes do mercado global reagir."
+        },
+        {
+          "ts": "2026-12-27T01:54:48+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "USDT-BRL",
+          "narrative": "Profundidade Binance USDT-BRL caiu 37% (de 2645532.20 → 1670135.00 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-27T08:04:35+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "high",
+          "venue": "Binance",
+          "asset": "USDT-BRL",
+          "narrative": "Profundidade Binance USDT-BRL caiu 56% (de 2645532.20 → 1154426.90 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-25T12:00:00+00:00",
+          "rule": "hourly_corr",
+          "severity": "high",
+          "venue": "cross-venue",
+          "asset": "multi",
+          "narrative": "hourly_corr"
+        }
+      ],
+      "_n_alerts": 16,
       "_corroboration_score": 5
     },
     {
