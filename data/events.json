@@ -1,29 +1,93 @@
 {
-  "generated_at": "2026-12-27T15:18:04.466224+00:00",
+  "generated_at": "2026-12-27T19:55:21.762305+00:00",
   "params": {
     "dedup_s": 60,
     "cooldown_s": 300,
     "min_distinct_for_event": 2
   },
   "summary": {
-    "n_total": 214,
-    "n_correlated": 29,
+    "n_total": 215,
+    "n_correlated": 30,
     "n_singleton": 185,
     "max_convergence": 3,
     "by_severity": {
+      "high": 12,
       "singleton": 185,
       "medium": 6,
-      "high": 11,
       "critical": 12
     },
     "by_asset": {
-      "USDT-BRL": 107,
+      "USDT-BRL": 108,
       "BTC-BRL": 36,
       "SOL-BRL": 32,
       "ETH-BRL": 39
     }
   },
   "events": [
+    {
+      "event_id": "evt_20261227_1955_usdtbrl",
+      "asset": "USDT-BRL",
+      "opened_at": "2026-12-27T19:55:21+00:00",
+      "closed_at": "2026-12-27T19:55:21+00:00",
+      "duration_s": 0,
+      "distinct_detectors": [
+        "depth_drop",
+        "pre_spike"
+      ],
+      "distinct_rules": [
+        "binance_depth_drop",
+        "br_pre_spike"
+      ],
+      "n_distinct_detectors": 2,
+      "n_alerts": 2,
+      "max_alert_severity": "high",
+      "event_severity": "high",
+      "is_correlated": true,
+      "narrative": "2 sinais convergentes em USDT-BRL entre 19:55-19:55 (~0s): depth_drop, pre_spike. 2 alerta(s) bruto(s). Severidade máxima vista: high.",
+      "alerts": [
+        {
+          "rule": "binance_depth_drop",
+          "severity": "high",
+          "venue": "Binance",
+          "asset": "USDT-BRL",
+          "value": 1046951.9,
+          "threshold": 918436.1375,
+          "narrative": "Profundidade Binance USDT-BRL caiu 60% (de 2624103.25 → 1046951.90 unidades em ±2%).",
+          "context": {
+            "depth_now": 1046951.9000000001,
+            "depth_median": 2624103.25,
+            "drop_pct": 0.6010248834530425
+          },
+          "ts": "2026-12-27T19:55:21+00:00"
+        },
+        {
+          "rule": "br_pre_spike",
+          "severity": "medium",
+          "venue": "Mercado Bitcoin",
+          "asset": "USDT-BRL",
+          "value": -0.2253,
+          "threshold": 0.2,
+          "narrative": "1 venue(s) BR movendo em USDT-BRL (QUEDA): Mercado Bitcoin; maior Δ=-0.225% (em Mercado Bitcoin) mas Binance +0.016% (quase parada). Pressão local antes do mercado global reagir.",
+          "context": {
+            "n_venues_br": 1,
+            "max_local_chg_pct": -0.22525681029343625,
+            "binance_change_pct": 0.015774114677823647,
+            "hits": [
+              {
+                "venue": "Mercado Bitcoin",
+                "local_chg": -0.22525681029343625,
+                "b_chg": 0.015774114677823647,
+                "m_prev": 5.704599999999999,
+                "m_now": 5.69175,
+                "b_prev": 5.70555,
+                "b_now": 5.70645
+              }
+            ]
+          },
+          "ts": "2026-12-27T19:55:21+00:00"
+        }
+      ]
+    },
     {
       "event_id": "evt_20261227_0804_usdtbrl",
       "asset": "USDT-BRL",
