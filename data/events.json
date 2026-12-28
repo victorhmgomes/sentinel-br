@@ -1,29 +1,72 @@
 {
-  "generated_at": "2026-12-28T11:21:30.583149+00:00",
+  "generated_at": "2026-12-28T21:37:49.349210+00:00",
   "params": {
     "dedup_s": 60,
     "cooldown_s": 300,
     "min_distinct_for_event": 2
   },
   "summary": {
-    "n_total": 217,
+    "n_total": 218,
     "n_correlated": 31,
-    "n_singleton": 186,
+    "n_singleton": 187,
     "max_convergence": 3,
     "by_severity": {
-      "singleton": 186,
+      "singleton": 187,
       "high": 13,
       "medium": 6,
       "critical": 12
     },
     "by_asset": {
-      "USDT-BRL": 110,
+      "USDT-BRL": 111,
       "BTC-BRL": 36,
       "SOL-BRL": 32,
       "ETH-BRL": 39
     }
   },
   "events": [
+    {
+      "event_id": "evt_20261228_2137_usdtbrl",
+      "asset": "USDT-BRL",
+      "opened_at": "2026-12-28T21:37:49+00:00",
+      "closed_at": "2026-12-28T21:37:49+00:00",
+      "duration_s": 0,
+      "distinct_detectors": [
+        "stablecoin_flight"
+      ],
+      "distinct_rules": [
+        "stablecoin_flight"
+      ],
+      "n_distinct_detectors": 1,
+      "n_alerts": 1,
+      "max_alert_severity": "medium",
+      "event_severity": "singleton",
+      "is_correlated": false,
+      "narrative": "Sinal isolado em USDT-BRL às 21:37 (stablecoin_flight). 1 alerta(s) bruto(s). Severidade máxima: medium.",
+      "alerts": [
+        {
+          "rule": "stablecoin_flight",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "USDT-BRL",
+          "value": 0.0134,
+          "threshold": 0.3,
+          "narrative": "Fuga para stablecoin: ativos de risco em queda média -0.60% · USDT-BRL bid-heavy (imbalance +0.80). Padrão de laundering pós-hack — conversão de BTC/ETH/SOL em USDT-BRL para preservar valor durante layering.",
+          "context": {
+            "risk_drop_pct": -0.5967,
+            "usdt_imbalance": 0.7958,
+            "usdt_decouple_pct": 0.0134,
+            "conds_met": 2,
+            "lookback_snaps": 3,
+            "risk_drops_by_asset": {
+              "BTC-BRL": -0.8674,
+              "ETH-BRL": -0.7603,
+              "SOL-BRL": -0.1626
+            }
+          },
+          "ts": "2026-12-28T21:37:49+00:00"
+        }
+      ]
+    },
     {
       "event_id": "evt_20261228_0304_usdtbrl",
       "asset": "USDT-BRL",
