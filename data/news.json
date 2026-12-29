@@ -1,26 +1,22 @@
 {
   "summary": {
-    "n_items": 2,
+    "n_items": 1,
     "by_severity": {
       "critical": 0,
       "high": 1,
-      "medium": 1,
+      "medium": 0,
       "low": 0,
       "noise": 0
     },
-    "with_watcher_corroboration": 2,
+    "with_watcher_corroboration": 1,
     "top_sources": [
       [
         "G1 Economia",
         1
-      ],
-      [
-        "MoneyTimes Cripto",
-        1
       ]
     ],
-    "generated_at": "2026-12-28T10:52:35+00:00",
-    "runtime_sec": 3.75
+    "generated_at": "2026-12-29T10:27:05+00:00",
+    "runtime_sec": 2.77
   },
   "items": [
     {
@@ -305,75 +301,6 @@
       ],
       "_n_alerts": 29,
       "_corroboration_score": 5
-    },
-    {
-      "source": "MoneyTimes Cripto",
-      "bucket": "cripto",
-      "title": "Circle busca licença no Brasil e prepara escritório local para 2027",
-      "link": "https://www.moneytimes.com.br/circle-busca-licenca-no-brasil-e-prepara-escritorio-local-para-2027-mlem/",
-      "summary": "A Circle Internet Group, fintech norte-americana de atuação global, pediu ao Banco Central do Brasil uma licença de prestadora de serviços de ativos virtuais e está pronta para abrir um novo escritório no país, que servirá como seu centro regional, afirmou o presidente-executivo, Jeremy Allaire, nesta segunda-feira (14). A plataforma da Circle inclui uma das [&#8230;]",
-      "ts_iso": "2026-12-14T18:55:45+00:00",
-      "hash": "f04f051031dc447f",
-      "_score": {
-        "cyber": 0,
-        "attack": 0,
-        "launder": 0,
-        "cft": 4,
-        "pix": 3,
-        "crypto": 0,
-        "value": 0,
-        "named_fi": 0,
-        "political_noise": 2,
-        "commentary": 0,
-        "incident_verbs": 0
-      },
-      "_hits": {
-        "cft": [
-          "prestadora de serviços de ativos virtuais"
-        ],
-        "pix": [
-          "banco central",
-          "fintech"
-        ],
-        "political_noise": [
-          "novo"
-        ]
-      },
-      "_total": 9,
-      "_severity": "medium",
-      "_br_focus": {
-        "pos": 4,
-        "neg": 0,
-        "score": 4
-      },
-      "_alerts": [
-        {
-          "ts": "2026-12-15T20:53:36+00:00",
-          "rule": "br_pre_spike",
-          "severity": "high",
-          "venue": "Mercado Bitcoin",
-          "asset": "USDT-BRL",
-          "narrative": "1 venue(s) BR movendo em USDT-BRL (QUEDA): Mercado Bitcoin; maior Δ=-0.839% (em Mercado Bitcoin) mas Binance -0.090% (quase parada). Pressão local antes do mercado global reagir."
-        },
-        {
-          "ts": "2026-12-17T07:15:02+00:00",
-          "rule": "binance_depth_drop",
-          "severity": "medium",
-          "venue": "Binance",
-          "asset": "SOL-BRL",
-          "narrative": "Profundidade Binance SOL-BRL caiu 35% (de 608.79 → 392.81 unidades em ±2%)."
-        },
-        {
-          "ts": "2026-12-15T12:00:00+00:00",
-          "rule": "hourly_corr",
-          "severity": "critical",
-          "venue": "cross-venue",
-          "asset": "multi",
-          "narrative": "hourly_corr"
-        }
-      ],
-      "_n_alerts": 3,
-      "_corroboration_score": 4
     }
   ]
 }
