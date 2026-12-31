@@ -23,8 +23,8 @@
         1
       ]
     ],
-    "generated_at": "2026-12-30T10:19:56+00:00",
-    "runtime_sec": 4.57
+    "generated_at": "2026-12-31T10:12:35+00:00",
+    "runtime_sec": 3.36
   },
   "items": [
     {
@@ -450,6 +450,38 @@
           "narrative": "Profundidade Binance USDT-BRL caiu 51% (de 2186489.70 → 1073659.60 unidades em ±2%)."
         },
         {
+          "ts": "2026-12-30T21:46:20+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "critical",
+          "venue": "Binance",
+          "asset": "USDT-BRL",
+          "narrative": "Profundidade Binance USDT-BRL caiu 85% (de 1993757.45 → 292253.10 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-31T02:06:20+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "high",
+          "venue": "Binance",
+          "asset": "USDT-BRL",
+          "narrative": "Profundidade Binance USDT-BRL caiu 64% (de 1993757.45 → 713580.00 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-31T02:06:20+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "ETH-BRL",
+          "narrative": "Profundidade Binance ETH-BRL caiu 42% (de 36.31 → 21.21 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-31T09:22:02+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "critical",
+          "venue": "Binance",
+          "asset": "USDT-BRL",
+          "narrative": "Profundidade Binance USDT-BRL caiu 82% (de 1847916.40 → 335612.70 unidades em ±2%)."
+        },
+        {
           "ts": "2026-12-28T12:00:00+00:00",
           "rule": "stablecoin_flight",
           "severity": "critical",
@@ -482,7 +514,7 @@
           "narrative": "volume_zscore"
         }
       ],
-      "_n_alerts": 15,
+      "_n_alerts": 19,
       "_corroboration_score": 5
     },
     {
@@ -623,6 +655,38 @@
           "narrative": "Profundidade Binance USDT-BRL caiu 51% (de 2186489.70 → 1073659.60 unidades em ±2%)."
         },
         {
+          "ts": "2026-12-30T21:46:20+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "critical",
+          "venue": "Binance",
+          "asset": "USDT-BRL",
+          "narrative": "Profundidade Binance USDT-BRL caiu 85% (de 1993757.45 → 292253.10 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-31T02:06:20+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "high",
+          "venue": "Binance",
+          "asset": "USDT-BRL",
+          "narrative": "Profundidade Binance USDT-BRL caiu 64% (de 1993757.45 → 713580.00 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-31T02:06:20+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "ETH-BRL",
+          "narrative": "Profundidade Binance ETH-BRL caiu 42% (de 36.31 → 21.21 unidades em ±2%)."
+        },
+        {
+          "ts": "2026-12-31T09:22:02+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "critical",
+          "venue": "Binance",
+          "asset": "USDT-BRL",
+          "narrative": "Profundidade Binance USDT-BRL caiu 82% (de 1847916.40 → 335612.70 unidades em ±2%)."
+        },
+        {
           "ts": "2026-12-28T12:00:00+00:00",
           "rule": "stablecoin_flight",
           "severity": "critical",
@@ -655,7 +719,7 @@
           "narrative": "volume_zscore"
         }
       ],
-      "_n_alerts": 15,
+      "_n_alerts": 19,
       "_corroboration_score": 5
     }
   ]
