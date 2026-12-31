@@ -1,29 +1,68 @@
 {
-  "generated_at": "2026-12-31T17:25:32.508322+00:00",
+  "generated_at": "2026-12-31T22:45:35.341894+00:00",
   "params": {
     "dedup_s": 60,
     "cooldown_s": 300,
     "min_distinct_for_event": 2
   },
   "summary": {
-    "n_total": 225,
+    "n_total": 226,
     "n_correlated": 31,
-    "n_singleton": 194,
+    "n_singleton": 195,
     "max_convergence": 3,
     "by_severity": {
-      "singleton": 194,
+      "singleton": 195,
       "high": 13,
       "medium": 6,
       "critical": 12
     },
     "by_asset": {
+      "BTC-BRL": 37,
       "USDT-BRL": 117,
       "ETH-BRL": 40,
-      "BTC-BRL": 36,
       "SOL-BRL": 32
     }
   },
   "events": [
+    {
+      "event_id": "evt_20261231_2245_btcbrl",
+      "asset": "BTC-BRL",
+      "opened_at": "2026-12-31T22:45:35+00:00",
+      "closed_at": "2026-12-31T22:45:35+00:00",
+      "duration_s": 0,
+      "distinct_detectors": [
+        "spread_spike"
+      ],
+      "distinct_rules": [
+        "binance_spread_spike"
+      ],
+      "n_distinct_detectors": 1,
+      "n_alerts": 1,
+      "max_alert_severity": "medium",
+      "event_severity": "singleton",
+      "is_correlated": false,
+      "narrative": "Sinal isolado em BTC-BRL às 22:45 (spread_spike). 1 alerta(s) bruto(s). Severidade máxima: medium.",
+      "alerts": [
+        {
+          "rule": "binance_spread_spike",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "BTC-BRL",
+          "value": 0.0434,
+          "threshold": 0.0373,
+          "narrative": "Spread Binance BTC-BRL em 0.0434% — 1.5× o p95 recente (0.0299%) e acima do piso de 0.020%.",
+          "context": {
+            "spread_pct": 0.0433633146358181,
+            "p95_pct": 0.02986660214472448,
+            "median_pct": 0.0024563164590210235,
+            "baseline_pct": 0.02986660214472448,
+            "ratio": 1.451899831982649,
+            "floor_pct": 0.02
+          },
+          "ts": "2026-12-31T22:45:35+00:00"
+        }
+      ]
+    },
     {
       "event_id": "evt_20261231_1725_usdtbrl",
       "asset": "USDT-BRL",
