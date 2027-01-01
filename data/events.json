@@ -1,29 +1,65 @@
 {
-  "generated_at": "2027-01-01T11:41:38.552282+00:00",
+  "generated_at": "2027-01-01T19:02:31.335781+00:00",
   "params": {
     "dedup_s": 60,
     "cooldown_s": 300,
     "min_distinct_for_event": 2
   },
   "summary": {
-    "n_total": 227,
+    "n_total": 228,
     "n_correlated": 31,
-    "n_singleton": 196,
+    "n_singleton": 197,
     "max_convergence": 3,
     "by_severity": {
-      "singleton": 196,
+      "singleton": 197,
       "high": 13,
       "medium": 6,
       "critical": 12
     },
     "by_asset": {
-      "USDT-BRL": 118,
+      "USDT-BRL": 119,
       "BTC-BRL": 37,
       "ETH-BRL": 40,
       "SOL-BRL": 32
     }
   },
   "events": [
+    {
+      "event_id": "evt_20270101_1902_usdtbrl",
+      "asset": "USDT-BRL",
+      "opened_at": "2027-01-01T19:02:31+00:00",
+      "closed_at": "2027-01-01T19:02:31+00:00",
+      "duration_s": 0,
+      "distinct_detectors": [
+        "depth_drop"
+      ],
+      "distinct_rules": [
+        "binance_depth_drop"
+      ],
+      "n_distinct_detectors": 1,
+      "n_alerts": 1,
+      "max_alert_severity": "medium",
+      "event_severity": "singleton",
+      "is_correlated": false,
+      "narrative": "Sinal isolado em USDT-BRL às 19:02 (depth_drop). 1 alerta(s) bruto(s). Severidade máxima: medium.",
+      "alerts": [
+        {
+          "rule": "binance_depth_drop",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "USDT-BRL",
+          "value": 1187105.8,
+          "threshold": 646319.2925,
+          "narrative": "Profundidade Binance USDT-BRL caiu 36% (de 1846626.55 → 1187105.80 unidades em ±2%).",
+          "context": {
+            "depth_now": 1187105.7999999996,
+            "depth_median": 1846626.5499999998,
+            "drop_pct": 0.3571489590031077
+          },
+          "ts": "2027-01-01T19:02:31+00:00"
+        }
+      ]
+    },
     {
       "event_id": "evt_20270101_0328_usdtbrl",
       "asset": "USDT-BRL",
