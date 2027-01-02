@@ -19,8 +19,8 @@
         2
       ]
     ],
-    "generated_at": "2027-01-01T10:43:14+00:00",
-    "runtime_sec": 3.19
+    "generated_at": "2027-01-02T09:55:01+00:00",
+    "runtime_sec": 3.07
   },
   "items": [
     {
@@ -147,6 +147,30 @@
           "narrative": "1 venue(s) BR movendo em USDT-BRL (QUEDA): Mercado Bitcoin; maior Δ=-0.295% (em Mercado Bitcoin) mas Binance +0.002% (quase parada). Pressão local antes do mercado global reagir."
         },
         {
+          "ts": "2027-01-01T19:02:31+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "USDT-BRL",
+          "narrative": "Profundidade Binance USDT-BRL caiu 36% (de 1846626.55 → 1187105.80 unidades em ±2%)."
+        },
+        {
+          "ts": "2027-01-02T00:41:39+00:00",
+          "rule": "br_pre_spike",
+          "severity": "high",
+          "venue": "Mercado Bitcoin",
+          "asset": "USDT-BRL",
+          "narrative": "1 venue(s) BR movendo em USDT-BRL (ALTA): Mercado Bitcoin; maior Δ=+0.513% (em Mercado Bitcoin) mas Binance +0.026% (quase parada). Pressão local antes do mercado global reagir."
+        },
+        {
+          "ts": "2027-01-02T07:10:58+00:00",
+          "rule": "br_pre_spike",
+          "severity": "medium",
+          "venue": "Mercado Bitcoin",
+          "asset": "USDT-BRL",
+          "narrative": "1 venue(s) BR movendo em USDT-BRL (QUEDA): Mercado Bitcoin; maior Δ=-0.351% (em Mercado Bitcoin) mas Binance -0.050% (quase parada). Pressão local antes do mercado global reagir."
+        },
+        {
           "ts": "2026-12-30T12:00:00+00:00",
           "rule": "volume_zscore",
           "severity": "high",
@@ -173,13 +197,13 @@
         {
           "ts": "2026-12-31T12:00:00+00:00",
           "rule": "stablecoin_flight",
-          "severity": "high",
+          "severity": "medium",
           "venue": "Mercado Bitcoin",
           "asset": "USDT/BTC",
           "narrative": "stablecoin_flight"
         }
       ],
-      "_n_alerts": 14,
+      "_n_alerts": 17,
       "_corroboration_score": 5
     },
     {
@@ -311,6 +335,30 @@
           "narrative": "1 venue(s) BR movendo em USDT-BRL (QUEDA): Mercado Bitcoin; maior Δ=-0.295% (em Mercado Bitcoin) mas Binance +0.002% (quase parada). Pressão local antes do mercado global reagir."
         },
         {
+          "ts": "2027-01-01T19:02:31+00:00",
+          "rule": "binance_depth_drop",
+          "severity": "medium",
+          "venue": "Binance",
+          "asset": "USDT-BRL",
+          "narrative": "Profundidade Binance USDT-BRL caiu 36% (de 1846626.55 → 1187105.80 unidades em ±2%)."
+        },
+        {
+          "ts": "2027-01-02T00:41:39+00:00",
+          "rule": "br_pre_spike",
+          "severity": "high",
+          "venue": "Mercado Bitcoin",
+          "asset": "USDT-BRL",
+          "narrative": "1 venue(s) BR movendo em USDT-BRL (ALTA): Mercado Bitcoin; maior Δ=+0.513% (em Mercado Bitcoin) mas Binance +0.026% (quase parada). Pressão local antes do mercado global reagir."
+        },
+        {
+          "ts": "2027-01-02T07:10:58+00:00",
+          "rule": "br_pre_spike",
+          "severity": "medium",
+          "venue": "Mercado Bitcoin",
+          "asset": "USDT-BRL",
+          "narrative": "1 venue(s) BR movendo em USDT-BRL (QUEDA): Mercado Bitcoin; maior Δ=-0.351% (em Mercado Bitcoin) mas Binance -0.050% (quase parada). Pressão local antes do mercado global reagir."
+        },
+        {
           "ts": "2026-12-30T12:00:00+00:00",
           "rule": "volume_zscore",
           "severity": "high",
@@ -337,13 +385,13 @@
         {
           "ts": "2026-12-31T12:00:00+00:00",
           "rule": "stablecoin_flight",
-          "severity": "high",
+          "severity": "medium",
           "venue": "Mercado Bitcoin",
           "asset": "USDT/BTC",
           "narrative": "stablecoin_flight"
         }
       ],
-      "_n_alerts": 14,
+      "_n_alerts": 17,
       "_corroboration_score": 5
     },
     {
@@ -600,7 +648,7 @@
         {
           "ts": "2026-12-31T12:00:00+00:00",
           "rule": "stablecoin_flight",
-          "severity": "high",
+          "severity": "medium",
           "venue": "Mercado Bitcoin",
           "asset": "USDT/BTC",
           "narrative": "stablecoin_flight"
@@ -861,7 +909,7 @@
         {
           "ts": "2026-12-31T12:00:00+00:00",
           "rule": "stablecoin_flight",
-          "severity": "high",
+          "severity": "medium",
           "venue": "Mercado Bitcoin",
           "asset": "USDT/BTC",
           "narrative": "stablecoin_flight"
