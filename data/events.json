@@ -1,29 +1,76 @@
 {
-  "generated_at": "2027-01-01T19:02:31.335781+00:00",
+  "generated_at": "2027-01-02T00:41:41.967425+00:00",
   "params": {
     "dedup_s": 60,
     "cooldown_s": 300,
     "min_distinct_for_event": 2
   },
   "summary": {
-    "n_total": 228,
+    "n_total": 229,
     "n_correlated": 31,
-    "n_singleton": 197,
+    "n_singleton": 198,
     "max_convergence": 3,
     "by_severity": {
-      "singleton": 197,
+      "singleton": 198,
       "high": 13,
       "medium": 6,
       "critical": 12
     },
     "by_asset": {
-      "USDT-BRL": 119,
+      "USDT-BRL": 120,
       "BTC-BRL": 37,
       "ETH-BRL": 40,
       "SOL-BRL": 32
     }
   },
   "events": [
+    {
+      "event_id": "evt_20270102_0041_usdtbrl",
+      "asset": "USDT-BRL",
+      "opened_at": "2027-01-02T00:41:39+00:00",
+      "closed_at": "2027-01-02T00:41:39+00:00",
+      "duration_s": 0,
+      "distinct_detectors": [
+        "pre_spike"
+      ],
+      "distinct_rules": [
+        "br_pre_spike"
+      ],
+      "n_distinct_detectors": 1,
+      "n_alerts": 1,
+      "max_alert_severity": "high",
+      "event_severity": "singleton",
+      "is_correlated": false,
+      "narrative": "Sinal isolado em USDT-BRL às 00:41 (pre_spike). 1 alerta(s) bruto(s). Severidade máxima: high.",
+      "alerts": [
+        {
+          "rule": "br_pre_spike",
+          "severity": "high",
+          "venue": "Mercado Bitcoin",
+          "asset": "USDT-BRL",
+          "value": 0.5129,
+          "threshold": 0.2,
+          "narrative": "1 venue(s) BR movendo em USDT-BRL (ALTA): Mercado Bitcoin; maior Δ=+0.513% (em Mercado Bitcoin) mas Binance +0.026% (quase parada). Pressão local antes do mercado global reagir.",
+          "context": {
+            "n_venues_br": 1,
+            "max_local_chg_pct": 0.51294129962576,
+            "binance_change_pct": 0.026118071093390507,
+            "hits": [
+              {
+                "venue": "Mercado Bitcoin",
+                "local_chg": 0.51294129962576,
+                "b_chg": 0.026118071093390507,
+                "m_prev": 5.73165,
+                "m_now": 5.76105,
+                "b_prev": 5.74315,
+                "b_now": 5.74465
+              }
+            ]
+          },
+          "ts": "2027-01-02T00:41:39+00:00"
+        }
+      ]
+    },
     {
       "event_id": "evt_20270101_1902_usdtbrl",
       "asset": "USDT-BRL",
